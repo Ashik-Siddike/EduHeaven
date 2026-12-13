@@ -1,14 +1,12 @@
 {
   "/page": "app/page.js",
   "/courses/page": "app/courses/page.js",
-  "/blog/page": "app/blog/page.js",
-  "/verify/page": "app/verify/page.js",
   "/business-training/page": "app/business-training/page.js",
+  "/verify/page": "app/verify/page.js",
+  "/blog/page": "app/blog/page.js",
   "/instructors/[slug]/page": "app/instructors/[slug]/page.js",
   "/contact/page": "app/contact/page.js",
   "/login/page": "app/login/page.js",
   "/cart/page": "app/cart/page.js",
-  "/courses/[slug]/page": "app/courses/[slug]/page.js",
-  "/dashboard/page": "app/dashboard/page.js",
-  "/admin/page": "app/admin/page.js"
+  "/courses/[slug]/page": "app/courses/[slug]/page.js"
 }

@@ -29,8 +29,12 @@ export default function HomePage() {
       {/* ========================================================================= */}
       <EduHeavenSpatialHero />
 
-      {/* Institutional Metrics Bar (SuffixIT Stats Strip) */}
-      <div className="relative z-10 w-full bg-white border-b border-[#e2e8f0] py-8">
+      {/* Institutional Metrics Bar (SuffixIT Soft Sky-Mint Tinted Strip) */}
+      <div className="relative z-10 w-full bg-gradient-to-r from-[#eef6ff] via-[#f8fbff] to-[#eefaf6] border-y border-[#d4e6f9] py-8">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#0072bc]/45 to-transparent"
+        />
         <div className="max-w-7xl mx-auto px-5 lg:px-10 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
             <span className="text-[32px] sm:text-[38px] font-extrabold text-[#0072bc] tracking-tight block leading-none mb-1.5">
@@ -70,8 +74,12 @@ export default function HomePage() {
       {/* ========================================================================= */}
       {/* 2. FLAGSHIP PROGRAMME SPOTLIGHT: AWS & Azure Level 7 Diploma              */}
       {/* ========================================================================= */}
-      <section className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e8f0]">
-        <div className="max-w-7xl mx-auto px-5 lg:px-10">
+      <section className="relative overflow-hidden w-full bg-white py-16 lg:py-24 border-b border-[#e2e8f0]">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-24 right-0 w-[480px] h-[480px] rounded-full bg-gradient-to-bl from-[#e6f3ff] via-[#f4f9ff] to-transparent blur-3xl opacity-80"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-5 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
             <div>
               <div className="suffix-tag mb-3">
@@ -97,7 +105,11 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="rounded-3xl bg-[#f8fcff] border border-[#e2e8f0] grid grid-cols-1 lg:grid-cols-12 overflow-hidden shadow-[0_20px_50px_-20px_rgba(0,114,188,0.16)]">
+          <div className="relative rounded-3xl bg-gradient-to-br from-[#eaf4ff] via-white to-[#f4f9ff] border border-[#0072bc]/20 grid grid-cols-1 lg:grid-cols-12 overflow-hidden shadow-[0_22px_52px_-20px_rgba(0,114,188,0.22)]">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute top-0 inset-x-0 h-[3px] z-20 bg-gradient-to-r from-[#0072bc] via-[#38bdf8] to-[#0072bc]"
+            />
             {/* Visual Column */}
             <div className="lg:col-span-5 relative min-h-[300px] lg:min-h-full">
               <Image
@@ -189,8 +201,12 @@ export default function HomePage() {
       {/* ========================================================================= */}
       {/* 3. DISCIPLINE HUBS: Technology, Cyber, FinTech & Leadership               */}
       {/* ========================================================================= */}
-      <section className="w-full bg-[#f5f9fe] py-16 lg:py-24 border-b border-[#e2e8f0]">
-        <div className="max-w-7xl mx-auto px-5 lg:px-10">
+      <section className="relative overflow-hidden w-full bg-gradient-to-b from-[#edf5fd] via-[#f6faff] to-[#ebf4fc] py-16 lg:py-24 border-y border-[#d4e6f9]">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#0072bc]/40 to-transparent"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-5 lg:px-10">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <div className="suffix-tag mb-3">
               <span className="suffix-tag-dot" />
@@ -215,6 +231,8 @@ export default function HomePage() {
                 desc: 'Multi-cloud enterprise patterns across AWS and Azure, Terraform IaC, Kubernetes fabrics, and UK data sovereignty.',
                 href: '/courses?category=Technology',
                 cta: 'Browse Cloud Courses',
+                iconBg: 'bg-[#e6f1fa] text-[#0072bc] group-hover:bg-[#0072bc] group-hover:text-white',
+                topBar: 'from-[#0072bc] to-[#38bdf8]',
               },
               {
                 icon: 'security',
@@ -222,6 +240,8 @@ export default function HomePage() {
                 desc: 'Advanced Threat Intelligence, MITRE ATT&CK frameworks, incident crisis orchestration, and digital forensics.',
                 href: '/courses?category=Cyber',
                 cta: 'Browse Cyber Courses',
+                iconBg: 'bg-[#e6f8f1] text-[#17966d] group-hover:bg-[#25b787] group-hover:text-white',
+                topBar: 'from-[#25b787] to-[#34d399]',
               },
               {
                 icon: 'currency_pound',
@@ -229,6 +249,8 @@ export default function HomePage() {
                 desc: 'Micro-second execution pipelines, order book modeling, algorithmic liquidity, and FCA Market Abuse compliance.',
                 href: '/courses?category=FinTech',
                 cta: 'Browse FinTech Courses',
+                iconBg: 'bg-[#f1edfe] text-[#7c5ce6] group-hover:bg-[#8b6cf0] group-hover:text-white',
+                topBar: 'from-[#8b6cf0] to-[#a78bfa]',
               },
               {
                 icon: 'leaderboard',
@@ -236,14 +258,20 @@ export default function HomePage() {
                 desc: 'C-suite boardroom governance, IT P&L capital allocation, high-performing culture scaling, and M&A tech auditing.',
                 href: '/courses?category=Leadership',
                 cta: 'Browse Leadership',
+                iconBg: 'bg-[#fef6e6] text-[#d98a12] group-hover:bg-[#f5a623] group-hover:text-white',
+                topBar: 'from-[#f5a623] to-[#fbbf24]',
               },
             ].map((item) => (
               <div
                 key={item.title}
-                className="bg-white rounded-2xl border border-[#e2e8f0] p-6 hover:border-[#0072bc]/40 hover:-translate-y-1 hover:shadow-[0_18px_40px_-18px_rgba(0,114,188,0.22)] transition-all duration-300 flex flex-col justify-between group"
+                className="relative overflow-hidden bg-white/95 rounded-2xl border border-[#d6e7f7] p-6 hover:border-[#0072bc]/45 hover:-translate-y-1 hover:shadow-[0_18px_40px_-18px_rgba(0,114,188,0.22)] transition-all duration-300 flex flex-col justify-between group"
               >
+                <div
+                  aria-hidden="true"
+                  className={`pointer-events-none absolute top-0 inset-x-0 h-[3px] bg-gradient-to-r ${item.topBar} opacity-75 group-hover:opacity-100 transition-opacity`}
+                />
                 <div>
-                  <div className="w-12 h-12 rounded-xl bg-[#e6f1fa] text-[#0072bc] flex items-center justify-center mb-5 group-hover:bg-[#0072bc] group-hover:text-white transition-colors">
+                  <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-5 transition-colors ${item.iconBg}`}>
                     <span className="material-symbols-outlined text-[24px]">{item.icon}</span>
                   </div>
                   <h3 className="text-[18px] font-bold text-[#090d16] mb-2">
@@ -269,8 +297,12 @@ export default function HomePage() {
       {/* ========================================================================= */}
       {/* 4. FEATURED CATALOGUE ROW                                                 */}
       {/* ========================================================================= */}
-      <section className="w-full bg-white py-16 lg:py-24 border-b border-[#e2e8f0]">
-        <div className="max-w-7xl mx-auto px-5 lg:px-10">
+      <section className="relative overflow-hidden w-full bg-[#f8fafc] py-16 lg:py-24 border-b border-slate-200/80">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -left-24 top-1/3 w-[420px] h-[420px] rounded-full bg-gradient-to-tr from-[#e0e7ff]/60 via-[#e0f2fe]/50 to-transparent blur-3xl"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-5 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
             <div>
               <div className="suffix-tag mb-3">
@@ -357,9 +389,17 @@ export default function HomePage() {
       {/* ========================================================================= */}
       {/* 5. FACULTY SPOTLIGHT: Dr. Alistair Vance, PhD, CISSP                      */}
       {/* ========================================================================= */}
-      <section className="w-full bg-[#f5f9fe] py-16 lg:py-24 border-b border-[#e2e8f0]">
-        <div className="max-w-7xl mx-auto px-5 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-5">
+      <section className="relative overflow-hidden w-full bg-gradient-to-br from-[#f4f9ff] via-[#ffffff] to-[#eefaf6] py-16 lg:py-24 border-b border-[#d4e6f9]">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 h-[500px] w-[500px] rounded-full bg-gradient-to-bl from-[#e6f3ff] via-[#f4f9ff] to-transparent blur-3xl opacity-80"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-5 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="lg:col-span-5 relative">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -bottom-4 -left-4 right-8 top-6 max-w-md mx-auto rounded-[30px] bg-gradient-to-br from-[#0072bc]/18 via-[#38bdf8]/12 to-[#e8f3fc] border border-[#0072bc]/15"
+            />
             <div className="relative w-full max-w-md mx-auto aspect-square rounded-3xl overflow-hidden border-4 border-white shadow-[0_25px_60px_-20px_rgba(0,114,188,0.28)] bg-white">
               <Image
                 src={INSTRUCTORS[0].avatarUrl}
@@ -429,11 +469,11 @@ export default function HomePage() {
       </section>
 
       {/* ========================================================================= */}
-      {/* 6. CALL TO ACTION / CAMPUS ADMISSIONS (SuffixIT Brand Gradient Card)      */}
+      {/* 6. CALL TO ACTION / CAMPUS ADMISSIONS (SuffixIT Deep Sapphire Card)       */}
       {/* ========================================================================= */}
-      <section className="w-full bg-white py-16 lg:py-24">
+      <section className="w-full bg-gradient-to-b from-white to-[#f0f7fc] py-16 lg:py-24">
         <div className="max-w-7xl mx-auto px-5 lg:px-10">
-          <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#0072bc] via-[#0284c7] to-[#3cb4f0] px-6 py-14 sm:px-12 sm:py-20 text-center text-white shadow-[0_25px_60px_-20px_rgba(0,114,188,0.45)]">
+          <div className="relative rounded-3xl overflow-hidden border border-[#0ea5e9]/25 bg-gradient-to-br from-[#061c32] via-[#093258] to-[#005796] px-6 py-14 sm:px-12 sm:py-20 text-center text-white shadow-[0_26px_60px_-20px_rgba(6,28,50,0.45)]">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-0 opacity-15 suffix-dot-grid"
