@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"tertiary-fixed-dim":"#b6c4ff","outline-variant":"#44474d","inverse-surface":"#dce2f5","on-tertiary-fixed-variant":"#264191","background":"#0c1321","on-secondary":"#3c2f00","surface-dim":"#0c1321","surface-variant":"#2e3543","primary-fixed-dim":"#b9c7e4","on-error":"#690005","on-primary-fixed":"#0d1c32","secondary-fixed":"#ffe088","on-background":"#dce2f5","primary-fixed":"#d6e3ff","inverse-on-surface":"#2a303f","secondary":"#e9c349","error-container":"#93000a","on-tertiary":"#05297a","error":"#ffb4ab","primary-container":"#0a192f","on-secondary-container":"#342800","surface-container-lowest":"#070e1b","secondary-fixed-dim":"#e9c349","secondary-container":"#af8d11","surface-container-high":"#232a38","surface":"#0c1321","on-surface-variant":"#c5c6cd","on-secondary-fixed-variant":"#574500","on-primary-container":"#74829d","outline":"#8f9097","on-error-container":"#ffdad6","surface-container":"#19202d","surface-tint":"#b9c7e4","tertiary-fixed":"#dce1ff","tertiary-container":"#001449","on-primary":"#233148","tertiary":"#b6c4ff","on-secondary-fixed":"#241a00","on-primary-fixed-variant":"#39475f","on-tertiary-container":"#667ed1","on-surface":"#dce2f5","surface-container-low":"#151c29","inverse-primary":"#515f78","on-tertiary-fixed":"#00164e","primary":"#b9c7e4","surface-bright":"#323948","surface-container-highest":"#2e3543"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin":"3rem","gutter":"1.5rem","space-md":"1rem","space-xs":"0.25rem","gutter-mobile":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","margin-mobile":"1.25rem","space-xl":"2.5rem"},fontFamily:{"body-sm":["Space Grotesk"],"label-caps":["Space Grotesk"],"display-mobile":["Syne"],"title-lg":["Space Grotesk"],"headline-lg-mobile":["Syne"],"headline-sm":["Syne"],"headline-lg":["Syne"],"body-lg":["Space Grotesk"],"body-md":["Space Grotesk"],"headline-md":["Syne"],"display":["Syne"],"label-sm":["Space Grotesk"],"title-md":["Space Grotesk"]},fontSize:{"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"400"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.15em","fontWeight":"700"}],"display-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}],"title-lg":["20px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"700"}],"headline-lg-mobile":["28px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-sm":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0.01em","fontWeight":"400"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"display":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","letterSpacing":"0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-secondary/20 shadow-[0_4px_24px_rgba(7,14,27,0.7)]"><div class="h-20 w-full px-gutter flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-sm group focus:outline-none focus:ring-1 focus:ring-secondary" href="#"><div class="w-10 h-10 bg-primary-container border border-secondary/40 flex items-center justify-center"><span class="font-headline-sm text-headline-sm text-secondary font-bold tracking-tight">EH</span></div><div class="flex flex-col"><span class="font-headline-sm text-title-md text-on-surface font-bold tracking-tight">EduHeaven</span><span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">London Academy</span></div></a><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-secondary border border-secondary/30"><a aria-current="page" class="px-space-md py-space-sm font-body-sm transition-colors duration-150 bg-primary-container text-secondary border border-secondary/30" data-path="my-learning" href="#">My Learning</a><a class="px-space-md py-space-sm text-body-sm font-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors duration-150" data-path="catalogue" href="#">Catalogue</a><a class="px-space-md py-space-sm text-body-sm font-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors duration-150" data-path="certificates" href="#">Certificates</a><a class="px-space-md py-space-sm text-body-sm font-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors duration-150" data-path="community-qa" href="#">Community Q&amp;A</a><a class="px-space-md py-space-sm text-body-sm font-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors duration-150" data-path="enterprise-seats" href="#">Enterprise Seats</a></nav></div><div class="flex items-center gap-space-md"><div class="relative hidden md:block w-64 lg:w-80"><label class="sr-only" for="portal-search">Search courses, faculty, and research syllabi</label><div class="absolute inset-y-0 left-0 pl-space-md flex items-center pointer-events-none text-outline"><span class="material-symbols-outlined text-title-md">search</span></div><input class="w-full pl-10 pr-space-md py-2 bg-surface-container-lowest border border-outline-variant/40 text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-all" id="portal-search" placeholder="Search syllabus, cohorts..." type="search"/></div><button aria-label="Notifications" class="relative p-space-sm bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors focus:outline-none focus:ring-1 focus:ring-secondary" type="button"><span class="material-symbols-outlined text-title-lg">notifications</span><span aria-label="Unread notifications indicator" class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-secondary ring-2 ring-surface-container-lowest"></span></button><div class="h-8 w-px bg-outline-variant/30 hidden sm:block"></div><div class="flex items-center gap-space-md pl-space-xs"><div class="flex items-center gap-space-sm text-left cursor-pointer group focus:outline-none"><img alt="Profile" class="w-8 h-8 rounded-full object-cover border border-secondary/40 group-hover:border-secondary transition-colors" src="https://lh3.googleusercontent.com/aida/ALJJyrAe0uo2ZVfvFdxCtdjSre6gKOOqZ--CU_On9psnNzc2fHbG-zXdcr0y2JWqytdaZswD_LLsUh6VBa_aLy3CJJmSbw0xVNgjViUUac12Rllfs8QJriwgwxca14jBVPA7NnUnrja4AIwiZ3PAynp1j3_sJ8eb7gEGs4wWGNoWTyT1cJeDDVUa9PiDK7ehx7AGxSkPr2qBpg8RPSlJkFC53dx4KP3Tx_aAfO1I40YIFbmjj-4tzeeF4AUacQ"/><div class="hidden lg:flex flex-col"><span class="font-title-md text-body-sm text-on-surface font-medium leading-none">Dr. Eleanor Thorne</span><span class="font-label-caps text-label-caps text-secondary uppercase leading-tight mt-0.5">CISSP Candidate</span></div><span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors text-title-md hidden lg:inline-block">expand_more</span></div></div></div></div></header><main class="w-full pt-20 bg-surface-container-lowest min-h-screen"><div class="flex flex-col w-full">
+<!-- Executive Context Bar -->
+<div class="w-full bg-surface-container-low px-gutter py-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-md min-w-0">
+<a class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-secondary transition-colors font-body-sm text-body-sm group focus:outline-none" href="#">
+<span class="material-symbols-outlined text-title-md group-hover:-translate-x-0.5 transition-transform">arrow_back</span>
+<span>Back to Dashboard</span>
+</a>
+<span class="text-outline-variant/60">/</span>
+<span class="font-label-caps text-label-caps uppercase text-secondary tracking-widest hidden sm:inline">Executive Diploma</span>
+<span class="text-outline-variant/60 hidden sm:inline">/</span>
+<h1 class="font-title-md text-title-md text-on-surface truncate font-semibold">AWS &amp; Azure Hybrid Cloud Solutions Architect</h1>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="hidden lg:flex items-center gap-2 bg-surface-container-lowest px-3 py-1.5 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-on-surface-variant">Level 7 Regulated</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="p-2 bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors focus:outline-none" id="btn-prev-lesson" title="Previous Lesson (3.1)" type="button">
+<span class="material-symbols-outlined text-title-md">skip_previous</span>
+</button>
+<button class="p-2 bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors focus:outline-none" id="btn-next-lesson" title="Next Lesson (3.3)" type="button">
+<span class="material-symbols-outlined text-title-md">skip_next</span>
+</button>
+</div>
+<button class="px-space-md py-2 bg-secondary text-surface-container-lowest font-title-md text-body-sm font-semibold tracking-wide hover:bg-secondary-fixed transition-all shadow-md focus:outline-none flex items-center gap-2" id="btn-complete-continue" type="button">
+<span class="material-symbols-outlined text-body-md font-bold">check_circle</span>
+<span>Mark Complete &amp; Continue</span>
+</button>
+</div>
+</div>
+<!-- Primary Workspace: 2-Column Split -->
+<div class="w-full grid grid-cols-1 xl:grid-cols-12 min-h-[calc(100vh-8.5rem)] bg-surface-container-lowest">
+<!-- LEFT SIDEBAR: Course Curriculum Tree (4 cols on XL) -->
+<aside class="xl:col-span-4 bg-surface-container-low flex flex-col order-2 xl:order-1 max-h-[calc(100vh-8.5rem)] xl:sticky xl:top-20 overflow-y-auto">
+<!-- Curriculum Header & Progress -->
+<div class="p-space-lg bg-surface-container-low shrink-0 shadow-sm">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-secondary font-bold">Curriculum Roadmap</span>
+<span class="font-label-caps text-label-caps text-primary bg-primary-container px-2 py-0.5 font-bold">31 / 48 Lessons</span>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm mb-2">
+<span class="text-on-surface font-medium">AWS-AZ-802 Diploma Track</span>
+<span class="text-secondary font-bold font-title-md text-title-md">64%</span>
+</div>
+<!-- Progress Bar Container -->
+<div class="w-full h-1.5 bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-secondary transition-all duration-500 ease-out" style="width: 64%;"></div>
+</div>
+<div class="mt-3 flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-emerald-400">verified</span> 14 Credits Completed
+          </span>
+<span>8 Credits Remaining</span>
+</div>
+</div>
+<!-- Modules List Accordion -->
+<div class="flex-1 divide-y divide-surface-container-highest/40 overflow-y-auto">
+<!-- Module 1: Completed -->
+<div class="group">
+<button class="w-full text-left p-space-md bg-surface-container-low hover:bg-surface-container transition-colors flex items-start justify-between gap-3 focus:outline-none" onclick="toggleModule('mod-1-content', 'mod-1-icon')" type="button">
+<div class="flex items-start gap-3 min-w-0">
+<span class="material-symbols-outlined text-emerald-400 text-title-md shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="min-w-0">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-outline-variant block mb-0.5">Module 01 • 4/4 Complete</span>
+<span class="font-title-md text-body-sm text-on-surface font-medium block truncate">Enterprise Multi-Cloud Foundations</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-title-md shrink-0 transition-transform" id="mod-1-icon">expand_more</span>
+</button>
+<div class="hidden bg-surface-container-lowest py-1" id="mod-1-content">
+<div class="px-space-lg py-2 flex items-center justify-between text-body-sm text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="truncate pl-6 text-on-surface-variant">1.1 Cloud Operating Models: Azure CAF &amp; AWS WAF</span>
+<span class="text-label-sm font-label-sm text-outline">32m</span>
+</div>
+<div class="px-space-lg py-2 flex items-center justify-between text-body-sm text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="truncate pl-6 text-on-surface-variant">1.2 Identity Federation (Entra ID + AWS IAM IDC)</span>
+<span class="text-label-sm font-label-sm text-outline">48m</span>
+</div>
+</div>
+</div>
+<!-- Module 2: Completed -->
+<div class="group">
+<button class="w-full text-left p-space-md bg-surface-container-low hover:bg-surface-container transition-colors flex items-start justify-between gap-3 focus:outline-none" onclick="toggleModule('mod-2-content', 'mod-2-icon')" type="button">
+<div class="flex items-start gap-3 min-w-0">
+<span class="material-symbols-outlined text-emerald-400 text-title-md shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="min-w-0">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-outline-variant block mb-0.5">Module 02 • 4/4 Complete</span>
+<span class="font-title-md text-body-sm text-on-surface font-medium block truncate">IaC with Terraform &amp; Terragrunt</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-title-md shrink-0 transition-transform" id="mod-2-icon">expand_more</span>
+</button>
+<div class="hidden bg-surface-container-lowest py-1" id="mod-2-content">
+<div class="px-space-lg py-2 flex items-center justify-between text-body-sm text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="truncate pl-6 text-on-surface-variant">2.1 Modular Multi-Provider Architecture</span>
+<span class="text-label-sm font-label-sm text-outline">40m</span>
+</div>
+<div class="px-space-lg py-2 flex items-center justify-between text-body-sm text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="truncate pl-6 text-on-surface-variant">2.2 Terragrunt Remote State Locking</span>
+<span class="text-label-sm font-label-sm text-outline">55m</span>
+</div>
+</div>
+</div>
+<!-- Module 3: Active (Current Focus) -->
+<div class="bg-surface-container">
+<div class="p-space-md bg-surface-container-high flex items-start justify-between gap-3">
+<div class="flex items-start gap-3 min-w-0">
+<span class="material-symbols-outlined text-secondary text-title-md shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+<div class="min-w-0">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-secondary font-bold block mb-0.5">Module 03 • Current Section</span>
+<span class="font-title-md text-body-sm text-on-surface font-bold block truncate">Hybrid Interconnects &amp; Transit Gateway</span>
+</div>
+</div>
+<span class="font-label-caps text-[10px] bg-secondary/20 text-secondary px-2 py-0.5 font-bold uppercase tracking-wider">Active</span>
+</div>
+<!-- Module 3 Sub-lessons -->
+<div class="bg-surface-container-lowest divide-y divide-surface-container-highest/20">
+<!-- 3.1 Completed Lesson -->
+<a class="px-space-md py-3 flex items-center justify-between gap-2 hover:bg-surface-container-low transition-colors group" href="#">
+<div class="flex items-center gap-3 min-w-0">
+<span class="material-symbols-outlined text-emerald-400 text-body-md shrink-0" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="min-w-0">
+<span class="font-body-sm text-body-sm text-on-surface-variant group-hover:text-on-surface block truncate">3.1 Cloud Governance &amp; London Org Hierarchy</span>
+<span class="font-label-sm text-label-sm text-outline">Lecture Video • 45m</span>
+</div>
+</div>
+<span class="font-label-caps text-[10px] text-emerald-400 font-bold shrink-0">Done</span>
+</a>
+<!-- 3.2 Now Playing (Selected) -->
+<div class="px-space-md py-3 flex items-center justify-between gap-2 bg-primary-container shadow-[inset_3px_0_0_0_#e9c349]">
+<div class="flex items-center gap-3 min-w-0">
+<span class="material-symbols-outlined text-secondary text-body-md shrink-0 animate-pulse">radio_button_checked</span>
+<div class="min-w-0">
+<span class="font-title-md text-body-sm text-secondary font-bold block truncate">3.2 Multi-Region Hybrid Topology &amp; Transit Gateway</span>
+<span class="font-label-sm text-label-sm text-primary-fixed-dim">Now Playing • 18m 20s</span>
+</div>
+</div>
+<span class="font-label-caps text-label-caps bg-secondary text-surface-container-lowest px-1.5 py-0.5 font-extrabold uppercase shrink-0">Live</span>
+</div>
+<!-- 3.3 Upcoming Lesson -->
+<a class="px-space-md py-3 flex items-center justify-between gap-2 hover:bg-surface-container-low transition-colors group" href="#">
+<div class="flex items-center gap-3 min-w-0">
+<span class="material-symbols-outlined text-outline text-body-md shrink-0">schedule</span>
+<div class="min-w-0">
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-secondary transition-colors block truncate">3.3 Zero-Trust Network Security &amp; IPSec Mesh</span>
+<span class="font-label-sm text-label-sm text-outline">Deep Dive • 60m</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-title-md">navigate_next</span>
+</a>
+<!-- 3.4 Hands-on Lab -->
+<a class="px-space-md py-3 flex items-center justify-between gap-2 hover:bg-surface-container-low transition-colors group" href="#">
+<div class="flex items-center gap-3 min-w-0">
+<span class="material-symbols-outlined text-secondary-container text-body-md shrink-0">terminal</span>
+<div class="min-w-0">
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-secondary transition-colors block truncate">3.4 Hands-on Lab: AWS-Azure Transit Peering Mesh</span>
+<span class="font-label-sm text-label-sm text-secondary-container font-medium">Graded Practical Lab • 90m</span>
+</div>
+</div>
+<span class="font-label-caps text-[10px] border-0 bg-secondary/10 text-secondary px-1.5 py-0.5 font-bold uppercase shrink-0">Graded</span>
+</a>
+</div>
+</div>
+<!-- Module 4: Locked -->
+<div class="p-space-md bg-surface-container-low opacity-60 flex items-center justify-between gap-3 cursor-not-allowed">
+<div class="flex items-center gap-3 min-w-0">
+<span class="material-symbols-outlined text-outline text-title-md shrink-0">lock</span>
+<div class="min-w-0">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-outline block mb-0.5">Module 04 • Locked</span>
+<span class="font-title-md text-body-sm text-on-surface-variant font-medium block truncate">High-Availability Storage &amp; Active-Active DR</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-outline shrink-0">Unlocks post-Lab 3.4</span>
+</div>
+<!-- Module 5: Locked -->
+<div class="p-space-md bg-surface-container-low opacity-60 flex items-center justify-between gap-3 cursor-not-allowed">
+<div class="flex items-center gap-3 min-w-0">
+<span class="material-symbols-outlined text-outline text-title-md shrink-0">lock</span>
+<div class="min-w-0">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-outline block mb-0.5">Module 05 • Locked</span>
+<span class="font-title-md text-body-sm text-on-surface-variant font-medium block truncate">Cap-Stone Defence &amp; UK Executive Board Review</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-outline shrink-0">6 Lessons</span>
+</div>
+</div>
+<!-- Instructor Support Callout -->
+<div class="p-space-md bg-surface-container-lowest shadow-inner mt-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary">support_agent</span>
+</div>
+<div class="min-w-0">
+<span class="font-title-md text-body-sm text-on-surface font-semibold block truncate">Course Academic Tutor</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Dr. Alistair Vance • Office Hours Live</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- RIGHT/MAIN CONTENT AREA: Player + Workspace (8 cols on XL) -->
+<main class="xl:col-span-8 flex flex-col order-1 xl:order-2 bg-surface-container-lowest overflow-y-auto">
+<!-- Video Player Canvas Container -->
+<div class="w-full bg-surface-container-lowest relative group">
+<!-- Video Viewport / Poster Visual -->
+<div class="relative w-full aspect-video bg-black flex items-center justify-center overflow-hidden">
+<!-- Background Simulated Video Stream -->
+<div class="absolute inset-0 bg-gradient-to-t from-black via-surface-container-lowest/70 to-transparent z-10 pointer-events-none"></div>
+<!-- Abstract Architectural Topology Diagram as Video Frame -->
+<div class="absolute inset-0 flex items-center justify-center scale-95 opacity-85">
+<svg class="w-full h-full max-w-2xl text-on-surface" fill="none" viewbox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="gold-glow" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#E9C349" stop-opacity="0.8"></stop>
+<stop offset="100%" stop-color="#AF8D11" stop-opacity="0.2"></stop>
+</lineargradient>
+<lineargradient id="cloud-glow" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#0A192F"></stop>
+<stop offset="100%" stop-color="#19202D"></stop>
+</lineargradient>
+</defs>
+<!-- London Gateway Mesh Diagram Mock -->
+<rect fill="url(#cloud-glow)" height="280" stroke="#E9C349" stroke-dasharray="4 2" stroke-width="1.5" width="280" x="50" y="80"></rect>
+<text fill="#E9C349" font-family="Space Grotesk" font-size="12" font-weight="700" letter-spacing="1" x="70" y="110">AWS VPC (eu-west-2 London)</text>
+<rect fill="#070E1B" height="50" stroke="#8F9097" stroke-width="1" width="100" x="80" y="140"></rect>
+<text fill="#DCE2F5" font-family="Space Grotesk" font-size="11" x="92" y="170">Private App Subnet</text>
+<rect fill="#070E1B" height="50" stroke="#8F9097" stroke-width="1" width="110" x="200" y="140"></rect>
+<text fill="#DCE2F5" font-family="Space Grotesk" font-size="11" x="210" y="170">Transit Hub ENI</text>
+<!-- Central Transit Gateway Node -->
+<circle cx="400" cy="220" fill="#0A192F" r="48" stroke="#E9C349" stroke-width="2"></circle>
+<text fill="#E9C349" font-family="Syne" font-size="14" font-weight="700" x="372" y="215">TGW-HUB</text>
+<text fill="#C5C6CD" font-family="Space Grotesk" font-size="10" x="368" y="235">BGP ASN: 64512</text>
+<!-- Azure VNet Box -->
+<rect fill="url(#cloud-glow)" height="280" stroke="#B6C4FF" stroke-dasharray="4 2" stroke-width="1.5" width="280" x="470" y="80"></rect>
+<text fill="#B6C4FF" font-family="Space Grotesk" font-size="12" font-weight="700" letter-spacing="1" x="490" y="110">AZURE VNET (UK South London)</text>
+<rect fill="#070E1B" height="50" stroke="#8F9097" stroke-width="1" width="110" x="490" y="140"></rect>
+<text fill="#DCE2F5" font-family="Space Grotesk" font-size="11" x="502" y="170">ExpressRoute GW</text>
+<rect fill="#070E1B" height="50" stroke="#8F9097" stroke-width="1" width="110" x="620" y="140"></rect>
+<text fill="#DCE2F5" font-family="Space Grotesk" font-size="11" x="630" y="170">Core Hub Spoke</text>
+<!-- Connecting Datapaths -->
+<line stroke="#E9C349" stroke-width="2" x1="255" x2="360" y1="190" y2="210"></line>
+<line stroke="#B6C4FF" stroke-width="2" x1="448" x2="545" y1="210" y2="190"></line>
+<circle class="animate-ping" cx="310" cy="200" fill="#E9C349" r="3"></circle>
+<circle class="animate-ping" cx="495" cy="200" fill="#B6C4FF" r="3"></circle>
+<rect fill="#070E1B" height="40" stroke="#E9C349" stroke-width="1" width="200" x="300" y="320"></rect>
+<text fill="#E9C349" font-family="Space Grotesk" font-size="11" font-weight="600" x="320" y="345">IPSec Mesh Active (AES-256)</text>
+</svg>
+</div>
+<!-- Watermark / Stream Authentication Flag (Top Left) -->
+<div class="absolute top-4 left-4 z-20 flex items-center gap-2 bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1.5 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface tracking-wider">Signed CDN Token: Active</span>
+<span class="text-outline-variant text-[10px]">•</span>
+<span class="font-label-caps text-label-caps text-secondary">1080p 60fps</span>
+</div>
+<!-- Video Title Overlay (Top Right) -->
+<div class="absolute top-4 right-4 z-20 hidden md:flex items-center gap-2 bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1.5">
+<span class="font-label-caps text-label-caps uppercase text-outline">Instructor:</span>
+<span class="font-title-md text-body-sm text-on-surface">Dr. Alistair Vance, CISSP</span>
+</div>
+<!-- Central Play / Pause Big Trigger (Micro-interaction) -->
+<button aria-label="Play or Pause Video" class="relative z-20 w-16 h-16 bg-secondary text-surface-container-lowest flex items-center justify-center hover:scale-105 active:scale-95 transition-all shadow-[0_0_30px_rgba(233,195,73,0.35)] focus:outline-none" id="main-play-btn" type="button">
+<span class="material-symbols-outlined text-headline-sm font-bold" id="main-play-icon">pause</span>
+</button>
+<!-- Custom Dark Video Controls Bar -->
+<div class="absolute bottom-0 inset-x-0 z-30 p-space-md bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/95 to-transparent flex flex-col gap-2">
+<!-- Timeline Scrub Bar -->
+<div class="w-full flex items-center gap-3">
+<span class="font-body-sm text-label-sm text-on-surface font-mono" id="current-time">12:45</span>
+<div class="relative flex-1 h-2 bg-surface-variant cursor-pointer group/bar" id="timeline-container">
+<!-- Buffer progress -->
+<div class="absolute inset-y-0 left-0 bg-outline-variant/60" style="width: 82%;"></div>
+<!-- Playback progress -->
+<div class="absolute inset-y-0 left-0 bg-secondary" style="width: 69.5%;"></div>
+<!-- Scrubber Handle -->
+<div class="absolute top-1/2 -translate-y-1/2 left-[69.5%] w-3.5 h-3.5 bg-secondary shadow-md scale-100 group-hover/bar:scale-125 transition-transform"></div>
+</div>
+<span class="font-body-sm text-label-sm text-outline-variant font-mono">18:20</span>
+</div>
+<!-- Controls Row -->
+<div class="flex items-center justify-between pt-1">
+<!-- Left Controls -->
+<div class="flex items-center gap-space-sm">
+<button class="text-on-surface hover:text-secondary transition-colors p-1" title="Rewind 10s" type="button">
+<span class="material-symbols-outlined text-title-lg">replay_10</span>
+</button>
+<button class="text-on-surface hover:text-secondary transition-colors p-1" id="btn-toggle-play" title="Play / Pause" type="button">
+<span class="material-symbols-outlined text-headline-sm" id="btn-play-icon">pause</span>
+</button>
+<button class="text-on-surface hover:text-secondary transition-colors p-1" title="Forward 10s" type="button">
+<span class="material-symbols-outlined text-title-lg">forward_10</span>
+</button>
+<!-- Volume Bar -->
+<div class="flex items-center gap-1.5 ml-2 group/vol">
+<button class="text-on-surface hover:text-secondary transition-colors" title="Mute/Unmute" type="button">
+<span class="material-symbols-outlined text-title-lg">volume_up</span>
+</button>
+<div class="w-16 h-1 bg-surface-variant relative cursor-pointer">
+<div class="h-full bg-on-surface group-hover/vol:bg-secondary transition-colors" style="width: 75%;"></div>
+</div>
+</div>
+</div>
+<!-- Right Controls -->
+<div class="flex items-center gap-space-md">
+<!-- Speed Selector -->
+<div class="relative">
+<button class="font-body-sm text-label-sm font-bold text-on-surface hover:text-secondary px-2 py-1 bg-surface-container transition-colors" id="speed-btn" type="button">
+                    1.25x
+                  </button>
+</div>
+<!-- CC Toggle -->
+<button class="font-label-caps text-label-caps px-2 py-0.5 bg-secondary text-surface-container-lowest font-bold" title="Subtitles Active" type="button">
+                  CC [UK]
+                </button>
+<!-- Auto-advance Toggle -->
+<div class="hidden sm:flex items-center gap-2 pl-2">
+<span class="font-label-caps text-label-caps uppercase text-outline">Auto-Next</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-8 h-4 bg-surface-variant peer-checked:bg-secondary transition-colors"></div>
+<div class="absolute left-0.5 top-0.5 w-3 h-3 bg-surface-container-lowest peer-checked:translate-x-4 transition-transform"></div>
+</label>
+</div>
+<!-- Fullscreen -->
+<button class="text-on-surface hover:text-secondary transition-colors p-1" title="Toggle Fullscreen" type="button">
+<span class="material-symbols-outlined text-title-lg">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Lesson Meta Header Below Player -->
+<div class="p-space-lg bg-surface-container-low flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-sm">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest font-bold">Lesson 3.2</span>
+<span class="text-outline">•</span>
+<span class="font-label-sm text-label-sm text-outline">Direct Cloud Connect &amp; Transit Mesh</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">
+              Multi-Region Hybrid Topology &amp; AWS Transit Gateway Peering with Azure vWAN
+            </h2>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="px-space-md py-2 bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-title-md">bookmark</span>
+<span>Bookmark</span>
+</button>
+<button class="px-space-md py-2 bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-body-sm text-body-sm flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-title-md">share</span>
+<span>Share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Tabbed Interactive Lesson Workspace -->
+<div class="flex-1 flex flex-col bg-surface-container-lowest">
+<!-- Tab Navigation Bar -->
+<div class="bg-surface-container px-gutter flex items-center gap-space-xs overflow-x-auto shadow-sm">
+<button class="workspace-tab active-tab px-space-md py-3 font-title-md text-body-sm font-semibold transition-all whitespace-nowrap text-secondary bg-primary-container shadow-[inset_0_-2px_0_0_#e9c349]" onclick="switchTab('tab-overview', this)" type="button">
+            Overview &amp; Code Snippets
+          </button>
+<button class="workspace-tab px-space-md py-3 font-title-md text-body-sm font-semibold transition-all whitespace-nowrap text-on-surface-variant hover:text-on-surface" onclick="switchTab('tab-transcript', this)" type="button">
+            Live Transcript
+          </button>
+<button class="workspace-tab px-space-md py-3 font-title-md text-body-sm font-semibold transition-all whitespace-nowrap text-on-surface-variant hover:text-on-surface" onclick="switchTab('tab-notes', this)" type="button">
+            Personal Notes (3)
+          </button>
+<button class="workspace-tab px-space-md py-3 font-title-md text-body-sm font-semibold transition-all whitespace-nowrap text-on-surface-variant hover:text-on-surface flex items-center gap-1.5" onclick="switchTab('tab-qa', this)" type="button">
+<span>Q&amp;A Thread</span>
+<span class="bg-secondary/20 text-secondary text-label-sm px-1.5 py-0.2 font-bold">12</span>
+</button>
+<button class="workspace-tab px-space-md py-3 font-title-md text-body-sm font-semibold transition-all whitespace-nowrap text-emerald-400 hover:text-emerald-300 flex items-center gap-1.5" onclick="switchTab('tab-sandbox', this)" type="button">
+<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+<span>Cloud Sandbox</span>
+</button>
+</div>
+<!-- Tab Contents Area -->
+<div class="p-space-lg flex-1">
+<!-- TAB 1: OVERVIEW & CODE SNIPPETS -->
+<div class="tab-pane space-y-space-lg" id="tab-overview">
+<!-- Sandbox Alert Banner -->
+<div class="p-space-md bg-primary-container flex flex-col sm:flex-row sm:items-center justify-between gap-space-md shadow-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-headline-sm">cloud_sync</span>
+<div>
+<h4 class="font-title-md text-body-sm text-on-surface font-bold">Dedicated Ephemeral Lab Environment Available</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dual AWS eu-west-2 &amp; Azure UK South resource groups deployed and pre-authenticated.</p>
+</div>
+</div>
+<button class="px-space-md py-2 bg-secondary text-surface-container-lowest font-body-sm text-body-sm font-bold tracking-wide uppercase shrink-0 hover:bg-secondary-fixed transition-colors" onclick="switchTab('tab-sandbox', document.querySelectorAll('.workspace-tab')[4])" type="button">
+                Open Cloud Sandbox
+              </button>
+</div>
+<!-- Architecture Summary -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg">
+<div class="lg:col-span-2 space-y-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Architectural Strategy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  In this session, Dr. Vance walks through configuring automated route propagation between an AWS Transit Gateway located in the London region (<code class="bg-surface-container-high px-1 py-0.5 text-secondary font-mono text-body-sm">eu-west-2</code>) and an Azure Virtual WAN Hub in <code class="bg-surface-container-high px-1 py-0.5 text-secondary font-mono text-body-sm">uk-south</code> using redundant BGP peering sessions over IPsec VPN tunnels with static fallback routing.
+                </p>
+<div class="space-y-2">
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Key Architecture Takeaways:</h4>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-title-md shrink-0 mt-0.5">arrow_right_alt</span>
+<span>Configuring dual Autonomous System Numbers (ASN: 64512 for AWS, ASN: 65515 for Azure vWAN) to eliminate AS-path loops.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-title-md shrink-0 mt-0.5">arrow_right_alt</span>
+<span>Enabling Equal-Cost Multi-Path (ECMP) routing on AWS TGW to aggregate tunnel bandwidth to 2.5 Gbps.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-title-md shrink-0 mt-0.5">arrow_right_alt</span>
+<span>Deploying Terragrunt orchestration templates to ensure identical CIDR blocks are not double-allocated in corporate IPAM.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Asset Downloads Widget -->
+<div class="bg-surface-container-low p-space-md space-y-space-md self-start shadow-sm">
+<span class="font-label-caps text-label-caps uppercase text-secondary font-bold tracking-widest block">Executive Artifacts</span>
+<div class="space-y-2">
+<a class="p-3 bg-surface-container-lowest hover:bg-surface-container transition-colors flex items-center justify-between group" href="#">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-secondary text-title-md shrink-0">schema</span>
+<div class="truncate">
+<span class="font-title-md text-body-sm text-on-surface block truncate">TGW-vWAN-Topology.svg</span>
+<span class="font-label-sm text-label-sm text-outline">Vector Diagram • 840 KB</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors">download</span>
+</a>
+<a class="p-3 bg-surface-container-lowest hover:bg-surface-container transition-colors flex items-center justify-between group" href="#">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-secondary text-title-md shrink-0">terminal</span>
+<div class="truncate">
+<span class="font-title-md text-body-sm text-on-surface block truncate">hybrid_mesh_manifest.tf</span>
+<span class="font-label-sm text-label-sm text-outline">Terraform HCL • 14 KB</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors">download</span>
+</a>
+<a class="p-3 bg-surface-container-lowest hover:bg-surface-container transition-colors flex items-center justify-between group" href="#">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-secondary text-title-md shrink-0">policy</span>
+<div class="truncate">
+<span class="font-title-md text-body-sm text-on-surface block truncate">NCSC_Cloud_Security_Guide.pdf</span>
+<span class="font-label-sm text-label-sm text-outline">Official Standard • 3.2 MB</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors">download</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Terraform HCL Snippet Box -->
+<div class="space-y-2">
+<div class="flex items-center justify-between bg-surface-container-high px-space-md py-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-title-md">code</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-on-surface font-bold">main.tf • AWS Transit Gateway Peering Resource</span>
+</div>
+<button class="text-body-sm font-body-sm text-secondary hover:text-secondary-fixed transition-colors flex items-center gap-1" onclick="navigator.clipboard.writeText(document.getElementById('code-sample').innerText); this.innerHTML='&lt;span class=\'material-symbols-outlined text-body-sm\'&gt;done&lt;/span&gt; Copied!'" type="button">
+<span class="material-symbols-outlined text-body-sm">content_copy</span>
+<span>Copy HCL</span>
+</button>
+</div>
+<pre class="bg-surface-container-lowest p-space-md text-primary font-mono text-body-sm overflow-x-auto leading-relaxed shadow-inner" id="code-sample"><code><span class="text-outline-variant"># London Sovereign Multi-Cloud Transit Interconnect</span>
+<span class="text-secondary">resource</span> <span class="text-secondary-fixed">"aws_ec2_transit_gateway"</span> <span class="text-tertiary">"london_tgw"</span> {
+  description                     = <span class="text-primary-fixed-dim">"EduHeaven Executive Core Hub eu-west-2"</span>
+  amazon_side_asn                 = <span class="text-secondary">64512</span>
+  auto_accept_shared_attachments  = <span class="text-primary-fixed-dim">"disable"</span>
+  default_route_table_association = <span class="text-primary-fixed-dim">"enable"</span>
+  default_route_table_propagation = <span class="text-primary-fixed-dim">"enable"</span>
+  dns_support                     = <span class="text-primary-fixed-dim">"enable"</span>
+  vpn_ecmp_support                = <span class="text-primary-fixed-dim">"enable"</span>
+
+  tags = {
+    Name        = <span class="text-primary-fixed-dim">"eh-uk-tgw-core"</span>
+    Environment = <span class="text-primary-fixed-dim">"Executive-Production"</span>
+    Compliance  = <span class="text-primary-fixed-dim">"UK-Official-Sensitive"</span>
+  }
+}
+
+<span class="text-secondary">resource</span> <span class="text-secondary-fixed">"aws_customer_gateway"</span> <span class="text-tertiary">"azure_vwan_peer"</span> {
+  bgp_asn    = <span class="text-secondary">65515</span>
+  ip_address = <span class="text-primary-fixed-dim">"51.140.88.24"</span> <span class="text-outline-variant"># Azure London Public VIP</span>
+  type       = <span class="text-primary-fixed-dim">"ipsec.1"</span>
+
+  tags = {
+    Name = <span class="text-primary-fixed-dim">"eh-azure-london-gateway"</span>
+  }
+}</code></pre>
+</div>
+</div>
+<!-- TAB 2: LIVE INTERACTIVE TRANSCRIPT -->
+<div class="tab-pane hidden space-y-space-md" id="tab-transcript">
+<!-- Transcript Search Bar -->
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute inset-y-0 left-3 flex items-center pointer-events-none text-outline">search</span>
+<input class="w-full bg-surface-container-low pl-10 pr-space-md py-2 text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="Search transcript terms (e.g. 'ASN', 'BGP', 'BGP Route')..." type="text"/>
+</div>
+<!-- WebVTT Line Entries -->
+<div class="space-y-3 font-body-md text-body-md divide-y divide-surface-container-highest/20">
+<div class="pt-3 flex items-start gap-space-md group hover:bg-surface-container-low p-2 transition-colors cursor-pointer" onclick="jumpToTime('11:04')">
+<span class="font-mono text-body-sm text-secondary bg-surface-container px-2 py-0.5 shrink-0 group-hover:bg-secondary group-hover:text-surface-container-lowest transition-colors">11:04</span>
+<p class="text-on-surface-variant group-hover:text-on-surface transition-colors leading-relaxed">
+                  Notice that on the Azure Virtual WAN edge router, we must configure custom BGP Autonomous System Numbers to prevent AS-Path looping across our direct interconnect.
+                </p>
+</div>
+<div class="pt-3 flex items-start gap-space-md bg-primary-container/40 p-2 border-l-2 border-secondary cursor-pointer" onclick="jumpToTime('12:45')">
+<span class="font-mono text-body-sm text-secondary bg-secondary/20 px-2 py-0.5 shrink-0 font-bold">12:45</span>
+<p class="text-on-surface font-medium leading-relaxed">
+                  Now, looking at the screen topology: we establish two distinct tunnel interfaces between the AWS eu-west-2 Transit Gateway and Azure’s UK South Hub gateway.
+                </p>
+</div>
+<div class="pt-3 flex items-start gap-space-md group hover:bg-surface-container-low p-2 transition-colors cursor-pointer" onclick="jumpToTime('14:10')">
+<span class="font-mono text-body-sm text-secondary bg-surface-container px-2 py-0.5 shrink-0 group-hover:bg-secondary group-hover:text-surface-container-lowest transition-colors">14:10</span>
+<p class="text-on-surface-variant group-hover:text-on-surface transition-colors leading-relaxed">
+                  By enabling Equal-Cost Multi-Path or ECMP on the transit gateway attachment, each tunnel automatically balances throughput up to the 1.25 Gigabit ceiling per IPsec association.
+                </p>
+</div>
+<div class="pt-3 flex items-start gap-space-md group hover:bg-surface-container-low p-2 transition-colors cursor-pointer" onclick="jumpToTime('16:30')">
+<span class="font-mono text-body-sm text-secondary bg-surface-container px-2 py-0.5 shrink-0 group-hover:bg-secondary group-hover:text-surface-container-lowest transition-colors">16:30</span>
+<p class="text-on-surface-variant group-hover:text-on-surface transition-colors leading-relaxed">
+                  In lesson 3.3 next, we will review the automated failover behaviors when the primary IPSec security association renegotiates Phase 2 key exchanges.
+                </p>
+</div>
+</div>
+</div>
+<!-- TAB 3: PERSONAL NOTES & BOOKMARKS -->
+<div class="tab-pane hidden space-y-space-md" id="tab-notes">
+<div class="p-space-md bg-surface-container-low space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps uppercase text-secondary font-bold">Record Timestamped Note</span>
+<span class="font-mono text-body-sm text-primary font-bold">Marker: 12:45</span>
+</div>
+<textarea class="w-full bg-surface-container-lowest p-3 text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="Draft your technical notes, compliance considerations, or questions for oral defense..." rows="3"></textarea>
+<div class="flex justify-between items-center">
+<button class="text-body-sm font-body-sm text-outline hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-title-md">download</span>
+<span>Export All to Markdown (.md)</span>
+</button>
+<button class="px-space-md py-1.5 bg-secondary text-surface-container-lowest font-body-sm text-body-sm font-semibold hover:bg-secondary-fixed transition-colors" type="button">
+                  Save Note
+                </button>
+</div>
+</div>
+<!-- Existing Saved Notes List -->
+<div class="space-y-3">
+<div class="p-space-md bg-surface-container-low flex items-start justify-between gap-space-md">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="bg-surface-container px-2 py-0.5 text-secondary font-mono text-label-sm font-bold">04:18</span>
+<span class="font-title-md text-body-sm text-on-surface font-semibold">BGP ASN Range Allocation Warning</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Remember that 65515 is reserved by Azure Virtual WAN default instances. Do not assign it to on-premise CSR1000v test routers.</p>
+</div>
+<button class="text-outline-variant hover:text-error transition-colors p-1" title="Delete note" type="button">
+<span class="material-symbols-outlined text-title-md">delete</span>
+</button>
+</div>
+<div class="p-space-md bg-surface-container-low flex items-start justify-between gap-space-md">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="bg-surface-container px-2 py-0.5 text-secondary font-mono text-label-sm font-bold">09:52</span>
+<span class="font-title-md text-body-sm text-on-surface font-semibold">UK Sovereign Data Localization</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Must verify encryption-in-transit cipher suite satisfies NCSC Cloud Security Principle 1 (Data in transit protection).</p>
+</div>
+<button class="text-outline-variant hover:text-error transition-colors p-1" title="Delete note" type="button">
+<span class="material-symbols-outlined text-title-md">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- TAB 4: LESSON DISCUSSION & Q&A -->
+<div class="tab-pane hidden space-y-space-md" id="tab-qa">
+<!-- Question Trigger Input -->
+<div class="p-space-md bg-surface-container-low flex items-center gap-3">
+<input class="flex-1 bg-surface-container-lowest px-4 py-2 text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="Ask Dr. Vance or senior cohort peers regarding hybrid peering..." type="text"/>
+<button class="px-space-md py-2 bg-secondary text-surface-container-lowest font-body-sm text-body-sm font-semibold hover:bg-secondary-fixed transition-colors whitespace-nowrap" type="button">
+                Ask Question
+              </button>
+</div>
+<!-- Q&A Thread -->
+<div class="space-y-4">
+<!-- Thread Item -->
+<div class="bg-surface-container-low p-space-md space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center font-bold text-on-surface text-label-sm">
+                      MR
+                    </div>
+<div>
+<span class="font-title-md text-body-sm text-on-surface font-semibold">Marcus Reid</span>
+<span class="font-label-caps text-[10px] bg-surface-container text-on-surface-variant px-1.5 py-0.5 ml-2">Cohort London-24</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-outline">2 hours ago</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  When peering AWS Transit Gateway with Azure vWAN across London, does the BGP hold-down timer impact failover SLAs during an availability zone outage?
+                </p>
+<!-- Instructor Official Reply -->
+<div class="ml-6 p-3 bg-surface-container-lowest border-l-2 border-secondary space-y-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-body-sm text-secondary font-bold">Dr. Alistair Vance, CISSP</span>
+<span class="font-label-caps text-[10px] bg-secondary/20 text-secondary px-1.5 py-0.2 font-extrabold uppercase">Academy Faculty</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">1 hour ago</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-relaxed">
+                    Excellent inquiry Marcus. By default, BGP keepalive is 30s with a 90s hold timer. However, in our Terragrunt lab configuration in section 3.4, we configure BFD (Bidirectional Forwarding Detection) with 300ms intervals, giving sub-second failover across tunnels.
+                  </p>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 5: DEDICATED CLOUD SANDBOX WIDGET -->
+<div class="tab-pane hidden space-y-space-md" id="tab-sandbox">
+<div class="p-space-lg bg-surface-container-low space-y-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md bg-surface-container-lowest p-space-md shadow-sm">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-emerald-400 animate-pulse"></span>
+<span class="font-title-md text-title-md text-on-surface font-bold">Live Ephemeral Sandbox: Active</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Session allocated under UK Sovereign Tenant #LON-092. Leased for practical validation.</p>
+</div>
+<div class="flex items-center gap-3">
+<div class="text-right">
+<span class="font-label-caps text-label-caps uppercase text-outline block">Lease Time Remaining</span>
+<span class="font-mono text-title-md text-secondary font-bold">01h : 42m : 18s</span>
+</div>
+<button class="px-space-md py-2 bg-secondary text-surface-container-lowest font-body-sm text-body-sm font-bold uppercase tracking-wider hover:bg-secondary-fixed transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-title-md">terminal</span>
+<span>Launch Web Terminal</span>
+</button>
+</div>
+</div>
+<!-- Sandbox Status Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="p-space-md bg-surface-container-lowest space-y-1">
+<span class="font-label-caps text-label-caps uppercase text-outline">AWS Sandbox Account</span>
+<div class="font-mono text-body-sm text-on-surface font-semibold truncate">8921-0491-3829 (eu-west-2)</div>
+<span class="font-label-sm text-emerald-400 text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check</span> IAM Role: SolutionArchitect-L7
+                  </span>
+</div>
+<div class="p-space-md bg-surface-container-lowest space-y-1">
+<span class="font-label-caps text-label-caps uppercase text-outline">Azure Subscription</span>
+<div class="font-mono text-body-sm text-on-surface font-semibold truncate">sub-lon-prod-sandbox-04</div>
+<span class="font-label-sm text-emerald-400 text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check</span> Contributor: Direct London
+                  </span>
+</div>
+<div class="p-space-md bg-surface-container-lowest space-y-1">
+<span class="font-label-caps text-label-caps uppercase text-outline">Terraform Cloud Runner</span>
+<div class="font-mono text-body-sm text-on-surface font-semibold truncate">v1.9.5-linux-amd64</div>
+<span class="font-label-sm text-secondary text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">sync</span> State Lock: Healthy
+                  </span>
+</div>
+</div>
+<!-- Terminal Preview Window -->
+<div class="bg-black p-space-md font-mono text-body-sm text-on-surface space-y-1 shadow-inner">
+<div class="text-outline-variant">EduHeaven Academy Sovereign Shell - Session id: sandbox_session_92837</div>
+<div class="text-secondary">$ terraform plan -target=module.hybrid_transit_gateway</div>
+<div class="text-on-surface-variant">Refreshing Terraform state in-memory prior to plan...</div>
+<div class="text-primary-fixed-dim">[aws_ec2_transit_gateway.london_tgw]: Refreshing state... [id=tgw-09f8c821ea]</div>
+<div class="text-emerald-400">Plan: 2 to add, 0 to change, 0 to destroy. Changes match Lesson 3.2 blueprint.</div>
+<div class="text-outline-variant flex items-center gap-1">
+<span>admin@eduk-cloud-terminal:~$</span>
+<span class="w-2 h-4 bg-secondary inline-block animate-pulse"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+<script>
+  function switchTab(tabId, el) {
+    document.querySelectorAll('.tab-pane').forEach(function(pane) {
+      pane.classList.add('hidden');
+    });
+    var activePane = document.getElementById(tabId);
+    if (activePane) activePane.classList.remove('hidden');
+
+    document.querySelectorAll('.workspace-tab').forEach(function(btn) {
+      btn.classList.remove('text-secondary', 'bg-primary-container', 'shadow-[inset_0_-2px_0_0_#e9c349]');
+      btn.classList.add('text-on-surface-variant');
+    });
+
+    if (el) {
+      el.classList.remove('text-on-surface-variant');
+      el.classList.add('text-secondary', 'bg-primary-container', 'shadow-[inset_0_-2px_0_0_#e9c349]');
+    }
+  }
+
+  function toggleModule(contentId, iconId) {
+    var content = document.getElementById(contentId);
+    var icon = document.getElementById(iconId);
+    if (!content) return;
+    if (content.classList.contains('hidden')) {
+      content.classList.remove('hidden');
+      if (icon) icon.style.transform = 'rotate(180deg)';
+    } else {
+      content.classList.add('hidden');
+      if (icon) icon.style.transform = 'rotate(0deg)';
+    }
+  }
+
+  function jumpToTime(timestampStr) {
+    var currentTimeEl = document.getElementById('current-time');
+    if (currentTimeEl) currentTimeEl.innerText = timestampStr;
+  }
+
+  // Interactive Play/Pause Toggle Simulation
+  var isPlaying = true;
+  var mainPlayBtn = document.getElementById('main-play-btn');
+  var mainPlayIcon = document.getElementById('main-play-icon');
+  var btnTogglePlay = document.getElementById('btn-toggle-play');
+  var btnPlayIcon = document.getElementById('btn-play-icon');
+
+  function togglePlayState() {
+    isPlaying = !isPlaying;
+    var iconName = isPlaying ? 'pause' : 'play_arrow';
+    if (mainPlayIcon) mainPlayIcon.innerText = iconName;
+    if (btnPlayIcon) btnPlayIcon.innerText = iconName;
+  }
+
+  if (mainPlayBtn) mainPlayBtn.addEventListener('click', togglePlayState);
+  if (btnTogglePlay) btnTogglePlay.addEventListener('click', togglePlayState);
+
+  // Mark as Complete micro-interaction
+  var completeBtn = document.getElementById('btn-complete-continue');
+  if (completeBtn) {
+    completeBtn.addEventListener('click', function() {
+      this.classList.remove('bg-secondary', 'text-surface-container-lowest');
+      this.classList.add('bg-emerald-500', 'text-white');
+      this.innerHTML = '<span class="material-symbols-outlined text-body-md font-bold">check</span><span>Completed! Loading 3.3...</span>';
+      setTimeout(function() {
+        alert("Lesson 3.2 recorded to EduHeaven Academic Transcript. Advancing to Lesson 3.3: Zero-Trust Network Security.");
+      }, 600);
+    });
+  }
+</script></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/20 pt-space-xl pb-space-lg"><div class="w-full px-gutter max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-body-sm text-body-sm"><div class="flex items-center gap-space-md"><span class="font-headline-sm text-body-sm font-bold tracking-tight text-on-surface uppercase">EduHeaven London Academy</span><span class="text-outline-variant">•</span><span class="font-label-caps text-label-caps text-secondary uppercase">UK Royal Charter • Level 7 Accredited</span></div><div class="flex items-center gap-space-lg text-outline"><a class="hover:text-secondary transition-colors" href="#">Academic Integrity</a><a class="hover:text-secondary transition-colors" href="#">Privacy &amp; Governance</a><a class="hover:text-secondary transition-colors" href="#">Institutional Verification</a></div><div class="text-outline text-label-sm">© 2025 EduHeaven Academy London. All Rights Reserved.</div></div></footer></body></html>

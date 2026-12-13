@@ -1,0 +1,174 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-poppins: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-jetbrains: 'JetBrains Mono', monospace;
+
+  /* SuffixIT Design System Tokens */
+  --sky-400: #38bdf8;
+  --sky-500: #0ea5e9;
+  --bg: #ffffff;
+  --ink: #090d16;
+  --mute: #334155;
+  --line: #e2e8f0;
+  --br: #0072bc;
+  --br2: #3cb4f0;
+  --blue: #5b8def;
+  --green: #25b787;
+  --amber: #f5a623;
+  --vio: #8b6cf0;
+  color-scheme: light;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-poppins);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-poppins);
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--br);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom clean light scrollbar matching SuffixIT */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f9fe;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+  border: 2px solid #f5f9fe;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--br);
+}
+
+::selection {
+  background: rgba(0, 114, 188, 0.15);
+  color: var(--br);
+}
+
+/* SuffixIT Signature Utilities */
+.brand-gradient-text {
+  background: linear-gradient(135deg, #0072bc 0%, #0ea5e9 55%, #3cb4f0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.suffix-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mute);
+  box-shadow: 0 4px 14px -6px rgba(0, 114, 188, 0.16);
+}
+
+.suffix-tag-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--green);
+  box-shadow: 0 0 0 4px #d6f5e8;
+}
+
+.btn-pill-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14px;
+  background: var(--br);
+  color: #ffffff;
+  border: 1.5px solid transparent;
+  box-shadow: 0 12px 26px -10px rgba(0, 114, 188, 0.6);
+  transition: all 0.25s ease;
+}
+
+.btn-pill-primary:hover {
+  transform: translateY(-2px);
+  background: #005fa0;
+}
+
+.btn-pill-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14px;
+  background: #ffffff;
+  color: var(--ink);
+  border: 1.5px solid var(--line);
+  transition: all 0.25s ease;
+}
+
+.btn-pill-ghost:hover {
+  border-color: var(--br);
+  color: var(--br);
+  transform: translateY(-1px);
+}
+
+.suffix-dot-grid {
+  background-image: radial-gradient(#cfdcee 1.1px, transparent 1.1px);
+  background-size: 26px 26px;
+}
+
+.suffix-glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: 0 12px 34px -16px rgba(0, 114, 188, 0.14);
+}

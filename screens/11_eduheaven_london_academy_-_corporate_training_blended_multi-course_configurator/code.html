@@ -1,0 +1,1261 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><title>EduHeaven London Academy</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}
+/* Custom slider styles */
+input[type=range].seat-slider-custom {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+input[type=range].seat-slider-custom::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 22px;
+  width: 22px;
+  border-radius: 2px;
+  background: #e9c349;
+  cursor: pointer;
+  border: 2px solid #0c1321;
+  box-shadow: 0 0 10px rgba(233,195,73,0.6);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+input[type=range].seat-slider-custom::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 16px rgba(233,195,73,0.9);
+}
+input[type=range].seat-slider-custom::-moz-range-thumb {
+  height: 22px;
+  width: 22px;
+  border-radius: 2px;
+  background: #e9c349;
+  cursor: pointer;
+  border: 2px solid #0c1321;
+  box-shadow: 0 0 10px rgba(233,195,73,0.6);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'inverse-on-surface': '#2a303f', 'surface-container': '#19202d', 'on-tertiary': '#05297a', 'error': '#ffb4ab', 'secondary': '#e9c349', 'tertiary-fixed': '#dce1ff', 'tertiary': '#b6c4ff', 'tertiary-container': '#001449', 'on-primary-fixed': '#0d1c32', 'on-error-container': '#ffdad6', 'inverse-primary': '#515f78', 'on-tertiary-fixed': '#00164e', 'outline': '#8f9097', 'surface-container-low': '#151c29', 'on-surface-variant': '#c5c6cd', 'inverse-surface': '#dce2f5', 'primary-fixed': '#d6e3ff', 'surface-variant': '#2e3543', 'surface-tint': '#b9c7e4', 'on-tertiary-fixed-variant': '#264191', 'tertiary-fixed-dim': '#b6c4ff', 'primary': '#b9c7e4', 'surface': '#0c1321', 'secondary-container': '#af8d11', 'on-primary-container': '#74829d', 'on-secondary-container': '#342800', 'on-secondary-fixed': '#241a00', 'on-primary': '#233148', 'on-error': '#690005', 'surface-container-lowest': '#070e1b', 'secondary-fixed-dim': '#e9c349', 'background': '#0c1321', 'on-secondary': '#3c2f00', 'surface-container-highest': '#2e3543', 'on-surface': '#dce2f5', 'surface-dim': '#0c1321', 'outline-variant': '#44474d', 'on-background': '#dce2f5', 'on-tertiary-container': '#667ed1', 'on-secondary-fixed-variant': '#574500', 'primary-fixed-dim': '#b9c7e4', 'surface-bright': '#323948', 'error-container': '#93000a', 'surface-container-high': '#232a38', 'on-primary-fixed-variant': '#39475f', 'secondary-fixed': '#ffe088', 'primary-container': '#0a192f' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-md': '1rem', 'margin-mobile': '1.25rem', 'gutter': '1.5rem', 'space-sm': '0.5rem', 'space-xs': '0.25rem', 'margin': '3rem', 'space-lg': '1.5rem', 'gutter-mobile': '1rem', 'space-xl': '2.5rem' }, fontFamily: { 'title-lg': ['Space Grotesk'], 'label-sm': ['Space Grotesk'], 'label-caps': ['Space Grotesk'], 'headline-lg': ['Syne'], 'body-lg': ['Space Grotesk'], 'headline-lg-mobile': ['Syne'], 'title-md': ['Space Grotesk'], 'display': ['Syne'], 'body-sm': ['Space Grotesk'], 'headline-sm': ['Syne'], 'headline-md': ['Syne'], 'display-mobile': ['Syne'], 'body-md': ['Space Grotesk'] }, fontSize: { 'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '700' }], 'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.02em', fontWeight: '500' }], 'label-caps': ['11px', { lineHeight: '16px', letterSpacing: '0.15em', fontWeight: '700' }], 'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.02em', fontWeight: '700' }], 'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '400' }], 'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '700' }], 'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.01em', fontWeight: '600' }], 'display': ['56px', { lineHeight: '64px', letterSpacing: '-0.03em', fontWeight: '800' }], 'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '400' }], 'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '600' }], 'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.01em', fontWeight: '600' }], 'display-mobile': ['38px', { lineHeight: '44px', letterSpacing: '-0.02em', fontWeight: '800' }], 'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.01em', fontWeight: '400' }] } } } };</script></head><body class="bg-surface text-on-surface font-body-md"><header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-xl border-b border-secondary/20 shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="h-20 w-full px-margin-mobile lg:px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm group" data-path="home" href="#"><div class="w-10 h-10 border border-secondary/40 bg-surface-container-lowest flex items-center justify-center p-1"><img alt="EduHeaven London Academy Official Seal" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAe0uo2ZVfvFdxCtdjSre6gKOOqZ--CU_On9psnNzc2fHbG-zXdcr0y2JWqytdaZswD_LLsUh6VBa_aLy3CJJmSbw0xVNgjViUUac12Rllfs8QJriwgwxca14jBVPA7NnUnrja4AIwiZ3PAynp1j3_sJ8eb7gEGs4wWGNoWTyT1cJeDDVUa9PiDK7ehx7AGxSkPr2qBpg8RPSlJkFC53dx4KP3Tx_aAfO1I40YIFbmjj-4tzeeF4AUacQ"></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface">EduHeaven</span><span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em]">London Academy</span></div></a><nav class="hidden xl:flex items-center gap-space-md font-title-md text-title-md" data-active-classes="text-secondary border-b-2 border-secondary"><div class="relative group"><button class="flex items-center gap-1 text-on-surface-variant hover:text-on-surface py-space-sm transition-colors" type="button"><span>Courses</span><span class="material-symbols-outlined text-[18px]">expand_more</span></button><div class="absolute top-full left-0 hidden group-hover:flex flex-col w-64 bg-surface-container-low border border-secondary/30 p-space-sm shadow-2xl"><a class="px-space-md py-space-sm font-body-sm text-body-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="technology-courses" href="#">Technology &amp; Computing</a><a class="px-space-md py-space-sm font-body-sm text-body-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="business-courses" href="#">Business &amp; Leadership</a><a class="px-space-md py-space-sm font-body-sm text-body-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="short-courses" href="#">Executive Short Courses</a><a class="px-space-md py-space-sm font-body-sm text-body-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="professional-certifications" href="#">UK Accredited Level 7</a></div></div><a class="relative text-on-surface-variant hover:text-on-surface py-space-sm px-space-xs transition-colors group flex items-center gap-1.5" data-path="business-training" href="#"><span>Corporate &amp; Enterprise</span><span class="px-1.5 py-0.5 bg-secondary/15 border border-secondary/40 text-secondary font-label-caps text-[9px] uppercase tracking-wider font-bold">B2B</span></a><a class="text-on-surface-variant hover:text-on-surface py-space-sm transition-colors" data-path="instructors" href="#">Instructors</a><a class="text-on-surface-variant hover:text-on-surface py-space-sm transition-colors" data-path="about-us" href="#">About Us</a><a class="text-on-surface-variant hover:text-on-surface py-space-sm transition-colors" data-path="blog" href="#">Blog</a><a class="text-on-surface-variant hover:text-on-surface py-space-sm transition-colors" data-path="verify" href="#">Verify Certificate</a></nav></div><div class="flex items-center gap-space-sm lg:gap-space-md"><button aria-label="Search Academy Archive" class="w-10 h-10 border border-outline-variant/50 bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-secondary hover:border-secondary transition-all" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><a aria-label="Enrolment Cart" class="relative w-10 h-10 border border-outline-variant/50 bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-secondary hover:border-secondary transition-all" data-path="cart" href="#"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span class="absolute -top-1.5 -right-1.5 bg-secondary text-on-secondary font-label-caps text-[10px] w-4 h-4 flex items-center justify-center font-bold">2</span></a><a class="hidden sm:inline-flex items-center px-space-md py-space-sm font-title-md text-title-md text-on-surface border border-outline-variant/60 hover:border-secondary hover:text-secondary transition-colors" data-path="login" href="#">Login</a><a class="inline-flex items-center px-space-md py-space-sm bg-secondary text-on-secondary font-title-md text-title-md font-bold uppercase tracking-wider hover:bg-secondary-fixed transition-colors shadow-[0_0_15px_rgba(233,195,73,0.25)]" data-path="explore-courses" href="#">Explore Courses</a><div class="pl-space-xs border-l border-outline-variant/30 flex items-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover border border-secondary/50" src="https://lh3.googleusercontent.com/aida/ALJJyrAe0uo2ZVfvFdxCtdjSre6gKOOqZ--CU_On9psnNzc2fHbG-zXdcr0y2JWqytdaZswD_LLsUh6VBa_aLy3CJJmSbw0xVNgjViUUac12Rllfs8QJriwgwxca14jBVPA7NnUnrja4AIwiZ3PAynp1j3_sJ8eb7gEGs4wWGNoWTyT1cJeDDVUa9PiDK7ehx7AGxSkPr2qBpg8RPSlJkFC53dx4KP3Tx_aAfO1I40YIFbmjj-4tzeeF4AUacQ"></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- B2B Enterprise Top Banner Scrim -->
+<section class="relative w-full bg-surface-container-lowest overflow-hidden">
+<div class="absolute -top-32 -right-32 w-96 h-96 bg-secondary/5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 -left-20 w-80 h-80 bg-primary/5 rounded-full blur-2xl pointer-events-none"></div>
+<div class="w-full px-margin-mobile lg:px-margin pt-space-lg pb-space-xl">
+<!-- Breadcrumb Hierarchy -->
+<nav aria-label="Breadcrumbs" class="flex items-center gap-space-xs font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider mb-space-md">
+<a class="hover:text-secondary transition-colors" href="#">Home</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-secondary transition-colors" href="#">Corporate &amp; Enterprise</a>
+<span class="text-outline-variant">/</span>
+<span class="text-secondary">Workforce Upskilling &amp; B2B Seats</span>
+</nav>
+<!-- Authority Pill Badge -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-1 bg-surface-container border border-secondary/40 text-secondary mb-space-md">
+<span class="w-2 h-2 bg-secondary animate-pulse"></span>
+<span class="font-label-caps text-label-caps uppercase tracking-[0.2em]">Enterprise Cohort &amp; Team Enrolment • UK Apprenticeship Levy &amp; CPD Compliant</span>
+</div>
+<!-- Main Headline + Asymmetrical Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight leading-tight">
+            Accelerate Enterprise Engineering with <span class="text-secondary">Regulated UK Level 7</span> Qualifications
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+            Upskill engineering, security, and cloud architecture teams from 5 to 500+ seats. Fully accredited by Ofqual, tailored UK PRA resilience case studies, and zero-liability AWS/Azure sandbox environments with enterprise BACS invoicing.
+          </p>
+<!-- Dual Primary CTAs -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+<a class="px-space-lg py-space-md bg-secondary text-on-secondary font-title-md text-title-md font-bold uppercase tracking-wider hover:bg-secondary-fixed transition-all shadow-[0_0_20px_rgba(233,195,73,0.3)] flex items-center gap-space-xs" href="#seats-calculator">
+<span>Configure Team Seats</span>
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</a>
+<a class="px-space-lg py-space-md bg-transparent border border-secondary text-secondary font-title-md text-title-md font-bold uppercase tracking-wider hover:bg-secondary/10 transition-colors flex items-center gap-space-xs" href="#inquiry-rfp">
+<span>Schedule L&amp;D Consultation / RFP</span>
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+</a>
+</div>
+<!-- Enterprise Trust Marquee Strip -->
+<div class="pt-space-lg">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-[0.18em] block mb-space-sm">
+              Trusted by engineering leadership across FTSE 100 banks, FinTech scaleups &amp; UK CNI:
+            </span>
+<div class="flex flex-wrap items-center gap-space-md py-space-xs">
+<div class="px-space-md py-space-xs bg-surface-container border border-outline-variant/30 font-title-md text-title-md text-on-surface tracking-wider font-semibold opacity-90 hover:opacity-100 transition-opacity">
+                BARCLAYS <span class="font-label-caps text-[10px] text-secondary ml-1">UK TECH</span>
+</div>
+<div class="px-space-md py-space-xs bg-surface-container border border-outline-variant/30 font-title-md text-title-md text-on-surface tracking-wider font-semibold opacity-90 hover:opacity-100 transition-opacity">
+                monzo <span class="font-label-caps text-[10px] text-secondary ml-1">PLATFORM</span>
+</div>
+<div class="px-space-md py-space-xs bg-surface-container border border-outline-variant/30 font-title-md text-title-md text-on-surface tracking-wider font-semibold opacity-90 hover:opacity-100 transition-opacity">
+                Revolut <span class="font-label-caps text-[10px] text-secondary ml-1">SEC-ENG</span>
+</div>
+<div class="px-space-md py-space-xs bg-surface-container border border-outline-variant/30 font-title-md text-title-md text-on-surface tracking-wider font-semibold opacity-90 hover:opacity-100 transition-opacity">
+                Deloitte. UK
+              </div>
+<div class="px-space-md py-space-xs bg-surface-container border border-outline-variant/30 font-title-md text-title-md text-on-surface tracking-wider font-semibold opacity-90 hover:opacity-100 transition-opacity">
+                Cabinet Office
+              </div>
+</div>
+</div>
+</div>
+<!-- London Academy Institutional Crest Callout -->
+<div class="lg:col-span-4 bg-primary-container/80 border border-secondary/30 p-space-lg flex flex-col gap-space-md relative backdrop-blur-sm">
+<div class="flex items-center justify-between border-b border-outline-variant/30 pb-space-sm">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Canary Wharf Cohort Desk</span>
+<span class="font-label-sm text-label-sm text-outline">Q2/Q3 2025</span>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="w-16 h-16 border border-secondary/40 bg-surface-container-lowest p-2 shrink-0">
+<img alt="EduHeaven London Academy Official Seal" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAe0uo2ZVfvFdxCtdjSre6gKOOqZ--CU_On9psnNzc2fHbG-zXdcr0y2JWqytdaZswD_LLsUh6VBa_aLy3CJJmSbw0xVNgjViUUac12Rllfs8QJriwgwxca14jBVPA7NnUnrja4AIwiZ3PAynp1j3_sJ8eb7gEGs4wWGNoWTyT1cJeDDVUa9PiDK7ehx7AGxSkPr2qBpg8RPSlJkFC53dx4KP3Tx_aAfO1I40YIFbmjj-4tzeeF4AUacQ">
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Offqual RQF L7</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Regulated UK Postgraduate Equivalent Postings</span>
+</div>
+</div>
+<div class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant border-t border-outline-variant/20 pt-space-sm">
+<div class="flex justify-between">
+<span>Next Corporate Induction:</span>
+<strong class="text-on-surface">1st Monday of Month</strong>
+</div>
+<div class="flex justify-between">
+<span>BACS Payment Credit:</span>
+<strong class="text-secondary">Net-30 / Net-60 Terms</strong>
+</div>
+<div class="flex justify-between">
+<span>Levy Co-Investment:</span>
+<strong class="text-on-surface">95% UK Gov Subsidised</strong>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-sm border-l-2 border-secondary font-label-sm text-label-sm text-on-surface-variant">
+            Official Provider Code: <span class="text-on-surface font-semibold">UKPRN 10089201</span>. Direct institutional integration with Enterprise SCORM / xAPI data feeds.
+          </div>
+</div>
+</div>
+<!-- 4 Key Enterprise KPIs Ribbon -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter mt-space-xl border-y border-secondary/20 py-space-lg bg-surface-container-low/40">
+<div class="flex flex-col border-l-2 border-secondary pl-space-md">
+<span class="font-display text-display text-secondary tracking-tight font-extrabold">98.4%</span>
+<span class="font-title-md text-title-md text-on-surface mt-1">First-Attempt Pass Rate</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Regulated Ofqual exam compliance rate across 2,400+ engineering candidates</span>
+</div>
+<div class="flex flex-col border-l-2 border-secondary pl-space-md">
+<span class="font-display text-display text-secondary tracking-tight font-extrabold">£0</span>
+<span class="font-title-md text-title-md text-on-surface mt-1">Cloud Billing Liability</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ephemeral sandbox labs with pre-provisioned AWS/Azure/GCP enterprise credits</span>
+</div>
+<div class="flex flex-col border-l-2 border-secondary pl-space-md">
+<span class="font-display text-display text-secondary tracking-tight font-extrabold">100%</span>
+<span class="font-title-md text-title-md text-on-surface mt-1">HMRC VAT &amp; BACS Compliant</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Formal UK invoicing with automated Purchase Order generation &amp; tax schedule</span>
+</div>
+<div class="flex flex-col border-l-2 border-secondary pl-space-md">
+<span class="font-display text-display text-secondary tracking-tight font-extrabold">40 hrs</span>
+<span class="font-title-md text-title-md text-on-surface mt-1">Accredited CPD per Engineer</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Direct verified digital ledger records integrated with LinkedIn and Workday</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Dynamic B2B Team Seats & Tier Calculator -->
+<section class="w-full bg-surface py-space-xl px-margin-mobile lg:px-margin border-b border-outline-variant/20" id="seats-calculator">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em]">Institutional Pricing Engine</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Enterprise Team Seat Configurator</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          Model corporate licensing with instantaneous multi-course track selection, tier volume discounts, HMRC VAT computation, and dedicated infrastructure amenities.
+        </p>
+</div>
+<!-- Grid Layout for Slider/Tiers and Dynamic Summary Box -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Slider + Multi-Course Selector + Tiers Preview -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<!-- Interactive Range Slider Module -->
+<div class="bg-surface-container-low border border-secondary/25 p-space-lg">
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Target Enrolment Volume</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Adjust slider, pick quick preset, or type exact count</span>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-lowest border border-secondary/40 px-space-sm py-1">
+<label class="sr-only" for="seatNumberInput">Seat Count</label>
+<input class="w-20 bg-transparent text-right font-headline-sm text-headline-sm text-secondary font-bold focus:outline-none border-b border-transparent focus:border-secondary transition-colors" id="seatNumberInput" max="300" min="5" step="1" type="number" value="25">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Seats</span>
+</div>
+</div>
+<!-- Quick Preset Buttons -->
+<div class="flex flex-wrap items-center gap-2 mb-space-md">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider text-[10px] mr-1">Presets:</span>
+<button class="preset-btn px-2.5 py-1 bg-surface-container border border-outline-variant/40 hover:border-secondary hover:text-secondary text-on-surface font-label-caps text-label-caps transition-all" data-seats="10" type="button">10 Seats</button>
+<button class="preset-btn px-2.5 py-1 border border-outline-variant/40 hover:border-secondary hover:text-secondary font-label-caps text-label-caps transition-all bg-secondary text-on-secondary border-secondary font-bold" data-seats="25" type="button">25 Seats</button>
+<button class="preset-btn px-2.5 py-1 bg-surface-container border border-outline-variant/40 hover:border-secondary hover:text-secondary text-on-surface font-label-caps text-label-caps transition-all" data-seats="75" type="button">75 Seats</button>
+<button class="preset-btn px-2.5 py-1 bg-surface-container border border-outline-variant/40 hover:border-secondary hover:text-secondary text-on-surface font-label-caps text-label-caps transition-all" data-seats="150" type="button">150 Seats</button>
+<button class="preset-btn px-2.5 py-1 bg-surface-container border border-outline-variant/40 hover:border-secondary hover:text-secondary text-on-surface font-label-caps text-label-caps transition-all" data-seats="250" type="button">250 Seats</button>
+<button class="preset-btn px-2.5 py-1 bg-surface-container border border-outline-variant/40 hover:border-secondary hover:text-secondary text-on-surface font-label-caps text-label-caps transition-all" data-seats="300" type="button">300 Seats</button>
+</div>
+<!-- Native Range Slider Container with Track Fill -->
+<div class="relative w-full mb-space-sm pt-2 pb-1">
+<div class="absolute left-0 right-0 top-1/2 -translate-y-1/2 h-2.5 bg-surface-container-highest rounded-none pointer-events-none overflow-hidden">
+<div class="h-full bg-secondary transition-[width] duration-75" id="sliderFill" style="width: 6.77966%;"></div>
+</div>
+<input class="seat-slider-custom relative w-full h-2.5 bg-transparent cursor-pointer z-10" id="seatSlider" max="300" min="5" step="1" type="range" value="25">
+</div>
+<!-- Clear Tick Marks & Labels -->
+<div class="relative w-full flex justify-between font-label-caps text-label-caps text-outline uppercase tracking-wider text-[11px] pt-1">
+<div class="flex flex-col items-start">
+<span class="inline-block w-0.5 h-1.5 bg-outline-variant mb-1"></span>
+<span>5 (Starter)</span>
+</div>
+<div class="flex flex-col items-center" style="margin-left: -5px;">
+<span class="inline-block w-0.5 h-1.5 bg-outline-variant mb-1"></span>
+<span>50 (Growth)</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="inline-block w-0.5 h-1.5 bg-outline-variant mb-1"></span>
+<span>150 (Enterprise)</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="inline-block w-0.5 h-1.5 bg-outline-variant mb-1"></span>
+<span>300 (Sovereign)</span>
+</div>
+</div>
+</div>
+<!-- Multi-Course Track Selector Component -->
+<div class="bg-surface-container-low border border-secondary/25 p-space-lg flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-xs border-b border-outline-variant/30 pb-space-sm">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[20px]">layers</span>
+<span class="font-title-md text-title-md text-on-surface font-bold uppercase tracking-wider">Cohort Diploma Tracks</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-0.5">Select one or more qualifications to compute blended per-seat cohort pricing</span>
+</div>
+<!-- Multi-Course Bundle Rebate Indicator Badge -->
+<div class="flex items-center gap-2">
+<div class="px-2.5 py-1 bg-surface-container-lowest border border-secondary/40 flex items-center gap-1.5" id="bundleRebateBadge">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-ping"></span>
+<span class="font-label-caps text-[11px] text-secondary font-bold uppercase tracking-wider" id="bundleRebateText">Single Track Selected</span>
+</div>
+<button class="px-2 py-1 bg-surface-container border border-outline-variant/40 hover:border-secondary hover:text-secondary text-outline font-label-caps text-[10px] uppercase tracking-wider transition-all" id="btnSelectAllCourses" type="button">Select All (+15%)</button>
+</div>
+</div>
+<!-- Course Tracks Selection Cards List -->
+<div class="grid grid-cols-1 gap-space-sm" id="coursesContainer">
+<!-- Course Track A -->
+<div class="course-card relative p-space-md bg-surface-container border-2 border-secondary cursor-pointer transition-all duration-200 select-none shadow-[0_0_15px_rgba(233,195,73,0.15)]" data-base-price="495" data-course-code="cloud-arch" data-course-title="AWS &amp; Azure Hybrid Cloud Solutions Architect" data-cpd="40 hrs CPD" data-level="Level 7">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="mt-0.5 w-5 h-5 border border-secondary bg-secondary text-on-secondary flex items-center justify-center shrink-0 course-checkbox">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+<div class="flex flex-col">
+<div class="flex flex-wrap items-center gap-1.5 mb-1">
+<span class="px-1.5 py-0.5 bg-secondary/15 text-secondary border border-secondary/30 font-label-caps text-[9px] uppercase tracking-wider font-bold">Track A</span>
+<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant font-label-caps text-[9px] uppercase tracking-wider">UK Level 7</span>
+<span class="px-1.5 py-0.5 bg-surface-container-lowest text-outline font-label-caps text-[9px] uppercase tracking-wider">40 hrs CPD</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">AWS &amp; Azure Hybrid Cloud Solutions Architect Diploma</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Regulated RQF Level 7 postgraduate equivalent with PRA PS6/21 financial resilience lab suites.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">£495</span>
+<span class="block font-label-sm text-label-sm text-outline">base / candidate</span>
+</div>
+</div>
+</div>
+<!-- Course Track B -->
+<div class="course-card relative p-space-md bg-surface-container-low border border-outline-variant/30 hover:border-outline-variant/70 cursor-pointer transition-all duration-200 select-none" data-base-price="460" data-course-code="zero-trust" data-course-title="NCSC Zero-Trust Security &amp; Offensive SOC Operations" data-cpd="40 hrs CPD" data-level="Level 7">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="mt-0.5 w-5 h-5 border border-outline-variant bg-surface-container-lowest text-transparent flex items-center justify-center shrink-0 course-checkbox">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+<div class="flex flex-col">
+<div class="flex flex-wrap items-center gap-1.5 mb-1">
+<span class="px-1.5 py-0.5 bg-secondary/15 text-secondary border border-secondary/30 font-label-caps text-[9px] uppercase tracking-wider font-bold">Track B</span>
+<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant font-label-caps text-[9px] uppercase tracking-wider">UK Level 7</span>
+<span class="px-1.5 py-0.5 bg-surface-container-lowest text-outline font-label-caps text-[9px] uppercase tracking-wider">40 hrs CPD</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">NCSC Zero-Trust Security &amp; Offensive SOC Operations</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Offensive purple-teaming, zero-trust microsegmentation, and verified UK CREST mapping.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">£460</span>
+<span class="block font-label-sm text-label-sm text-outline">base / candidate</span>
+</div>
+</div>
+</div>
+<!-- Course Track C -->
+<div class="course-card relative p-space-md bg-surface-container-low border border-outline-variant/30 hover:border-outline-variant/70 cursor-pointer transition-all duration-200 select-none" data-base-price="420" data-course-code="finops" data-course-title="Enterprise FinOps &amp; Multi-Cloud Sovereign Governance" data-cpd="24 hrs CPD" data-level="Executive VP">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="mt-0.5 w-5 h-5 border border-outline-variant bg-surface-container-lowest text-transparent flex items-center justify-center shrink-0 course-checkbox">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+<div class="flex flex-col">
+<div class="flex flex-wrap items-center gap-1.5 mb-1">
+<span class="px-1.5 py-0.5 bg-secondary/15 text-secondary border border-secondary/30 font-label-caps text-[9px] uppercase tracking-wider font-bold">Track C</span>
+<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant font-label-caps text-[9px] uppercase tracking-wider">Executive VP</span>
+<span class="px-1.5 py-0.5 bg-surface-container-lowest text-outline font-label-caps text-[9px] uppercase tracking-wider">24 hrs CPD</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Enterprise FinOps &amp; Multi-Cloud Sovereign Governance</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Compute waste automation, cloud financial economics, and sovereign UK data enclave engineering.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">£420</span>
+<span class="block font-label-sm text-label-sm text-outline">base / candidate</span>
+</div>
+</div>
+</div>
+<!-- Course Track D -->
+<div class="course-card relative p-space-md bg-surface-container-low border border-outline-variant/30 hover:border-outline-variant/70 cursor-pointer transition-all duration-200 select-none" data-base-price="360" data-course-code="k8s" data-course-title="Enterprise Kubernetes &amp; GitOps in Production" data-cpd="24 hrs CPD" data-level="CNCF Aligned">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="mt-0.5 w-5 h-5 border border-outline-variant bg-surface-container-lowest text-transparent flex items-center justify-center shrink-0 course-checkbox">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+<div class="flex flex-col">
+<div class="flex flex-wrap items-center gap-1.5 mb-1">
+<span class="px-1.5 py-0.5 bg-secondary/15 text-secondary border border-secondary/30 font-label-caps text-[9px] uppercase tracking-wider font-bold">Track D</span>
+<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant font-label-caps text-[9px] uppercase tracking-wider">CNCF Aligned</span>
+<span class="px-1.5 py-0.5 bg-surface-container-lowest text-outline font-label-caps text-[9px] uppercase tracking-wider">24 hrs CPD</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-semibold">Enterprise Kubernetes &amp; GitOps in Production</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Declarative ArgoCD pipelines, high-availability cluster topology, and multi-tenant security.</p>
+</div>
+</div>
+<div class="text-right shrink-0">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">£360</span>
+<span class="block font-label-sm text-label-sm text-outline">base / candidate</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Multi-Course Blended Rebate Explanation Footer -->
+<div class="p-space-sm bg-surface-container-lowest border-l-2 border-secondary flex flex-wrap items-center justify-between gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="text-secondary font-bold uppercase tracking-wider font-label-caps text-[11px]">Multi-Diploma Rebate Structure:</span>
+<span>2 Tracks: <strong class="text-secondary">+5%</strong> | 3 Tracks: <strong class="text-secondary">+10%</strong> | 4 Tracks: <strong class="text-secondary">+15% Blended Savings</strong></span>
+</div>
+<span class="text-outline font-label-caps text-[10px] uppercase">Blended Cohort Model</span>
+</div>
+</div>
+<!-- Tier Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Tier 1 -->
+<div class="p-space-md bg-surface-container-low border border-outline-variant/30 flex flex-col justify-between transition-all duration-200 relative opacity-85" id="tierStarter">
+<div class="hidden absolute -top-3 right-3 bg-secondary text-on-secondary px-2 py-0.5 font-label-caps text-[10px] font-bold uppercase tracking-wider tier-active-badge">
+Active Tier
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-outline uppercase">5 – 15 Seats</span>
+<span class="font-title-md text-title-md text-on-surface font-bold">Team Starter</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ideal for specialized agile squads and boutique fintech engineering teams.</p>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/20 flex items-baseline justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold" id="tierStarterRate">£420.75</span>
+<span class="font-label-caps text-label-caps text-secondary font-semibold" id="tierStarterDiscount">15% REBATE</span>
+</div>
+</div>
+<!-- Tier 2 - Most Popular -->
+<div class="p-space-md bg-surface-container border-2 border-secondary flex flex-col justify-between relative shadow-[0_0_15px_rgba(233,195,73,0.15)] transition-all duration-200 shadow-[0_0_20px_rgba(233,195,73,0.2)] scale-[1.01]" id="tierGrowth">
+<div class="absolute -top-3 right-3 bg-secondary text-on-secondary px-2 py-0.5 font-label-caps text-[10px] font-bold uppercase tracking-wider tier-active-badge">
+Active Tier
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase">16 – 50 Seats</span>
+<span class="font-title-md text-title-md text-on-surface font-bold">Growth Division</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Designed for cross-functional platform divisions with integrated sandbox testing.</p>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-secondary/30 flex items-baseline justify-between">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold" id="tierGrowthRate">£371.25</span>
+<span class="font-label-caps text-label-caps text-secondary font-bold" id="tierGrowthDiscount">25% REBATE</span>
+</div>
+</div>
+<!-- Tier 3 -->
+<div class="p-space-md bg-surface-container-low border border-outline-variant/30 flex flex-col justify-between transition-all duration-200 relative opacity-85" id="tierEnterprise">
+<div class="hidden absolute -top-3 right-3 bg-secondary text-on-secondary px-2 py-0.5 font-label-caps text-[10px] font-bold uppercase tracking-wider tier-active-badge">
+Active Tier
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-outline uppercase">51 – 249 Seats</span>
+<span class="font-title-md text-title-md text-on-surface font-bold">Enterprise Cohort</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Includes dedicated private Slack/Teams connect and enterprise API telemetry.</p>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/20 flex items-baseline justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold" id="tierEnterpriseRate">£321.75</span>
+<span class="font-label-caps text-label-caps text-secondary font-semibold" id="tierEnterpriseDiscount">35% REBATE</span>
+</div>
+</div>
+<!-- Tier 4 -->
+<div class="p-space-md bg-surface-container-low border border-outline-variant/30 flex flex-col justify-between transition-all duration-200 relative opacity-85" id="tierSovereign">
+<div class="hidden absolute -top-3 right-3 bg-secondary text-on-secondary px-2 py-0.5 font-label-caps text-[10px] font-bold uppercase tracking-wider tier-active-badge">
+Active Tier
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-outline uppercase">250 – 300+ Seats</span>
+<span class="font-title-md text-title-md text-on-surface font-bold">Sovereign Enterprise</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fully private closed cohorts, bespoke on-premise cloud labs &amp; custom faculty lead.</p>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/20 flex items-baseline justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold" id="tierSovereignRate">£272.25</span>
+<span class="font-label-caps text-label-caps text-secondary font-semibold" id="tierSovereignDiscount">45% REBATE</span>
+</div>
+</div>
+</div>
+<!-- Included Enterprise Amenities -->
+<div class="bg-surface-container-lowest border border-outline-variant/20 p-space-md">
+<span class="font-label-caps text-label-caps text-secondary uppercase block mb-space-sm">Standard Enterprise Provisions Included in All Tiers:</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>Dedicated LMS Manager Portal (SCORM/xAPI)</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>Automated CSV / SAML 2.0 Bulk Roster Sync</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>Executive Competency &amp; Skill Gap Telemetry</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>Dedicated London Faculty Lead Office Hours</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Real-time Price Breakdown Box -->
+<div class="lg:col-span-5 bg-surface-container border border-secondary/40 p-space-lg flex flex-col gap-space-md relative">
+<div class="flex items-center justify-between border-b border-outline-variant/30 pb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary">receipt_long</span>
+<span class="font-title-md text-title-md text-on-surface font-bold uppercase tracking-wider">Pro-Forma Quotation</span>
+</div>
+<span class="px-2 py-0.5 bg-secondary/15 text-secondary font-label-caps text-[10px] font-bold">NET-30 BACS</span>
+</div>
+<div class="space-y-space-sm text-on-surface-variant font-body-md text-body-md">
+<div class="flex justify-between items-center">
+<span>Total Seats Configured:</span>
+<div class="text-right">
+<span class="font-title-md text-title-md text-on-surface font-bold" id="breakdownSeats">25 Seats</span>
+<span class="block font-label-caps text-[10px] text-secondary tracking-wider" id="breakdownTierName">Growth Division</span>
+</div>
+</div>
+<!-- Selected Diplomas Badge List -->
+<div class="flex flex-col gap-1 border-t border-outline-variant/20 pt-space-xs">
+<div class="flex justify-between items-center text-xs">
+<span class="font-label-caps text-[10px] text-outline uppercase tracking-wider">Selected Track(s):</span>
+<span class="font-label-caps text-[10px] text-secondary uppercase font-bold" id="selectedCountBadge">1 Track Active</span>
+</div>
+<div class="flex flex-wrap gap-1 mt-0.5" id="selectedCoursesBadges"><span class="px-1.5 py-0.5 bg-surface-container-lowest border border-secondary/40 text-secondary font-label-caps text-[10px]">AWS &amp; Azure Hybrid Cloud...</span></div>
+</div>
+<div class="flex justify-between items-center border-t border-outline-variant/20 pt-space-xs">
+<span>Blended Base Academic Tuition (<span id="seatCountMultiplier">25</span> × <span id="blendedPerSeatRate">£495.00</span>):</span>
+<span class="text-on-surface font-semibold" id="breakdownBase">£12,375.00</span>
+</div>
+<div class="flex justify-between items-center text-secondary">
+<span id="breakdownDiscountLabel">Combined Rebate (-25%):</span>
+<span class="font-semibold" id="breakdownDiscount">-£3,093.75</span>
+</div>
+<div class="flex justify-between items-center border-t border-outline-variant/20 pt-space-xs">
+<span>Adjusted Net Enterprise Base:</span>
+<span class="font-semibold text-on-surface" id="breakdownNet">£9,281.25</span>
+</div>
+<div class="flex justify-between items-center">
+<span>Standard UK VAT (20% Recoverable):</span>
+<span class="text-on-surface" id="breakdownVat">£1,856.25</span>
+</div>
+</div>
+<!-- Total Bottom Line -->
+<div class="bg-surface-container-lowest border border-secondary/30 p-space-md flex flex-col gap-space-xs mt-space-xs">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Total Enterprise Investment (Gross)</span>
+<div class="flex items-baseline justify-between">
+<span class="font-display text-headline-lg text-secondary font-bold" id="breakdownTotal">£11,137.50</span>
+<span class="font-label-sm text-label-sm text-outline-variant">Inc. VAT</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline" id="breakdownPerSeat">Per-seat effective investment: £371.25 net / candidate</span>
+</div>
+<!-- Conversion actions for quotation -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<a class="w-full text-center py-space-sm bg-secondary text-on-secondary font-title-md text-title-md font-bold uppercase tracking-wider hover:bg-secondary-fixed transition-colors" href="#inquiry-rfp">
+              Lock In This Corporate Quote
+            </a>
+<button class="w-full text-center py-space-xs bg-transparent border border-outline-variant/40 hover:border-secondary text-on-surface font-label-caps text-label-caps uppercase tracking-wider transition-colors flex items-center justify-center gap-1" onclick="window.print()" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>Export Instant PDF Pro-Forma</span>
+</button>
+</div>
+<div class="text-center font-label-sm text-label-sm text-outline border-t border-outline-variant/20 pt-space-xs">
+            EduHeaven UK VAT Reg: GB 384 1029 44 • Invoicing terms subject to Dun &amp; Bradstreet corporate credit verification.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- L&D & Engineering Manager Console Preview -->
+<section class="w-full bg-surface-container-lowest py-space-xl px-margin-mobile lg:px-margin border-b border-outline-variant/20">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em]">Institutional Telemetry</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">The Enterprise L&amp;D Management Console</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-1">
+            Real-time competency matrices, automated employee invitation rosters, and anonymized performance benchmarking accessible to Head of Engineering and Chief People Officers.
+          </p>
+</div>
+<div class="flex items-center gap-space-xs">
+<button type="button" onclick="const modal = document.getElementById('idpSyncModalOverlay'); if (modal) { modal.style.display='flex'; }" class="px-space-sm py-1 bg-surface-container border border-secondary/50 text-secondary font-label-caps text-label-caps hover:bg-secondary/10 hover:border-secondary transition-all flex items-center gap-1 cursor-pointer" title="Click to inspect live Okta SAML 2.0 / SCIM IdP test telemetry"><span class="material-symbols-outlined text-[14px]">sync</span><span>SAML 2.0 OKTA ACTIVE</span></button>
+<span class="px-space-sm py-1 bg-surface-container border border-outline-variant/30 text-on-surface-variant font-label-caps text-label-caps">
+            AZURE AD LINKED
+          </span>
+</div>
+</div>
+<!-- Dashboard Mock Interface -->
+<div class="w-full bg-surface-container border border-secondary/30 p-space-md lg:p-space-lg flex flex-col gap-space-md shadow-2xl">
+<!-- Dashboard Top Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-sm border-b border-outline-variant/30">
+<div class="flex items-center gap-space-sm">
+<div class="w-3 h-3 bg-secondary rounded-none"></div>
+<span class="font-title-md text-title-md text-on-surface font-semibold">Barclays UK Core Banking Engineering Cohort #04</span>
+<span class="px-2 py-0.5 bg-surface-container-low text-secondary font-label-sm text-label-sm border border-secondary/20">Active Q2 Cycle</span>
+</div>
+<div class="flex items-center gap-space-sm font-label-caps text-label-caps">
+<span class="text-on-surface-variant">Cohort Sync: 14 Mins Ago</span>
+<button class="px-space-sm py-1 bg-surface-container-high border border-outline-variant text-on-surface hover:text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span>Executive QBR Report (.CSV)</span>
+</button>
+</div>
+</div>
+<!-- 3 Metric Cards inside console -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="p-space-md bg-surface-container-low border border-outline-variant/20 flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-outline uppercase">Seat Allocation Ratio</span>
+<div class="flex items-baseline justify-between">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">22 / 25</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">3 Invites Free</span>
+</div>
+<!-- Progress bar -->
+<div class="w-full bg-surface-container-highest h-2 mt-2">
+<div class="bg-secondary h-2" style="width: 88%"></div>
+</div>
+<span class="font-label-sm text-label-sm text-outline-variant mt-1">Automatic invite re-claim after 7 days inactivity</span>
+</div>
+<div class="p-space-md bg-surface-container-low border border-outline-variant/20 flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-outline uppercase">Aggregate Lab Completion</span>
+<div class="flex items-baseline justify-between">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">91.6%</span>
+<span class="font-label-sm text-label-sm text-secondary">+14% vs FTSE benchmark</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 mt-2">
+<div class="bg-secondary h-2" style="width: 91.6%"></div>
+</div>
+<span class="font-label-sm text-label-sm text-outline-variant mt-1">324 isolated cloud lab environments spun down</span>
+</div>
+<div class="p-space-md bg-surface-container-low border border-outline-variant/20 flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-outline uppercase">Regulated Exam Readiness</span>
+<div class="flex items-baseline justify-between">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">19 Qualified</span>
+<span class="font-label-sm text-label-sm text-secondary">Level 7 Offqual Validated</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 mt-2">
+<div class="bg-primary h-2" style="width: 86%"></div>
+</div>
+<span class="font-label-sm text-label-sm text-outline-variant mt-1">Formal mock audit passed with 85%+ score floor</span>
+</div>
+</div>
+<!-- Competency & Skill Gap Visual Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md mt-space-xs">
+<!-- Skill Bar Visualisation (Col 8) -->
+<div class="lg:col-span-8 p-space-md bg-surface-container-low border border-outline-variant/20 flex flex-col gap-space-sm">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Corporate Competency Vector Performance</span>
+<div class="space-y-space-sm mt-space-xs">
+<div>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface mb-1">
+<span>PRA PS6/21 Operational Continuity &amp; Failover</span>
+<span class="text-secondary font-semibold">96% Mastery</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2.5">
+<div class="bg-secondary h-2.5" style="width: 96%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface mb-1">
+<span>Multi-Tenant Kubernetes Hardening (CKS Aligned)</span>
+<span class="text-secondary font-semibold">92% Mastery</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2.5">
+<div class="bg-secondary h-2.5" style="width: 92%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface mb-1">
+<span>NCSC Cloud Security Principles &amp; Zero-Trust Egress</span>
+<span class="text-secondary font-semibold">89% Mastery</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2.5">
+<div class="bg-secondary h-2.5" style="width: 89%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface mb-1">
+<span>FinOps AWS &amp; Azure Waste Elimination Automation</span>
+<span class="text-secondary font-semibold">94% Mastery</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2.5">
+<div class="bg-secondary h-2.5" style="width: 94%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Roster Upload & Bulk Operations (Col 4) -->
+<div class="lg:col-span-4 p-space-md bg-surface-container-low border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="font-title-md text-title-md text-on-surface font-semibold block mb-space-xs">Engineering Roster Sync</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">
+                Drop your team's sanitized CSV or connect directory directly with Azure Entra ID to provision automated developer seats.
+              </p>
+<div class="border-2 border-dashed border-outline-variant/50 p-space-md text-center flex flex-col items-center justify-center gap-space-xs hover:border-secondary transition-colors cursor-pointer bg-surface-container-lowest">
+<span class="material-symbols-outlined text-secondary text-2xl">upload_file</span>
+<span class="font-body-sm text-body-sm text-on-surface">Drag &amp; Drop Employee CSV</span>
+<span class="font-label-sm text-label-sm text-outline">Columns: name, corporate_email, team_tag</span>
+</div>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Format: UTF-8 CSV / SAML JSON</span>
+<button class="px-space-sm py-1 bg-secondary text-on-secondary font-label-caps text-label-caps uppercase font-bold">
+                Deploy Batch
+              </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bespoke Syllabi & UK Regulatory Tracks -->
+<section class="w-full bg-surface py-space-xl px-margin-mobile lg:px-margin border-b border-outline-variant/20">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em]">Curriculum Architecture</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">UK Regulated Enterprise Syllabi</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          Engineered to satisfy stringent Prudential Regulation Authority (PRA), FCA, and National Cyber Security Centre (NCSC) compliance mandates.
+        </p>
+</div>
+<!-- 3 Track Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Track A -->
+<div class="bg-surface-container-low border border-secondary/25 p-space-lg flex flex-col justify-between hover:border-secondary transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 bg-surface-container text-secondary font-label-caps text-label-caps border border-secondary/30">TRACK A • FINTECH</span>
+<span class="font-label-caps text-label-caps text-outline">RQF LEVEL 7</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">Tier-1 Banking Cloud Resilience &amp; PRA PS6/21</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Comprehensive architectural patterns for UK regulated banking. Covers multi-region active-active architectures, recovery time objectives (RTO &lt; 60s), and PRA supervisory testing simulations.
+            </p>
+<!-- Key Module Points -->
+<ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant border-t border-outline-variant/20 pt-space-sm">
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span>
+<span>Bank of England CBEST simulated red-teaming lab</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span>
+<span>Deterministic terraform multi-account isolation</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span>
+<span>FCA SYSC 13.9 operational risk compliance</span>
+</li>
+</ul>
+</div>
+<div class="pt-space-md border-t border-outline-variant/20 mt-space-md flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Enterprise Sandbox: Sanitized AWS/Azure Terraform</span>
+<a class="py-space-xs text-center border border-secondary text-secondary font-label-caps text-label-caps uppercase tracking-wider hover:bg-secondary hover:text-on-secondary transition-colors font-bold" href="#inquiry-rfp">
+              Download Syllabus PDF
+            </a>
+</div>
+</div>
+<!-- Track B -->
+<div class="bg-surface-container border-2 border-secondary/60 p-space-lg flex flex-col justify-between shadow-[0_0_20px_rgba(233,195,73,0.1)]">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 bg-secondary text-on-secondary font-label-caps text-label-caps font-bold">TRACK B • CYBER DEFENCE</span>
+<span class="font-label-caps text-label-caps text-secondary font-bold">HIGH DEMAND</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">NCSC Zero-Trust Security &amp; Offensive SOC Operations</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Practical offensive mitigation, micro-segmentation, and zero-trust identity verification based upon UK National Cyber Security Centre enterprise frameworks.
+            </p>
+<ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant border-t border-outline-variant/20 pt-space-sm">
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span>
+<span>Offensive purple-team attack emulation exercises</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span>
+<span>SPIFFE/SPIRE microservices identity authentication</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span>
+<span>Direct preparation for CREST &amp; Level 7 Cyber diplomas</span>
+</li>
+</ul>
+</div>
+<div class="pt-space-md border-t border-outline-variant/20 mt-space-md flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Enterprise Sandbox: Live Splunk + Kali Linux Mesh</span>
+<a class="py-space-xs text-center bg-secondary text-on-secondary font-label-caps text-label-caps uppercase tracking-wider hover:bg-secondary-fixed transition-colors font-bold" href="#inquiry-rfp">
+              Download Syllabus PDF
+            </a>
+</div>
+</div>
+<!-- Track C -->
+<div class="bg-surface-container-low border border-secondary/25 p-space-lg flex flex-col justify-between hover:border-secondary transition-all">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 bg-surface-container text-secondary font-label-caps text-label-caps border border-secondary/30">TRACK C • ARCHITECTURE</span>
+<span class="font-label-caps text-label-caps text-outline">EXECUTIVE VP</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1">Enterprise FinOps &amp; Multi-Cloud Sovereign Governance</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Architecting cost-efficient cloud engineering at scale. Eliminating unnecessary compute overhead, container right-sizing, and aligning with UK Cloud First &amp; Data Sovereign tenets.
+            </p>
+<ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant border-t border-outline-variant/20 pt-space-sm">
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span>
+<span>35% Cloud spend reduction automation topologies</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span>
+<span>Unit economics mapping per microservice API route</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">check_circle</span>
+<span>UK GDPR residency &amp; Sovereign Data Enclave setup</span>
+</li>
+</ul>
+</div>
+<div class="pt-space-md border-t border-outline-variant/20 mt-space-md flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Enterprise Sandbox: Cross-Cloud Kubernetes Spend Rig</span>
+<a class="py-space-xs text-center border border-secondary text-secondary font-label-caps text-label-caps uppercase tracking-wider hover:bg-secondary hover:text-on-secondary transition-colors font-bold" href="#inquiry-rfp">
+              Download Syllabus PDF
+            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Procurement, UK Apprenticeship Levy & Settlement Governance -->
+<section class="w-full bg-surface-container-lowest py-space-xl px-margin-mobile lg:px-margin border-b border-outline-variant/20">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em]">Procurement Architecture</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">UK Apprenticeship Levy &amp; BACS Governance</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          Frictionless onboarding through established Crown Commercial frameworks, corporate purchasing cards, and UK digital apprenticeship service levy transfers.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Levy Guidance Card -->
+<div class="p-space-lg bg-surface-container border border-outline-variant/30 flex flex-col gap-space-sm">
+<div class="w-10 h-10 bg-secondary/10 border border-secondary/40 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">account_balance</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Levy Transfer Co-Investment</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            UK enterprises with payroll exceeding £3m can utilize their Apprenticeship Service account to offset 100% of regulated Level 7 course costs. Non-levy payers qualify for 95% UK Government co-funding.
+          </p>
+<div class="mt-auto pt-space-sm border-t border-outline-variant/20 font-label-sm text-label-sm text-secondary">
+            ✓ DAS (Digital Apprenticeship Service) Direct Linking Supported
+          </div>
+</div>
+<!-- Flexible Invoicing -->
+<div class="p-space-lg bg-surface-container border border-outline-variant/30 flex flex-col gap-space-sm">
+<div class="w-10 h-10 bg-secondary/10 border border-secondary/40 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Instant PO &amp; BACS Net-30/60</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Upload institutional Purchase Orders (SAP Ariba, Coupa, Oracle ERP) directly. We issue consolidated monthly pro-forma VAT statements with 30 or 60 day payment credit windows.
+          </p>
+<div class="mt-auto pt-space-sm border-t border-outline-variant/20 font-label-sm text-label-sm text-secondary">
+            ✓ Vendor registration completed within 48 business hours
+          </div>
+</div>
+<!-- Master Service Agreements -->
+<div class="p-space-lg bg-surface-container border border-outline-variant/30 flex flex-col gap-space-sm">
+<div class="w-10 h-10 bg-secondary/10 border border-secondary/40 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface font-bold">Multi-Year MSA Rate Locks</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Guarantee per-seat pricing across 24 or 36 months for enterprise engineering departments. Full Data Processing Agreement (DPA) compliant with UK GDPR &amp; ISO 27001 auditing standards.
+          </p>
+<div class="mt-auto pt-space-sm border-t border-outline-variant/20 font-label-sm text-label-sm text-secondary">
+            ✓ Pre-vetted by FTSE 100 legal and procurement councils
+          </div>
+</div>
+</div>
+<!-- Statutory Compliance Ribbon -->
+<div class="flex flex-wrap items-center justify-between gap-space-md bg-surface-container-low border border-secondary/20 p-space-md">
+<div class="flex flex-wrap items-center gap-space-sm font-label-caps text-label-caps">
+<span class="px-2.5 py-1 bg-surface-container-highest text-secondary border border-secondary/30">ISO 27001 SECURE LMS</span>
+<span class="px-2.5 py-1 bg-surface-container-highest text-secondary border border-secondary/30">UK DPA 2018 / GDPR</span>
+<span class="px-2.5 py-1 bg-surface-container-highest text-secondary border border-secondary/30">CYBER ESSENTIALS PLUS</span>
+<span class="px-2.5 py-1 bg-surface-container-highest text-secondary border border-secondary/30">OFQUAL REGULATED #603/4921</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">
+          Need our UK Vendor Security Dossier? <a class="text-secondary underline hover:text-on-surface" href="#inquiry-rfp">Download Pack</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Direct Corporate Inquiry & Proposal Request Form (RFP) -->
+<section class="w-full bg-surface py-space-xl px-margin-mobile lg:px-margin" id="inquiry-rfp">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left RFP Advisory Copy -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.2em]">Institutional Consultation</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Request Corporate Proposal &amp; Sandbox Access</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Our Executive Academic Directors partner with your engineering VPs and Heads of L&amp;D to tailor curriculum pathways, custom terraform topologies, and Levy co-funding structures.
+        </p>
+<!-- Direct Contact Details -->
+<div class="p-space-md bg-surface-container-low border border-secondary/30 flex flex-col gap-space-sm mt-space-sm">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Admissions &amp; Enterprise Procurement Desk:</span>
+<div class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md">
+<span class="material-symbols-outlined text-secondary">mail</span>
+<a class="hover:text-secondary transition-colors" href="mailto:corporate@eduheaven.ac.uk">corporate@eduheaven.ac.uk</a>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md">
+<span class="material-symbols-outlined text-secondary">phone_in_talk</span>
+<span>+44 (0)20 7946 0912 (Canary Wharf, London)</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md">
+<span class="material-symbols-outlined text-secondary">apartment</span>
+<span>1 Canada Square, Canary Wharf, London, E14 5AA</span>
+</div>
+</div>
+<div class="p-space-sm bg-surface-container-lowest border-l-2 border-secondary font-label-sm text-label-sm text-outline">
+          Guaranteed enterprise turnaround: Official proposals, Master Service Agreements (MSA), and Cloud Sandbox test credentials delivered within 1 business day.
+        </div>
+</div>
+<!-- Right Form Element -->
+<div class="lg:col-span-7 bg-surface-container border border-secondary/40 p-space-lg shadow-2xl">
+<form class="flex flex-col gap-space-md" id="enterpriseInquiryForm" onsubmit="event.preventDefault(); showFormConfirmation();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Work Email -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-caps text-label-caps text-on-surface uppercase" for="workEmail">Work Email Address *</label>
+<input class="bg-surface-container-lowest border border-outline-variant p-space-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-secondary transition-colors" id="workEmail" placeholder="vp.engineering@bank.co.uk" required="" type="email">
+</div>
+<!-- Full Name -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-caps text-label-caps text-on-surface uppercase" for="leadName">Full Name &amp; Title *</label>
+<input class="bg-surface-container-lowest border border-outline-variant p-space-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-secondary transition-colors" id="leadName" placeholder="Dr. Charles Sterling, VP Eng" required="" type="text">
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Organisation Name -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-caps text-label-caps text-on-surface uppercase" for="orgName">Organisation / Enterprise *</label>
+<input class="bg-surface-container-lowest border border-outline-variant p-space-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-secondary transition-colors" id="orgName" placeholder="Barclays / Revolut Ltd" required="" type="text">
+</div>
+<!-- UK VAT Number -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-caps text-label-caps text-on-surface uppercase" for="vatNumber">UK VAT No. / Company Number</label>
+<input class="bg-surface-container-lowest border border-outline-variant p-space-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-secondary transition-colors" id="vatNumber" placeholder="GB 123456789" type="text">
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Target Team Size Selector -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-caps text-label-caps text-on-surface uppercase" for="cohortSize">Target Cohort Volume *</label>
+<select class="bg-surface-container-lowest border border-outline-variant p-space-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-secondary transition-colors" id="cohortSize">
+<option value="5-15">Team Starter (5 – 15 Engineers)</option>
+<option selected="" value="16-50">Growth Division (16 – 50 Engineers)</option>
+<option value="51-100">Enterprise Cohort (51 – 100 Engineers)</option>
+<option value="100+">Sovereign Enterprise (100+ Engineers)</option>
+</select>
+</div>
+<!-- Desired Focus Track -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-caps text-label-caps text-on-surface uppercase" for="focusTrack">Curriculum Priority *</label>
+<select class="bg-surface-container-lowest border border-outline-variant p-space-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-secondary transition-colors" id="focusTrack">
+<option value="cloud-resilience">Cloud Architecture &amp; PRA PS6/21</option>
+<option value="zero-trust">NCSC Zero-Trust &amp; Cyber SecOps</option>
+<option value="finops">Enterprise FinOps &amp; Sovereign Multi-Cloud</option>
+<option value="custom">Bespoke Hybrid Curriculum</option>
+</select>
+</div>
+</div>
+<!-- Project Timeline -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-caps text-label-caps text-on-surface uppercase" for="timeline">Desired Intake Timeline</label>
+<select class="bg-surface-container-lowest border border-outline-variant p-space-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-secondary transition-colors" id="timeline">
+<option value="immediate">Immediate (Current Quarter Cohort)</option>
+<option value="q3">Next Quarter Intake (Q3 2025)</option>
+<option value="fy26">Next Financial Year Budget Planning (FY26)</option>
+</select>
+</div>
+<!-- Additional Notes / RFP Specifications -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-caps text-label-caps text-on-surface uppercase" for="projectNotes">Bespoke Requirements / Sandbox Requests</label>
+<textarea class="bg-surface-container-lowest border border-outline-variant p-space-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-secondary transition-colors" id="projectNotes" placeholder="Provide notes regarding custom cloud sandboxes, internal SCORM LMS requirements, or existing Apprenticeship Levy accounts..." rows="3"></textarea>
+</div>
+<!-- Compliance Confirmation Checkbox -->
+<div class="flex items-start gap-space-xs pt-space-xs">
+<input class="mt-1 accent-secondary" id="dpaConsent" required="" type="checkbox">
+<label class="font-body-sm text-body-sm text-outline" for="dpaConsent">
+              I authorize EduHeaven London Academy to prepare a formal UK corporate quotation and initiate the enterprise vendor assessment under UK GDPR guidelines.
+            </label>
+</div>
+<!-- Submit Button -->
+<button class="w-full py-space-md bg-secondary text-on-secondary font-title-md text-title-md font-bold uppercase tracking-wider hover:bg-secondary-fixed transition-colors shadow-[0_0_20px_rgba(233,195,73,0.25)] flex items-center justify-center gap-space-xs" type="submit">
+<span>Request Enterprise Proposal &amp; Sandbox Demo</span>
+<span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+<!-- Success Alert Placeholder -->
+<div class="hidden p-space-md bg-surface-container-lowest border border-secondary text-on-surface flex items-center gap-space-sm" id="formSuccessNotice">
+<span class="material-symbols-outlined text-secondary">task_alt</span>
+<span class="font-body-sm text-body-sm">
+              Your inquiry has been logged with the Canary Wharf Corporate Enrolment Desk. An Admissions Dean will contact you with your formal pro-forma quotation within 4 hours.
+            </span>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Client-side Configurator Logic -->
+<script>
+    (function initSeatsCalculator() {
+      const slider = document.getElementById('seatSlider');
+      const numberInput = document.getElementById('seatNumberInput');
+      const sliderFill = document.getElementById('sliderFill');
+      const presetButtons = document.querySelectorAll('.preset-btn');
+
+      const breakdownSeats = document.getElementById('breakdownSeats');
+      const breakdownTierName = document.getElementById('breakdownTierName');
+      const seatCountMultiplier = document.getElementById('seatCountMultiplier');
+      const blendedPerSeatRate = document.getElementById('blendedPerSeatRate');
+      const selectedCoursesBadges = document.getElementById('selectedCoursesBadges');
+      const selectedCountBadge = document.getElementById('selectedCountBadge');
+      const bundleRebateBadge = document.getElementById('bundleRebateBadge');
+      const bundleRebateText = document.getElementById('bundleRebateText');
+      const btnSelectAllCourses = document.getElementById('btnSelectAllCourses');
+
+      const breakdownBase = document.getElementById('breakdownBase');
+      const breakdownDiscount = document.getElementById('breakdownDiscount');
+      const breakdownDiscountLabel = document.getElementById('breakdownDiscountLabel');
+      const breakdownNet = document.getElementById('breakdownNet');
+      const breakdownVat = document.getElementById('breakdownVat');
+      const breakdownTotal = document.getElementById('breakdownTotal');
+      const breakdownPerSeat = document.getElementById('breakdownPerSeat');
+
+      const tierStarter = document.getElementById('tierStarter');
+      const tierGrowth = document.getElementById('tierGrowth');
+      const tierEnterprise = document.getElementById('tierEnterprise');
+      const tierSovereign = document.getElementById('tierSovereign');
+
+      const tierStarterRate = document.getElementById('tierStarterRate');
+      const tierGrowthRate = document.getElementById('tierGrowthRate');
+      const tierEnterpriseRate = document.getElementById('tierEnterpriseRate');
+      const tierSovereignRate = document.getElementById('tierSovereignRate');
+      const tierStarterDiscount = document.getElementById('tierStarterDiscount');
+      const tierGrowthDiscount = document.getElementById('tierGrowthDiscount');
+      const tierEnterpriseDiscount = document.getElementById('tierEnterpriseDiscount');
+      const tierSovereignDiscount = document.getElementById('tierSovereignDiscount');
+
+      // Multi-course state
+      const courseCards = document.querySelectorAll('.course-card');
+      let selectedCourses = ['cloud-arch']; // default Track A selected
+
+      function getBundleRebate(courseCount) {
+        if (courseCount === 2) return 0.05;
+        if (courseCount === 3) return 0.10;
+        if (courseCount >= 4) return 0.15;
+        return 0.0;
+      }
+
+      function getBlendedBaseTuition() {
+        if (selectedCourses.length === 0) return 495;
+        let sum = 0;
+        courseCards.forEach(card => {
+          const code = card.getAttribute('data-course-code');
+          if (selectedCourses.includes(code)) {
+            sum += parseFloat(card.getAttribute('data-base-price'));
+          }
+        });
+        return sum / selectedCourses.length;
+      }
+
+      function updateCourseCardVisuals() {
+        courseCards.forEach(card => {
+          const code = card.getAttribute('data-course-code');
+          const isSelected = selectedCourses.includes(code);
+          const checkbox = card.querySelector('.course-checkbox');
+          const priceText = card.querySelector('.font-headline-sm');
+
+          if (isSelected) {
+            card.classList.remove('border-outline-variant/30', 'bg-surface-container-low', 'hover:border-outline-variant/70');
+            card.classList.add('border-secondary', 'border-2', 'bg-surface-container', 'shadow-[0_0_15px_rgba(233,195,73,0.15)]');
+            if (checkbox) {
+              checkbox.classList.remove('border-outline-variant', 'bg-surface-container-lowest', 'text-transparent');
+              checkbox.classList.add('border-secondary', 'bg-secondary', 'text-on-secondary');
+            }
+            if (priceText) {
+              priceText.classList.remove('text-on-surface');
+              priceText.classList.add('text-secondary');
+            }
+          } else {
+            card.classList.remove('border-secondary', 'border-2', 'bg-surface-container', 'shadow-[0_0_15px_rgba(233,195,73,0.15)]');
+            card.classList.add('border-outline-variant/30', 'bg-surface-container-low', 'hover:border-outline-variant/70');
+            if (checkbox) {
+              checkbox.classList.remove('border-secondary', 'bg-secondary', 'text-on-secondary');
+              checkbox.classList.add('border-outline-variant', 'bg-surface-container-lowest', 'text-transparent');
+            }
+            if (priceText) {
+              priceText.classList.remove('text-secondary');
+              priceText.classList.add('text-on-surface');
+            }
+          }
+        });
+
+        // Update bundle rebate badge
+        const count = selectedCourses.length;
+        const bundleDiscount = getBundleRebate(count);
+        if (bundleRebateBadge && bundleRebateText) {
+          if (count > 1) {
+            bundleRebateText.textContent = `${count} Tracks: +${Math.round(bundleDiscount * 100)}% Bundle Rebate`;
+            bundleRebateBadge.classList.remove('border-outline-variant/40');
+            bundleRebateBadge.classList.add('border-secondary', 'bg-secondary/15');
+          } else if (count === 1) {
+            bundleRebateText.textContent = 'Single Track Selected';
+            bundleRebateBadge.classList.remove('border-secondary', 'bg-secondary/15');
+            bundleRebateBadge.classList.add('border-secondary/40');
+          } else {
+            bundleRebateText.textContent = 'No Track Selected';
+          }
+        }
+
+        // Update Badges in Pro-forma
+        if (selectedCoursesBadges) {
+          selectedCoursesBadges.innerHTML = '';
+          courseCards.forEach(card => {
+            const code = card.getAttribute('data-course-code');
+            if (selectedCourses.includes(code)) {
+              const title = card.getAttribute('data-course-title');
+              const shortTitle = title.length > 25 ? title.substring(0, 24) + '...' : title;
+              const badge = document.createElement('span');
+              badge.className = 'px-1.5 py-0.5 bg-surface-container-lowest border border-secondary/40 text-secondary font-label-caps text-[10px]';
+              badge.textContent = shortTitle;
+              selectedCoursesBadges.appendChild(badge);
+            }
+          });
+        }
+        if (selectedCountBadge) {
+          selectedCountBadge.textContent = count === 1 ? '1 Track Active' : `${count} Tracks Blended`;
+        }
+
+        if (btnSelectAllCourses) {
+          btnSelectAllCourses.textContent = count === 4 ? 'Deselect Extra' : 'Select All (+15%)';
+        }
+      }
+
+      function calculatePricing(seats) {
+        // Enforce valid integer boundaries [5, 300]
+        seats = Math.max(5, Math.min(300, isNaN(seats) ? 25 : seats));
+
+        let volumeDiscount = 0.15;
+        let activeTier = 'starter';
+        let tierDisplayName = 'Team Starter';
+
+        if (seats >= 5 && seats <= 15) {
+          volumeDiscount = 0.15;
+          activeTier = 'starter';
+          tierDisplayName = 'Team Starter';
+        } else if (seats >= 16 && seats <= 50) {
+          volumeDiscount = 0.25;
+          activeTier = 'growth';
+          tierDisplayName = 'Growth Division';
+        } else if (seats >= 51 && seats <= 249) {
+          volumeDiscount = 0.35;
+          activeTier = 'enterprise';
+          tierDisplayName = 'Enterprise Cohort';
+        } else if (seats >= 250) {
+          volumeDiscount = 0.45;
+          activeTier = 'sovereign';
+          tierDisplayName = 'Sovereign Enterprise';
+        }
+
+        const bundleRebatePercent = getBundleRebate(selectedCourses.length);
+        const totalDiscountPercent = volumeDiscount + bundleRebatePercent;
+
+        const blendedBase = getBlendedBaseTuition();
+        const baseTotal = seats * blendedBase;
+        const discountAmount = baseTotal * totalDiscountPercent;
+        const netBase = Math.max(0, baseTotal - discountAmount);
+        const vatAmount = netBase * 0.20;
+        const grandTotal = netBase + vatAmount;
+        const effectivePerSeatNet = netBase / seats;
+
+        // Sync Inputs & Slider Fill
+        if (slider && parseInt(slider.value, 10) !== seats) slider.value = seats;
+        if (numberInput && parseInt(numberInput.value, 10) !== seats) numberInput.value = seats;
+
+        if (sliderFill) {
+          const percentage = ((seats - 5) / (300 - 5)) * 100;
+          sliderFill.style.width = percentage + '%';
+        }
+
+        // Highlight preset buttons
+        presetButtons.forEach(btn => {
+          const btnSeats = parseInt(btn.getAttribute('data-seats'), 10);
+          if (btnSeats === seats) {
+            btn.classList.add('bg-secondary', 'text-on-secondary', 'border-secondary', 'font-bold');
+            btn.classList.remove('bg-surface-container', 'text-on-surface');
+          } else {
+            btn.classList.remove('bg-secondary', 'text-on-secondary', 'border-secondary', 'font-bold');
+            btn.classList.add('bg-surface-container', 'text-on-surface');
+          }
+        });
+
+        // Summary pro-forma displays
+        if (breakdownSeats) breakdownSeats.textContent = seats + ' Seats';
+        if (breakdownTierName) breakdownTierName.textContent = tierDisplayName;
+        if (seatCountMultiplier) seatCountMultiplier.textContent = seats;
+        if (blendedPerSeatRate) blendedPerSeatRate.textContent = '£' + blendedBase.toFixed(2);
+        if (breakdownBase) breakdownBase.textContent = '£' + baseTotal.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        
+        const rebateDescription = bundleRebatePercent > 0 
+          ? `Tier (${Math.round(volumeDiscount * 100)}%) + Bundle (${Math.round(bundleRebatePercent * 100)}%):`
+          : `Volume Tier Discount (-${Math.round(volumeDiscount * 100)}%):`;
+        if (breakdownDiscountLabel) breakdownDiscountLabel.textContent = `Combined Rebate (-${Math.round(totalDiscountPercent * 100)}%):`;
+        if (breakdownDiscount) breakdownDiscount.textContent = '-£' + discountAmount.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        if (breakdownNet) breakdownNet.textContent = '£' + netBase.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        if (breakdownVat) breakdownVat.textContent = '£' + vatAmount.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        if (breakdownTotal) breakdownTotal.textContent = '£' + grandTotal.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        if (breakdownPerSeat) breakdownPerSeat.textContent = 'Per-seat effective investment: £' + effectivePerSeatNet.toFixed(2) + ' net / candidate';
+
+        // Update Tier rate cards based on current blended tuition + bundle rebate
+        const starterDiscountTotal = 0.15 + bundleRebatePercent;
+        const growthDiscountTotal = 0.25 + bundleRebatePercent;
+        const enterpriseDiscountTotal = 0.35 + bundleRebatePercent;
+        const sovereignDiscountTotal = 0.45 + bundleRebatePercent;
+
+        if (tierStarterRate) tierStarterRate.textContent = '£' + (blendedBase * (1 - starterDiscountTotal)).toFixed(2);
+        if (tierGrowthRate) tierGrowthRate.textContent = '£' + (blendedBase * (1 - growthDiscountTotal)).toFixed(2);
+        if (tierEnterpriseRate) tierEnterpriseRate.textContent = '£' + (blendedBase * (1 - enterpriseDiscountTotal)).toFixed(2);
+        if (tierSovereignRate) tierSovereignRate.textContent = '£' + (blendedBase * (1 - sovereignDiscountTotal)).toFixed(2);
+
+        if (tierStarterDiscount) tierStarterDiscount.textContent = Math.round(starterDiscountTotal * 100) + '% REBATE';
+        if (tierGrowthDiscount) tierGrowthDiscount.textContent = Math.round(growthDiscountTotal * 100) + '% REBATE';
+        if (tierEnterpriseDiscount) tierEnterpriseDiscount.textContent = Math.round(enterpriseDiscountTotal * 100) + '% REBATE';
+        if (tierSovereignDiscount) tierSovereignDiscount.textContent = Math.round(sovereignDiscountTotal * 100) + '% REBATE';
+
+        // Highlight Tier Cards
+        const tiers = [
+          { id: 'starter', el: tierStarter },
+          { id: 'growth', el: tierGrowth },
+          { id: 'enterprise', el: tierEnterprise },
+          { id: 'sovereign', el: tierSovereign }
+        ];
+
+        tiers.forEach(t => {
+          if (!t.el) return;
+          const badge = t.el.querySelector('.tier-active-badge');
+          if (t.id === activeTier) {
+            t.el.classList.remove('border-outline-variant/30', 'bg-surface-container-low', 'opacity-60');
+            t.el.classList.add('border-secondary', 'border-2', 'bg-surface-container', 'shadow-[0_0_20px_rgba(233,195,73,0.2)]', 'scale-[1.01]');
+            if (badge) badge.classList.remove('hidden');
+          } else {
+            t.el.classList.remove('border-secondary', 'border-2', 'bg-surface-container', 'shadow-[0_0_20px_rgba(233,195,73,0.2)]', 'scale-[1.01]');
+            t.el.classList.add('border-outline-variant/30', 'bg-surface-container-low', 'opacity-85');
+            if (badge) badge.classList.add('hidden');
+          }
+        });
+      }
+
+      // Course card click event listeners
+      courseCards.forEach(card => {
+        card.addEventListener('click', function() {
+          const code = this.getAttribute('data-course-code');
+          if (selectedCourses.includes(code)) {
+            // Keep at least one selected
+            if (selectedCourses.length > 1) {
+              selectedCourses = selectedCourses.filter(c => c !== code);
+            }
+          } else {
+            selectedCourses.push(code);
+          }
+          updateCourseCardVisuals();
+          const currentSeats = parseInt(slider.value, 10) || 25;
+          calculatePricing(currentSeats);
+        });
+      });
+
+      // Select all button toggle
+      if (btnSelectAllCourses) {
+        btnSelectAllCourses.addEventListener('click', function() {
+          if (selectedCourses.length === 4) {
+            selectedCourses = ['cloud-arch'];
+          } else {
+            selectedCourses = ['cloud-arch', 'zero-trust', 'finops', 'k8s'];
+          }
+          updateCourseCardVisuals();
+          const currentSeats = parseInt(slider.value, 10) || 25;
+          calculatePricing(currentSeats);
+        });
+      }
+
+      if (slider) {
+        slider.addEventListener('input', function(e) {
+          calculatePricing(parseInt(e.target.value, 10));
+        });
+      }
+
+      if (numberInput) {
+        numberInput.addEventListener('input', function(e) {
+          const val = parseInt(e.target.value, 10);
+          if (!isNaN(val)) {
+            calculatePricing(val);
+          }
+        });
+        numberInput.addEventListener('blur', function(e) {
+          let val = parseInt(e.target.value, 10);
+          if (isNaN(val) || val < 5) val = 5;
+          if (val > 300) val = 300;
+          e.target.value = val;
+          calculatePricing(val);
+        });
+      }
+
+      presetButtons.forEach(btn => {
+        btn.addEventListener('click', function() {
+          const targetSeats = parseInt(this.getAttribute('data-seats'), 10);
+          calculatePricing(targetSeats);
+        });
+      });
+
+      // Initial visual setup and run for default 25 seats
+      updateCourseCardVisuals();
+      calculatePricing(25);
+    })();
+
+    function showFormConfirmation() {
+      const notice = document.getElementById('formSuccessNotice');
+      if (notice) {
+        notice.classList.remove('hidden');
+        notice.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-secondary/20 pt-space-xl pb-space-lg"><div class="w-full px-margin-mobile lg:px-margin"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-gutter pb-space-xl border-b border-outline-variant/20"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 border border-secondary/30 bg-surface-container-low flex items-center justify-center p-0.5"><img alt="EduHeaven Seal" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAe0uo2ZVfvFdxCtdjSre6gKOOqZ--CU_On9psnNzc2fHbG-zXdcr0y2JWqytdaZswD_LLsUh6VBa_aLy3CJJmSbw0xVNgjViUUac12Rllfs8QJriwgwxca14jBVPA7NnUnrja4AIwiZ3PAynp1j3_sJ8eb7gEGs4wWGNoWTyT1cJeDDVUa9PiDK7ehx7AGxSkPr2qBpg8RPSlJkFC53dx4KP3Tx_aAfO1I40YIFbmjj-4tzeeF4AUacQ"></div><span class="font-headline-sm text-headline-sm uppercase tracking-wide text-on-surface">EduHeaven</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">Premier London technology, executive business leadership, and accredited vocational education institute. Delivering transformative certifications for industry leaders worldwide.</p><div class="flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps text-secondary uppercase">Institutional Dispatch</span><p class="font-body-sm text-body-sm text-on-surface-variant">Subscribe to our quarterly research &amp; executive cohort announcements.</p><div class="flex mt-space-xs"><input class="bg-surface-container-low border border-outline-variant px-space-md py-space-sm text-on-surface font-body-sm text-body-sm w-full focus:outline-none focus:border-secondary" placeholder="executive@enterprise.co.uk" type="email"><button class="bg-secondary text-on-secondary px-space-md py-space-sm font-label-caps text-label-caps uppercase font-bold hover:bg-secondary-fixed transition-colors" type="button">Join</button></div><span class="font-label-sm text-label-sm text-outline mt-1">Strict double opt-in. Unsubscribe at any time. UK GDPR compliant.</span></div></div><div><span class="font-title-md text-title-md uppercase tracking-wider text-secondary block mb-space-md">Academics</span><ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-secondary transition-colors" data-path="technology-courses" href="#">Faculty of Technology</a></li><li><a class="hover:text-secondary transition-colors" data-path="business-courses" href="#">Faculty of Management</a></li><li><a class="hover:text-secondary transition-colors" data-path="professional-certifications" href="#">Level 7 Diplomas</a></li><li><a class="hover:text-secondary transition-colors" data-path="short-courses" href="#">Continuous Professional Dev</a></li><li><a class="hover:text-secondary transition-colors" data-path="verify" href="#">Credential Ledger</a></li></ul></div><div><span class="font-title-md text-title-md uppercase tracking-wider text-secondary block mb-space-md">Enterprise</span><ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-secondary transition-colors" data-path="business-training" href="#">Corporate Upskilling &amp; Team Seats</a></li><li><a class="hover:text-secondary transition-colors" href="#">Executive Advisory</a></li><li><a class="hover:text-secondary transition-colors" href="#">Sponsored Cohorts</a></li><li><a class="hover:text-secondary transition-colors" href="#">Talent Pipeline</a></li><li><a class="hover:text-secondary transition-colors" href="#">Apprenticeship Levy</a></li></ul></div><div><span class="font-title-md text-title-md uppercase tracking-wider text-secondary block mb-space-md">Company</span><ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-secondary transition-colors" data-path="about-us" href="#">About EduHeaven</a></li><li><a class="hover:text-secondary transition-colors" data-path="instructors" href="#">Faculty &amp; Fellows</a></li><li><a class="hover:text-secondary transition-colors" data-path="blog" href="#">Research &amp; Insights</a></li><li><a class="hover:text-secondary transition-colors" href="#">London Campus</a></li><li><a class="hover:text-secondary transition-colors" href="#">Careers &amp; Tenures</a></li></ul></div><div><span class="font-title-md text-title-md uppercase tracking-wider text-secondary block mb-space-md">Legal &amp; Ethics</span><ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-secondary transition-colors" data-path="legal-compliance" href="#">Corporate Governance</a></li><li><a class="hover:text-secondary transition-colors" href="#">Privacy &amp; Data Rights</a></li><li><a class="hover:text-secondary transition-colors" href="#">UK GDPR &amp; PECR Cookies</a></li><li><a class="hover:text-secondary transition-colors" href="#">Academic Integrity Policy</a></li><li><a class="hover:text-secondary transition-colors" href="#">Whistleblowing Code</a></li></ul></div></div><div class="pt-space-lg flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-md border-b border-outline-variant/10 pb-space-lg"><div class="flex flex-wrap items-center gap-space-sm font-label-caps text-label-caps"><span class="px-2 py-1 bg-surface-container border border-secondary/30 text-secondary">ICO REG: ZA948123</span><span class="px-2 py-1 bg-surface-container border border-secondary/30 text-secondary">WCAG 2.2 AA CONFORMANT</span><span class="px-2 py-1 bg-surface-container border border-secondary/30 text-secondary">UKPRN: 10089201</span><span class="px-2 py-1 bg-surface-container border border-secondary/30 text-secondary">OFFQUAL RECOGNISED FRAMEWORK</span></div><div class="flex items-center gap-space-md font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-secondary" href="#">Accessibility Statement</a><span class="text-outline-variant">|</span><a class="hover:text-secondary" href="#">Cookie Preferences</a><span class="text-outline-variant">|</span><a class="hover:text-secondary" href="#">Sitemap</a></div></div><div class="pt-space-md flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm font-body-sm text-body-sm text-outline"><p>© 2025 EduHeaven London Academy Ltd. Registered in England &amp; Wales under Companies Act 2006. Company No. 12948192. Registered Office: 1 Canada Square, Canary Wharf, London, E14 5AA, United Kingdom. VAT Reg No. GB 384 1029 44.</p><div class="flex items-center gap-space-sm"><span class="inline-block w-2 h-2 bg-secondary"></span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase">All Rights Reserved</span></div></div></div></footer>
+
+<div id="idpSyncModalOverlay" class="fixed inset-0 z-50 flex items-center justify-center p-space-md bg-surface-container-lowest/80 backdrop-blur-md"><div class="relative w-full max-w-3xl bg-surface-container border border-secondary/40 shadow-2xl flex flex-col overflow-hidden"><div class="flex items-center justify-between px-space-lg py-space-md border-b border-outline-variant/30 bg-surface-container-low"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 bg-secondary/15 border border-secondary/40 flex items-center justify-center text-secondary"><span class="material-symbols-outlined text-[20px]">sync</span></div><div><div class="flex items-center gap-2"><h3 class="font-title-md text-title-md text-on-surface font-bold uppercase tracking-wider">Okta SAML 2.0 &amp; SCIM 2.0 Manual IdP Re-Sync Test</h3><span class="px-2 py-0.5 bg-secondary text-on-secondary font-label-caps text-[10px] font-bold uppercase tracking-wider">100% COMPLETED</span></div><span class="font-label-sm text-label-sm text-on-surface-variant block mt-0.5">Tenant: <code class="text-secondary font-mono">barclays-global.okta.com</code> (org_00g84920kL81) • Canary Wharf ACS Relay: <span class="text-secondary font-semibold">CONNECTED</span></span></div></div><button type="button" onclick="document.getElementById('idpSyncModalOverlay').style.display='none'" class="w-8 h-8 flex items-center justify-center text-outline hover:text-secondary border border-outline-variant/30 hover:border-secondary transition-colors" aria-label="Dismiss"><span class="material-symbols-outlined text-[18px]">close</span></button></div><div class="p-space-lg flex flex-col gap-space-md max-h-[75vh] overflow-y-auto"><div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm"><div class="p-space-sm bg-surface-container-lowest border border-outline-variant/20 flex flex-col"><span class="font-label-caps text-[10px] text-outline uppercase">Checked Accounts</span><span class="font-headline-sm text-headline-sm text-on-surface font-bold mt-0.5">150</span><span class="font-label-sm text-[11px] text-secondary font-semibold">100% Re-Checked</span></div><div class="p-space-sm bg-surface-container-lowest border border-outline-variant/20 flex flex-col"><span class="font-label-caps text-[10px] text-outline uppercase">Conflicts / Drops</span><span class="font-headline-sm text-headline-sm text-secondary font-bold mt-0.5">0</span><span class="font-label-sm text-[11px] text-on-surface-variant">Zero Drift</span></div><div class="p-space-sm bg-surface-container-lowest border border-outline-variant/20 flex flex-col"><span class="font-label-caps text-[10px] text-outline uppercase">Roundtrip Latency</span><span class="font-headline-sm text-headline-sm text-on-surface font-bold mt-0.5">1.25s</span><span class="font-label-sm text-[11px] text-secondary font-semibold">TLS 1.3 Fast-Path</span></div><div class="p-space-sm bg-surface-container-lowest border border-outline-variant/20 flex flex-col"><span class="font-label-caps text-[10px] text-outline uppercase">Next Polling In</span><span class="font-headline-sm text-headline-sm text-on-surface font-bold mt-0.5">59m 48s</span><span class="font-label-sm text-[11px] text-outline">Interval: 1h SCIM</span></div></div><div class="flex flex-col gap-space-xs"><span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.18em]">Live Sync Diagnostic Stream &amp; Cryptographic Assertions:</span><div class="flex flex-col gap-2 font-mono text-body-sm"><div class="p-space-sm bg-surface-container-lowest border border-secondary/30 flex items-start justify-between gap-space-sm"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">check_circle</span><div><div class="text-on-surface font-semibold text-xs">STAGE 1: Identity Provider TLS 1.3 Handshake &amp; Metadata Ping</div><div class="text-outline text-[11px] mt-0.5">GET /app/barclays-london/sso/saml/metadata • SHA-256 cert fingerprint valid</div></div></div><div class="text-right shrink-0"><span class="px-1.5 py-0.5 bg-secondary/15 text-secondary border border-secondary/30 text-[10px] font-bold">VERIFIED</span><span class="block text-outline text-[10px] mt-0.5">0.14s</span></div></div><div class="p-space-sm bg-surface-container-lowest border border-secondary/30 flex items-start justify-between gap-space-sm"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">check_circle</span><div><div class="text-on-surface font-semibold text-xs">STAGE 2: SCIM 2.0 Schema &amp; Group Sync (/Users &amp; /Groups)</div><div class="text-outline text-[11px] mt-0.5">PATCH /scim/v2/Users filter="active eq true" • 150/150 Candidates re-checked</div></div></div><div class="text-right shrink-0"><span class="px-1.5 py-0.5 bg-secondary/15 text-secondary border border-secondary/30 text-[10px] font-bold">SYNCED</span><span class="block text-outline text-[10px] mt-0.5">0.38s</span></div></div><div class="p-space-sm bg-surface-container-lowest border border-secondary/30 flex items-start justify-between gap-space-sm"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">check_circle</span><div><div class="text-on-surface font-semibold text-xs">STAGE 3: Enterprise Sandbox IAM Role &amp; AWS/Azure Multi-Cloud Enclave Tokens</div><div class="text-outline text-[11px] mt-0.5">Federated STS assume-role for UK-South &amp; eu-west-2 • 150 ephemeral credentials rotated</div></div></div><div class="text-right shrink-0"><span class="px-1.5 py-0.5 bg-secondary/15 text-secondary border border-secondary/30 text-[10px] font-bold">ROTATED</span><span class="block text-outline text-[10px] mt-0.5">0.52s</span></div></div><div class="p-space-sm bg-surface-container-lowest border border-secondary/30 flex items-start justify-between gap-space-sm"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">check_circle</span><div><div class="text-on-surface font-semibold text-xs">STAGE 4: NCSC Level 7 Compliance &amp; MFA Policy Assertion (FIDO2 / FastPass)</div><div class="text-outline text-[11px] mt-0.5">Contextual Auth: Geolocation UK, Managed Device Trusted, Strict Biometric Passed</div></div></div><div class="text-right shrink-0"><span class="px-1.5 py-0.5 bg-secondary/15 text-secondary border border-secondary/30 text-[10px] font-bold">COMPLIANT</span><span class="block text-outline text-[10px] mt-0.5">0.21s</span></div></div></div></div></div><div class="px-space-lg py-space-md border-t border-outline-variant/30 bg-surface-container-low flex flex-wrap items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><button type="button" onclick="alert('Exporting raw sync telemetry JSON payload...')" class="px-space-sm py-1 bg-surface-container-lowest border border-outline-variant/40 hover:border-secondary text-on-surface font-label-caps text-label-caps flex items-center gap-1 transition-colors"><span class="material-symbols-outlined text-[15px]">download</span><span>Raw Telemetry (JSON)</span></button><button type="button" onclick="alert('Exporting sync audit CSV log...')" class="px-space-sm py-1 bg-surface-container-lowest border border-outline-variant/40 hover:border-secondary text-on-surface font-label-caps text-label-caps flex items-center gap-1 transition-colors"><span class="material-symbols-outlined text-[15px]">table_chart</span><span>Audit Log (CSV)</span></button></div><div class="flex items-center gap-space-xs"><button type="button" onclick="const overlay = document.getElementById('idpSyncModalOverlay'); overlay.classList.add('opacity-50'); setTimeout(() =&gt; { overlay.classList.remove('opacity-50'); alert('Manual Okta SAML &amp; SCIM re-sync completed successfully. All 150 candidate identities synchronized.'); }, 600);" class="px-space-md py-1.5 bg-secondary/15 border border-secondary text-secondary hover:bg-secondary hover:text-on-secondary font-label-caps text-label-caps uppercase font-bold tracking-wider transition-colors flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">restart_alt</span><span>Re-run Sync</span></button><button type="button" onclick="document.getElementById('idpSyncModalOverlay').style.display='none'" class="px-space-md py-1.5 bg-secondary text-on-secondary font-label-caps text-label-caps uppercase font-bold tracking-wider hover:bg-secondary-fixed transition-colors shadow-[0_0_15px_rgba(233,195,73,0.25)]">Dismiss / Return to Portal</button></div></div></div></div></body></html>

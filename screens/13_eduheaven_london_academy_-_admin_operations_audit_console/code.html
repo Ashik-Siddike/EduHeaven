@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>EduHeaven Academy - Management Portal</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-low": "#151c29", "error-container": "#93000a", "primary-container": "#0a192f", "on-primary-fixed-variant": "#39475f", "tertiary": "#b6c4ff", "on-secondary-container": "#342800", "tertiary-container": "#001449", "outline-variant": "#44474d", "surface-container-lowest": "#070e1b", "error": "#ffb4ab", "secondary": "#e9c349", "secondary-container": "#af8d11", "outline": "#8f9097", "on-tertiary-fixed-variant": "#264191", "on-primary-fixed": "#0d1c32", "on-surface": "#dce2f5", "surface-dim": "#0c1321", "primary-fixed": "#d6e3ff", "on-tertiary": "#05297a", "inverse-surface": "#dce2f5", "on-secondary-fixed-variant": "#574500", "primary-fixed-dim": "#b9c7e4", "surface-tint": "#b9c7e4", "on-primary": "#233148", "on-surface-variant": "#c5c6cd", "primary": "#b9c7e4", "on-error-container": "#ffdad6", "secondary-fixed-dim": "#e9c349", "on-tertiary-container": "#667ed1", "on-secondary-fixed": "#241a00", "surface-container": "#19202d", "surface-container-high": "#232a38", "surface-container-highest": "#2e3543", "secondary-fixed": "#ffe088", "surface-variant": "#2e3543", "inverse-primary": "#515f78", "on-primary-container": "#74829d", "on-background": "#dce2f5", "inverse-on-surface": "#2a303f", "tertiary-fixed": "#dce1ff", "on-secondary": "#3c2f00", "surface": "#0c1321", "on-error": "#690005", "on-tertiary-fixed": "#00164e", "background": "#0c1321", "tertiary-fixed-dim": "#b6c4ff", "surface-bright": "#323948" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "3rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "margin-mobile": "1.25rem", "space-md": "1rem", "gutter": "1.5rem", "space-xl": "2.5rem", "gutter-mobile": "1rem" }, "fontFamily": { "title-lg": [ "Space Grotesk" ], "body-md": [ "Space Grotesk" ], "title-md": [ "Space Grotesk" ], "headline-lg-mobile": [ "Syne" ], "body-sm": [ "Space Grotesk" ], "body-lg": [ "Space Grotesk" ], "display": [ "Syne" ], "headline-lg": [ "Syne" ], "headline-md": [ "Syne" ], "label-sm": [ "Space Grotesk" ], "display-mobile": [ "Syne" ], "label-caps": [ "Space Grotesk" ], "headline-sm": [ "Syne" ] }, "fontSize": { "title-lg": [ "20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "700" } ], "body-md": [ "15px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400" } ], "title-md": [ "16px", { "lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "headline-lg-mobile": [ "28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "body-sm": [ "13px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400" } ], "body-lg": [ "18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" } ], "display": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" } ], "headline-lg": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-md": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "label-sm": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "display-mobile": [ "38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" } ], "label-caps": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "700" } ], "headline-sm": [ "22px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-secondary selection:text-on-secondary"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest z-50 flex flex-col justify-between py-space-lg"><div class="flex flex-col gap-space-lg"><div class="px-space-lg flex items-center gap-space-sm"><div class="w-9 h-9 bg-secondary text-on-secondary flex items-center justify-center font-headline-sm font-bold shadow-[0_0_12px_rgba(233,195,73,0.35)]">EH</div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">EDUHEAVEN</span><span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Admin Core</span></div></div><div class="px-space-lg"><div class="bg-surface-container-low p-space-sm"><span class="font-label-caps text-label-caps text-on-surface-variant block uppercase">Canary Wharf Node</span><span class="font-body-sm text-body-sm text-secondary font-medium">Ofqual Level 7 Registered</span></div></div><nav class="flex flex-col gap-space-xs px-space-md" data-active-classes="bg-primary-container text-on-surface font-semibold shadow-[inset_3px_0_0_0_#e9c349]"><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-all bg-primary-container text-on-surface font-semibold shadow-[inset_3px_0_0_0_#e9c349]" data-path="admin-portal" href="#"><span class="material-symbols-outlined text-title-md">speed</span><span class="font-title-md text-body-sm">Operations Deck</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="academic-cohorts" href="#"><span class="material-symbols-outlined text-title-md">school</span><span class="font-title-md text-body-sm">Executive Cohorts</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="admissions-pipeline" href="#"><span class="material-symbols-outlined text-title-md">how_to_reg</span><span class="font-title-md text-body-sm">Admissions Queue</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="credential-issuer" href="#"><span class="material-symbols-outlined text-title-md">verified</span><span class="font-title-md text-body-sm">Credential Engine</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="corporate-sponsors" href="#"><span class="material-symbols-outlined text-title-md">corporate_fare</span><span class="font-title-md text-body-sm">Corporate Sponsors</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="regulatory-audit" href="#"><span class="material-symbols-outlined text-title-md">policy</span><span class="font-title-md text-body-sm">Ofqual &amp; ICO Audit</span></a></nav></div><div class="px-space-md flex flex-col gap-space-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" data-path="home" href="#"><span class="material-symbols-outlined text-title-md">arrow_back</span><span class="font-title-md text-body-sm">Public Academy</span></a><div class="px-space-md py-space-sm bg-surface-container flex items-center justify-between"><div class="flex flex-col"><span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Academy Ops</span><span class="font-body-sm text-body-sm text-on-surface">Session #4019</span></div><span class="w-2.5 h-2.5 bg-secondary rounded-full shadow-[0_0_8px_rgba(233,195,73,0.8)]"></span></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-20 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-md"><div class="flex items-center bg-surface-container-low px-space-md py-space-xs"><span class="material-symbols-outlined text-outline text-title-md mr-space-xs">search</span><input class="bg-transparent text-on-surface placeholder:text-outline text-body-sm focus:outline-none w-72" placeholder="Search candidatures, audit records..." type="text"/></div><span class="px-space-sm py-space-xs bg-surface-container-high font-label-caps text-label-caps text-secondary uppercase">Canary Wharf Secure</span></div><div class="flex items-center gap-space-lg"><button class="text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined">notifications</span></button><button class="text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined">tune</span></button><div class="flex items-center gap-space-sm"><div class="flex flex-col items-end"><span class="font-title-md text-body-sm text-on-surface font-semibold">Dean of Academy</span><span class="font-label-sm text-label-sm text-secondary uppercase">Registrar Office</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrAe0uo2ZVfvFdxCtdjSre6gKOOqZ--CU_On9psnNzc2fHbG-zXdcr0y2JWqytdaZswD_LLsUh6VBa_aLy3CJJmSbw0xVNgjViUUac12Rllfs8QJriwgwxca14jBVPA7NnUnrja4AIwiZ3PAynp1j3_sJ8eb7gEGs4wWGNoWTyT1cJeDDVUa9PiDK7ehx7AGxSkPr2qBpg8RPSlJkFC53dx4KP3Tx_aAfO1I40YIFbmjj-4tzeeF4AUacQ"/></div></div></header><main class="relative pt-20 w-full px-space-xl bg-background min-h-screen"><div class="flex flex-col w-full pb-space-xl">
+<!-- Top Command & Status Ribbon -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md py-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs text-secondary font-label-caps text-label-caps tracking-widest uppercase">
+<span class="inline-block w-2 h-2 bg-secondary animate-pulse"></span>
+<span>Section 8 • Regulatory Operations Deck • Ofqual &amp; ICO Master Sync</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-on-surface tracking-tight mt-1">
+        EduHeaven Operational &amp; Audit Console
+      </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Canary Wharf Central Node #4019 • Cryptographic Ledger Active • ISO 27001 / GDPR Enforced
+      </p>
+</div>
+<!-- Executive Fast Triggers -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="flex items-center gap-space-xs bg-surface-container-high hover:bg-surface-bright px-space-md py-space-sm text-on-surface font-title-md text-body-sm transition-all cursor-pointer" onclick="triggerLedgerSnapshot()">
+<span class="material-symbols-outlined text-title-md text-secondary">verified_user</span>
+<span>Run Tamper Check</span>
+</button>
+<button class="flex items-center gap-space-xs bg-surface-container-high hover:bg-surface-bright px-space-md py-space-sm text-on-surface font-title-md text-body-sm transition-all cursor-pointer" onclick="exportAuditLedger()">
+<span class="material-symbols-outlined text-title-md text-primary">download</span>
+<span>Export SAR &amp; ICO Dump</span>
+</button>
+<button class="flex items-center gap-space-xs bg-secondary hover:bg-secondary-fixed text-on-secondary font-title-md text-body-sm px-space-md py-space-sm transition-all shadow-[0_0_16px_rgba(233,195,73,0.25)] cursor-pointer">
+<span class="material-symbols-outlined text-title-md">emergency</span>
+<span>Global Security Lockdown</span>
+</button>
+</div>
+</div>
+<!-- Primary System Metrics Mosaic (Bento Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-md mt-space-md">
+<!-- Metric 1: Financial Volume -->
+<div class="bg-primary-container p-space-md flex flex-col justify-between relative overflow-hidden group shadow-md hover:bg-surface-container transition-all">
+<div class="absolute -right-4 -bottom-4 w-24 h-24 bg-secondary/5 rounded-full pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Revenue Ledger</span>
+<span class="material-symbols-outlined text-secondary text-title-lg">payments</span>
+</div>
+<div class="mt-space-md">
+<span class="font-display text-headline-sm text-on-surface block font-bold leading-tight">£42,850.00</span>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="text-secondary font-label-sm text-label-sm font-semibold">Today</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">| 30-Day: £384,200</span>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>VAT Auto-Remitted: £8,570</span>
+<span class="text-secondary font-medium">99.8% 3DS</span>
+</div>
+</div>
+<!-- Metric 2: Active Learners -->
+<div class="bg-surface-container-low p-space-md flex flex-col justify-between relative overflow-hidden shadow-md hover:bg-surface-container transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Active Learners</span>
+<span class="material-symbols-outlined text-primary text-title-lg">groups</span>
+</div>
+<div class="mt-space-md">
+<span class="font-display text-headline-sm text-on-surface block font-bold leading-tight">4,892</span>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="text-secondary font-label-sm text-label-sm font-semibold">+184</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">Executive &amp; Level 7</span>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>Completion Velocity</span>
+<span class="text-on-surface font-semibold">88.4%</span>
+</div>
+</div>
+<!-- Metric 3: Pending Approvals -->
+<div class="bg-surface-container-low p-space-md flex flex-col justify-between relative overflow-hidden shadow-md hover:bg-surface-container transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary-fixed-dim uppercase tracking-widest">Course Governance</span>
+<span class="material-symbols-outlined text-secondary-fixed-dim text-title-lg">gavel</span>
+</div>
+<div class="mt-space-md">
+<span class="font-display text-headline-sm text-on-surface block font-bold leading-tight">7 Cohorts</span>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="text-secondary font-label-sm text-label-sm font-semibold">Awaiting Sign-off</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">• Dean review</span>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>Syllabus Compliance</span>
+<span class="text-secondary font-semibold">Stage 3 of 4</span>
+</div>
+</div>
+<!-- Metric 4: Moderation Queue -->
+<div class="bg-surface-container-low p-space-md flex flex-col justify-between relative overflow-hidden shadow-md hover:bg-surface-container transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Moderation Queue</span>
+<span class="material-symbols-outlined text-primary text-title-lg">rate_review</span>
+</div>
+<div class="mt-space-md">
+<span class="font-display text-headline-sm text-on-surface block font-bold leading-tight">14 Reviews</span>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="text-primary font-label-sm text-label-sm font-semibold">Pending Audit</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">4.92 Median</span>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>Ofqual Integrity SLA</span>
+<span class="text-secondary font-semibold">&lt; 2h Remaining</span>
+</div>
+</div>
+<!-- Metric 5: Enterprise Sponsors -->
+<div class="bg-surface-container-low p-space-md flex flex-col justify-between relative overflow-hidden shadow-md hover:bg-surface-container transition-all">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Corporate Sponsors</span>
+<span class="material-symbols-outlined text-secondary text-title-lg">domain</span>
+</div>
+<div class="mt-space-md">
+<span class="font-display text-headline-sm text-on-surface block font-bold leading-tight">38 Orgs</span>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="text-on-surface font-label-sm text-label-sm font-semibold">Tier 1 Investment</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">BACS Net-60</span>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>Seat Allocation</span>
+<span class="text-secondary font-semibold">92.4% Utilised</span>
+</div>
+</div>
+</div>
+<!-- Operational Navigation Ribbon -->
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-space-xs mt-space-md bg-surface-container-lowest p-space-xs">
+<a class="flex items-center justify-center gap-space-xs py-space-sm px-space-xs text-on-surface hover:text-secondary hover:bg-surface-container transition-all text-center" href="#course-approvals">
+<span class="material-symbols-outlined text-title-md">menu_book</span>
+<span class="font-title-md text-body-sm">Courses</span>
+</a>
+<a class="flex items-center justify-center gap-space-xs py-space-sm px-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all text-center" href="#categories">
+<span class="material-symbols-outlined text-title-md">category</span>
+<span class="font-title-md text-body-sm">Disciplines</span>
+</a>
+<a class="flex items-center justify-center gap-space-xs py-space-sm px-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all text-center" href="#promos">
+<span class="material-symbols-outlined text-title-md">sell</span>
+<span class="font-title-md text-body-sm">Coupons &amp; Tariffs</span>
+</a>
+<a class="flex items-center justify-center gap-space-xs py-space-sm px-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all text-center" href="#credentials">
+<span class="material-symbols-outlined text-title-md">workspace_premium</span>
+<span class="font-title-md text-body-sm">Revocations</span>
+</a>
+<a class="flex items-center justify-center gap-space-xs py-space-sm px-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all text-center" href="#email-templates">
+<span class="material-symbols-outlined text-title-md">mark_email_read</span>
+<span class="font-title-md text-body-sm">Templates</span>
+</a>
+<a class="flex items-center justify-center gap-space-xs py-space-sm px-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all text-center" href="#system-settings">
+<span class="material-symbols-outlined text-title-md">settings_suggest</span>
+<span class="font-title-md text-body-sm">System &amp; API</span>
+</a>
+</div>
+<!-- Dual Split: Course Approvals & RBAC Quick Governance -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-md mt-space-md items-start">
+<!-- Course Approvals Management Table (7 cols) -->
+<div class="xl:col-span-8 bg-surface-container-lowest p-space-md shadow-md flex flex-col gap-space-md" id="course-approvals">
+<div class="flex items-center justify-between flex-wrap gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-1.5 h-6 bg-secondary"></div>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">Curriculum &amp; Course Approvals</h2>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Ofqual Tier 7 Regulatory Review Gate</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="bg-surface-container-high px-space-sm py-space-xs text-secondary font-label-caps text-label-caps">7 In Moderation</span>
+<button class="bg-surface-container-low hover:bg-surface-container p-space-xs text-on-surface transition-colors">
+<span class="material-symbols-outlined text-title-md">filter_list</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-caps text-label-caps uppercase">
+<th class="p-space-sm">Qualification / Course</th>
+<th class="p-space-sm">Executive Faculty</th>
+<th class="p-space-sm">Track</th>
+<th class="p-space-sm">Submitted</th>
+<th class="p-space-sm">Status</th>
+<th class="p-space-sm text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-body-sm">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="p-space-sm">
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">Postgraduate Diploma in Cloud Native Architecture</span>
+<span class="font-label-sm text-label-sm text-secondary">OFQ-L7-CLOUD-401</span>
+</div>
+</td>
+<td class="p-space-sm text-on-surface">Prof. Sarah Jenkins, FBCS</td>
+<td class="p-space-sm">
+<span class="bg-surface-container-high px-space-xs py-0.5 text-tertiary font-label-sm text-label-sm uppercase">Cloud Systems</span>
+</td>
+<td class="p-space-sm text-on-surface-variant font-body-sm">24 Oct, 09:30</td>
+<td class="p-space-sm">
+<span class="bg-secondary/10 text-secondary px-space-xs py-0.5 font-label-caps text-label-caps uppercase">In Review</span>
+</td>
+<td class="p-space-sm text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="bg-secondary text-on-secondary px-space-xs py-1 text-label-caps font-title-md hover:bg-secondary-fixed transition-colors" onclick="approveCourse('OFQ-L7-CLOUD-401')" title="Approve Course">
+                    Approve
+                  </button>
+<button class="bg-surface-container-high text-on-surface px-space-xs py-1 text-label-caps font-title-md hover:bg-surface-bright transition-colors" onclick="requestRevisions('OFQ-L7-CLOUD-401')" title="Request Revisions">
+                    Revise
+                  </button>
+<button class="p-1 text-on-surface-variant hover:text-secondary transition-colors" title="Preview Syllabus">
+<span class="material-symbols-outlined text-title-md">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="p-space-sm">
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">Executive Cyber Defence: Threat Hunting &amp; Zero Trust</span>
+<span class="font-label-sm text-label-sm text-secondary">OFQ-L7-CYBER-882</span>
+</div>
+</td>
+<td class="p-space-sm text-on-surface">Dr. Aris Thorne, CISSP</td>
+<td class="p-space-sm">
+<span class="bg-surface-container-high px-space-xs py-0.5 text-primary font-label-sm text-label-sm uppercase">Cyber Security</span>
+</td>
+<td class="p-space-sm text-on-surface-variant font-body-sm">23 Oct, 18:14</td>
+<td class="p-space-sm">
+<span class="bg-secondary/10 text-secondary px-space-xs py-0.5 font-label-caps text-label-caps uppercase">In Review</span>
+</td>
+<td class="p-space-sm text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="bg-secondary text-on-secondary px-space-xs py-1 text-label-caps font-title-md hover:bg-secondary-fixed transition-colors" onclick="approveCourse('OFQ-L7-CYBER-882')" title="Approve Course">
+                    Approve
+                  </button>
+<button class="bg-surface-container-high text-on-surface px-space-xs py-1 text-label-caps font-title-md hover:bg-surface-bright transition-colors" onclick="requestRevisions('OFQ-L7-CYBER-882')" title="Request Revisions">
+                    Revise
+                  </button>
+<button class="p-1 text-on-surface-variant hover:text-secondary transition-colors" title="Preview Syllabus">
+<span class="material-symbols-outlined text-title-md">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="p-space-sm">
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">Strategic FinOps &amp; Sovereign Cloud Cost Governance</span>
+<span class="font-label-sm text-label-sm text-secondary">OFQ-L7-FINOPS-109</span>
+</div>
+</td>
+<td class="p-space-sm text-on-surface">Eleanor Vance, CIMA</td>
+<td class="p-space-sm">
+<span class="bg-surface-container-high px-space-xs py-0.5 text-tertiary-fixed-dim font-label-sm text-label-sm uppercase">FinOps</span>
+</td>
+<td class="p-space-sm text-on-surface-variant font-body-sm">22 Oct, 14:02</td>
+<td class="p-space-sm">
+<span class="bg-secondary/10 text-secondary px-space-xs py-0.5 font-label-caps text-label-caps uppercase">In Review</span>
+</td>
+<td class="p-space-sm text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="bg-secondary text-on-secondary px-space-xs py-1 text-label-caps font-title-md hover:bg-secondary-fixed transition-colors" onclick="approveCourse('OFQ-L7-FINOPS-109')" title="Approve Course">
+                    Approve
+                  </button>
+<button class="bg-surface-container-high text-on-surface px-space-xs py-1 text-label-caps font-title-md hover:bg-surface-bright transition-colors" onclick="requestRevisions('OFQ-L7-FINOPS-109')" title="Request Revisions">
+                    Revise
+                  </button>
+<button class="p-1 text-on-surface-variant hover:text-secondary transition-colors" title="Preview Syllabus">
+<span class="material-symbols-outlined text-title-md">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="p-space-sm">
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">LLM Governance, Guardrails &amp; Enterprise AI Safety</span>
+<span class="font-label-sm text-label-sm text-secondary">OFQ-L7-AIGOV-550</span>
+</div>
+</td>
+<td class="p-space-sm text-on-surface">Sir Marcus Sterling</td>
+<td class="p-space-sm">
+<span class="bg-surface-container-high px-space-xs py-0.5 text-primary-fixed font-label-sm text-label-sm uppercase">AI Ethics</span>
+</td>
+<td class="p-space-sm text-on-surface-variant font-body-sm">22 Oct, 11:20</td>
+<td class="p-space-sm">
+<span class="bg-secondary/10 text-secondary px-space-xs py-0.5 font-label-caps text-label-caps uppercase">In Review</span>
+</td>
+<td class="p-space-sm text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="bg-secondary text-on-secondary px-space-xs py-1 text-label-caps font-title-md hover:bg-secondary-fixed transition-colors" onclick="approveCourse('OFQ-L7-AIGOV-550')" title="Approve Course">
+                    Approve
+                  </button>
+<button class="bg-surface-container-high text-on-surface px-space-xs py-1 text-label-caps font-title-md hover:bg-surface-bright transition-colors" onclick="requestRevisions('OFQ-L7-AIGOV-550')" title="Request Revisions">
+                    Revise
+                  </button>
+<button class="p-1 text-on-surface-variant hover:text-secondary transition-colors" title="Preview Syllabus">
+<span class="material-symbols-outlined text-title-md">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex items-center justify-between pt-space-xs text-on-surface-variant text-body-sm">
+<span>Showing 4 of 7 Pending Approvals</span>
+<button class="text-secondary font-title-md text-body-sm hover:underline flex items-center gap-space-xs">
+          View All Queue Items <span class="material-symbols-outlined text-body-md">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- User Management & RBAC Permissions Quick View (4 cols) -->
+<div class="xl:col-span-4 bg-surface-container-lowest p-space-md shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-1.5 h-6 bg-secondary"></div>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">RBAC &amp; GDPR Control</h2>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Identity &amp; Key Governance</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary">admin_panel_settings</span>
+</div>
+<!-- Quick Role Filter Buttons -->
+<div class="flex flex-wrap gap-1">
+<button class="bg-secondary text-on-secondary px-space-xs py-0.5 font-label-caps text-label-caps uppercase">All</button>
+<button class="bg-surface-container-high hover:bg-surface-bright text-on-surface px-space-xs py-0.5 font-label-caps text-label-caps uppercase">Super Admin</button>
+<button class="bg-surface-container-high hover:bg-surface-bright text-on-surface px-space-xs py-0.5 font-label-caps text-label-caps uppercase">Corporate</button>
+<button class="bg-surface-container-high hover:bg-surface-bright text-on-surface px-space-xs py-0.5 font-label-caps text-label-caps uppercase">Instructor</button>
+<button class="bg-surface-container-high hover:bg-surface-bright text-on-surface px-space-xs py-0.5 font-label-caps text-label-caps uppercase">Learner</button>
+</div>
+<!-- Search Input -->
+<div class="relative bg-surface-container-low flex items-center px-space-sm py-space-xs">
+<span class="material-symbols-outlined text-outline text-title-md mr-space-xs">person_search</span>
+<input class="bg-transparent text-on-surface placeholder:text-outline text-body-sm focus:outline-none w-full" placeholder="Filter user by email, UPN, or ID..." type="text"/>
+</div>
+<!-- 2FA Compliance Status Bar -->
+<div class="bg-surface-container-low p-space-sm flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-body-sm">
+<span class="text-on-surface font-semibold">Staff 2FA Compliance</span>
+<span class="text-secondary font-bold font-label-caps text-label-caps">100% ENFORCED</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1.5">
+<div class="bg-secondary h-1.5 w-full"></div>
+</div>
+<span class="text-on-surface-variant font-label-sm text-label-sm">Hardware Token / TOTP required for all Canary Wharf node operators.</span>
+</div>
+<!-- Key Staff RBAC Sample -->
+<div class="flex flex-col gap-space-sm">
+<div class="p-space-xs bg-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">Victoria Sterling</span>
+<span class="font-label-sm text-label-sm text-secondary">Dean of Academic Standards • Super Admin</span>
+</div>
+<div class="flex gap-1">
+<button class="p-1 hover:text-secondary text-on-surface-variant" onclick="triggerGDPRSAR('Victoria Sterling')" title="GDPR Data SAR Export">
+<span class="material-symbols-outlined text-title-md">file_download</span>
+</button>
+<button class="p-1 hover:text-secondary text-on-surface-variant" title="Audit Access">
+<span class="material-symbols-outlined text-title-md">shield_person</span>
+</button>
+</div>
+</div>
+<div class="p-space-xs bg-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">Barclays Corporate Desk</span>
+<span class="font-label-sm text-label-sm text-tertiary">Enterprise Sponsor Liaison • Corporate Mgr</span>
+</div>
+<div class="flex gap-1">
+<button class="p-1 hover:text-secondary text-on-surface-variant" onclick="triggerGDPRSAR('Barclays Corporate Desk')" title="GDPR Data SAR Export">
+<span class="material-symbols-outlined text-title-md">file_download</span>
+</button>
+<button class="p-1 hover:text-error text-on-surface-variant" onclick="triggerAccountDeletion('Barclays Corporate Desk')" title="Revoke Permissions">
+<span class="material-symbols-outlined text-title-md">delete_forever</span>
+</button>
+</div>
+</div>
+<div class="p-space-xs bg-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">David O'Connor</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Cohort Student • ID #88492</span>
+</div>
+<div class="flex gap-1">
+<button class="p-1 hover:text-secondary text-on-surface-variant" onclick="triggerGDPRSAR('David O\'Connor')" title="GDPR Data SAR Export">
+<span class="material-symbols-outlined text-title-md">file_download</span>
+</button>
+<button class="p-1 hover:text-error text-on-surface-variant" onclick="triggerAccountDeletion('David O\'Connor')" title="GDPR Right to Be Forgotten">
+<span class="material-symbols-outlined text-title-md">delete_forever</span>
+</button>
+</div>
+</div>
+</div>
+<!-- GDPR Regulatory Triggers -->
+<div class="pt-space-xs flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">GDPR Article 17 Compliant</span>
+<button class="text-secondary font-title-md text-body-sm hover:underline" onclick="batchAuditSAR()">Batch SAR Export</button>
+</div>
+</div>
+</div>
+<!-- Recent Financial Transactions & Orders Table -->
+<div class="mt-space-md bg-surface-container-lowest p-space-md shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between flex-wrap gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-1.5 h-6 bg-secondary"></div>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">Institutional Ledger &amp; Financial Transactions</h2>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">HMRC Compliant • Stripe 3DS &amp; BACS Net-60 Gateway</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="bg-surface-container-high hover:bg-surface-bright text-on-surface px-space-sm py-space-xs font-title-md text-body-sm flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-title-md">receipt_long</span>
+<span>Generate HMRC Tax Pack</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-caps text-label-caps uppercase">
+<th class="p-space-sm">Order Reference</th>
+<th class="p-space-sm">Learner / Sponsor Account</th>
+<th class="p-space-sm">Gross (£)</th>
+<th class="p-space-sm">Settlement Rail</th>
+<th class="p-space-sm">VAT Treatment</th>
+<th class="p-space-sm">Status</th>
+<th class="p-space-sm text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-body-sm">
+<!-- TX 1 -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="p-space-sm font-label-sm text-label-sm text-secondary font-mono">EH-ORD-2024-9981</td>
+<td class="p-space-sm">
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">Deloitte UK LLP (12 Executive Seats)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">P.O. REF #CORP-DEL-8819</span>
+</div>
+</td>
+<td class="p-space-sm font-title-md text-body-sm text-on-surface font-bold">£28,800.00</td>
+<td class="p-space-sm">
+<span class="bg-surface-container-high px-space-xs py-0.5 text-on-surface font-label-sm text-label-sm">BACS Net-60</span>
+</td>
+<td class="p-space-sm text-on-surface-variant">UK Standard 20% (£4,800.00)</td>
+<td class="p-space-sm">
+<span class="bg-secondary/10 text-secondary px-space-xs py-0.5 font-label-caps text-label-caps uppercase">Completed</span>
+</td>
+<td class="p-space-sm text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="bg-surface-container-high hover:bg-surface-bright text-on-surface px-space-xs py-1 text-label-caps font-title-md transition-colors flex items-center gap-1" onclick="downloadVATInvoice('EH-ORD-2024-9981')">
+<span class="material-symbols-outlined text-body-sm">receipt</span> VAT Inv
+                </button>
+<button class="bg-surface-container-low hover:bg-error-container text-on-surface-variant hover:text-on-error-container px-space-xs py-1 text-label-caps font-title-md transition-colors" onclick="issueRefund('EH-ORD-2024-9981', 'Deloitte UK LLP')">
+                  Refund
+                </button>
+</div>
+</td>
+</tr>
+<!-- TX 2 -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="p-space-sm font-label-sm text-label-sm text-secondary font-mono">EH-ORD-2024-9980</td>
+<td class="p-space-sm">
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">Dr. Tariq Al-Mansoor</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Individual Enrolment • Cyber Def.</span>
+</div>
+</td>
+<td class="p-space-sm font-title-md text-body-sm text-on-surface font-bold">£3,450.00</td>
+<td class="p-space-sm">
+<span class="bg-surface-container-high px-space-xs py-0.5 text-on-surface font-label-sm text-label-sm">Stripe 3DS (Auth)</span>
+</td>
+<td class="p-space-sm text-on-surface-variant">UK Standard 20% (£575.00)</td>
+<td class="p-space-sm">
+<span class="bg-secondary/10 text-secondary px-space-xs py-0.5 font-label-caps text-label-caps uppercase">Completed</span>
+</td>
+<td class="p-space-sm text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="bg-surface-container-high hover:bg-surface-bright text-on-surface px-space-xs py-1 text-label-caps font-title-md transition-colors flex items-center gap-1" onclick="downloadVATInvoice('EH-ORD-2024-9980')">
+<span class="material-symbols-outlined text-body-sm">receipt</span> VAT Inv
+                </button>
+<button class="bg-surface-container-low hover:bg-error-container text-on-surface-variant hover:text-on-error-container px-space-xs py-1 text-label-caps font-title-md transition-colors" onclick="issueRefund('EH-ORD-2024-9980', 'Dr. Tariq Al-Mansoor')">
+                  Refund
+                </button>
+</div>
+</td>
+</tr>
+<!-- TX 3 -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="p-space-sm font-label-sm text-label-sm text-secondary font-mono">EH-ORD-2024-9979</td>
+<td class="p-space-sm">
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">NatWest Group FinTech Lab</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Fast-Track Cohort Sponsorship</span>
+</div>
+</td>
+<td class="p-space-sm font-title-md text-body-sm text-on-surface font-bold">£9,600.00</td>
+<td class="p-space-sm">
+<span class="bg-surface-container-high px-space-xs py-0.5 text-on-surface font-label-sm text-label-sm">BACS Net-60</span>
+</td>
+<td class="p-space-sm text-on-surface-variant">UK Standard 20% (£1,600.00)</td>
+<td class="p-space-sm">
+<span class="bg-secondary/10 text-secondary px-space-xs py-0.5 font-label-caps text-label-caps uppercase">Completed</span>
+</td>
+<td class="p-space-sm text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="bg-surface-container-high hover:bg-surface-bright text-on-surface px-space-xs py-1 text-label-caps font-title-md transition-colors flex items-center gap-1" onclick="downloadVATInvoice('EH-ORD-2024-9979')">
+<span class="material-symbols-outlined text-body-sm">receipt</span> VAT Inv
+                </button>
+<button class="bg-surface-container-low hover:bg-error-container text-on-surface-variant hover:text-on-error-container px-space-xs py-1 text-label-caps font-title-md transition-colors" onclick="issueRefund('EH-ORD-2024-9979', 'NatWest Group FinTech Lab')">
+                  Refund
+                </button>
+</div>
+</td>
+</tr>
+<!-- TX 4 -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="p-space-sm font-label-sm text-label-sm text-secondary font-mono">EH-ORD-2024-9978</td>
+<td class="p-space-sm">
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">Helena Lindqvist</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Course Transfer Credit Adjustment</span>
+</div>
+</td>
+<td class="p-space-sm font-title-md text-body-sm text-on-surface font-bold">£1,000.00</td>
+<td class="p-space-sm">
+<span class="bg-surface-container-high px-space-xs py-0.5 text-on-surface font-label-sm text-label-sm">Stripe 3DS</span>
+</td>
+<td class="p-space-sm text-on-surface-variant">VAT Exempt (Academic Credit)</td>
+<td class="p-space-sm">
+<span class="bg-error-container/20 text-error px-space-xs py-0.5 font-label-caps text-label-caps uppercase">Refunded</span>
+</td>
+<td class="p-space-sm text-right">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="bg-surface-container-high hover:bg-surface-bright text-on-surface px-space-xs py-1 text-label-caps font-title-md transition-colors flex items-center gap-1" onclick="downloadVATInvoice('EH-ORD-2024-9978')">
+<span class="material-symbols-outlined text-body-sm">receipt</span> Credit Note
+                </button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Section 2 & 8 Compliant: Cryptographic Immutable Audit Log Feed -->
+<div class="mt-space-md bg-surface-container-lowest p-space-md shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between flex-wrap gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-1.5 h-6 bg-secondary"></div>
+<div>
+<div class="flex items-center gap-space-xs">
+<h2 class="font-title-lg text-title-lg text-on-surface">Cryptographic Audit Feed (Append-Only)</h2>
+<span class="bg-secondary/15 text-secondary px-space-xs py-0.5 font-label-caps text-label-caps">SHA-256 Chained</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Europe/London (UTC+0) • Section 2 Institutional Ledger</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-caps text-label-caps text-secondary font-semibold">Broadcasting Ledger Events</span>
+</div>
+</div>
+<!-- Live Log Console Stream -->
+<div class="bg-surface-container-low p-space-md font-mono text-body-sm text-on-surface flex flex-col gap-space-xs overflow-y-auto max-h-72" id="cryptoAuditFeed">
+<!-- Event 1 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between border-b-0 py-1 hover:bg-surface-container transition-colors px-1">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="text-secondary font-label-sm text-label-sm">[2024-10-24 16:42:01 UTC]</span>
+<span class="text-primary font-semibold">ACTOR: Victoria Sterling (Dean Office)</span>
+<span class="text-on-surface-variant">ACTION: OFQUAL_GRADE_SIGN_OFF</span>
+<span class="bg-surface-container-high px-space-xs text-on-surface">ENTITY: COHORT-L7-ARCH-2024B</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
+<span>IP: 185.122.90.14 [CW-VLAN-SEC]</span>
+<span class="text-secondary">#hash:a9f8...291e</span>
+</div>
+</div>
+<!-- Event 2 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between border-b-0 py-1 hover:bg-surface-container transition-colors px-1">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="text-secondary font-label-sm text-label-sm">[2024-10-24 16:39:15 UTC]</span>
+<span class="text-tertiary font-semibold">ACTOR: System Daemon (BACS Sync Rail)</span>
+<span class="text-on-surface-variant">ACTION: TX_RECONCILE_SUCCESS</span>
+<span class="bg-surface-container-high px-space-xs text-on-surface">ENTITY: ORD-DELOITTE-8819</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
+<span>IP: 10.240.0.12 [INTERNAL-RAIL]</span>
+<span class="text-secondary">#hash:3c22...fd04</span>
+</div>
+</div>
+<!-- Event 3 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between border-b-0 py-1 hover:bg-surface-container transition-colors px-1">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="text-secondary font-label-sm text-label-sm">[2024-10-24 16:35:48 UTC]</span>
+<span class="text-primary font-semibold">ACTOR: Aris Thorne (Faculty Lead)</span>
+<span class="text-on-surface-variant">ACTION: SYLLABUS_SPEC_UPLOAD</span>
+<span class="bg-surface-container-high px-space-xs text-on-surface">ENTITY: OFQ-L7-CYBER-882</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
+<span>IP: 82.165.197.8 [VPN-FACULTY]</span>
+<span class="text-secondary">#hash:77be...10ac</span>
+</div>
+</div>
+<!-- Event 4 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between border-b-0 py-1 hover:bg-surface-container transition-colors px-1">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="text-secondary font-label-sm text-label-sm">[2024-10-24 16:30:10 UTC]</span>
+<span class="text-primary font-semibold">ACTOR: DPO Office (GDPR Lead)</span>
+<span class="text-on-surface-variant">ACTION: SAR_EXPORT_GENERATED</span>
+<span class="bg-surface-container-high px-space-xs text-on-surface">ENTITY: USR-GDPR-4910</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
+<span>IP: 185.122.90.18 [CW-VLAN-SEC]</span>
+<span class="text-secondary">#hash:0bb4...9981</span>
+</div>
+</div>
+<!-- Event 5 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between border-b-0 py-1 hover:bg-surface-container transition-colors px-1">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="text-secondary font-label-sm text-label-sm">[2024-10-24 16:22:54 UTC]</span>
+<span class="text-secondary font-semibold">ACTOR: Key Vault Sentinel</span>
+<span class="text-on-surface-variant">ACTION: ROTATION_MASTER_SIGNING_KEY</span>
+<span class="bg-surface-container-high px-space-xs text-on-surface">ENTITY: HSM-CANARY-NODE-01</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
+<span>IP: 127.0.0.1 [ROOT-ENCLAVE]</span>
+<span class="text-secondary">#hash:f541...e301</span>
+</div>
+</div>
+</div>
+<!-- Ledger Integrity Verification Banner -->
+<div class="bg-surface-container-low p-space-sm flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-title-lg">verified</span>
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-semibold">Root Merkle Tree State: Verified Valid</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Latest Block Hash: 0x8b7d6...3fa091 | 0 uncommitted mutations | Next scheduled ICO ledger witness in 14m</span>
+</div>
+</div>
+<button class="bg-surface-container-high hover:bg-surface-bright text-secondary font-title-md text-body-sm px-space-md py-space-xs cursor-pointer" onclick="verifyLocalHashChain()">
+        Re-verify Local Hash Chain
+      </button>
+</div>
+</div>
+<!-- Notification Toast Container for Operations Feedback -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none bg-surface-container-highest p-space-md shadow-2xl flex items-center gap-space-md max-w-md" id="operationToast">
+<div class="w-8 h-8 bg-secondary flex items-center justify-center text-on-secondary">
+<span class="material-symbols-outlined text-title-md">task_alt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-bold" id="toastTitle">Ledger Updated</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="toastMessage">The cryptographic entry was logged to Canary Wharf node.</span>
+</div>
+</div>
+</div>
+<script>
+  function showToast(title, message) {
+    const toast = document.getElementById('operationToast');
+    const titleEl = document.getElementById('toastTitle');
+    const msgEl = document.getElementById('toastMessage');
+    if (!toast || !titleEl || !msgEl) return;
+
+    titleEl.textContent = title;
+    msgEl.textContent = message;
+
+    toast.classList.remove('translate-y-24', 'opacity-0');
+    toast.classList.add('translate-y-0', 'opacity-100');
+
+    setTimeout(() => {
+      toast.classList.remove('translate-y-0', 'opacity-100');
+      toast.classList.add('translate-y-24', 'opacity-0');
+    }, 4000);
+  }
+
+  function appendAuditLog(actor, action, entity) {
+    const container = document.getElementById('cryptoAuditFeed');
+    if (!container) return;
+    
+    const now = new Date();
+    const utcString = now.toISOString().replace('T', ' ').substring(0, 19) + ' UTC';
+    const randHash = '#hash:' + Math.random().toString(16).substring(2, 6) + '...' + Math.random().toString(16).substring(2, 6);
+
+    const row = document.createElement('div');
+    row.className = 'flex flex-col md:flex-row md:items-center justify-between border-b-0 py-1 hover:bg-surface-container transition-colors px-1 animate-pulse';
+    row.innerHTML = `
+      <div class="flex items-center gap-space-sm flex-wrap">
+        <span class="text-secondary font-label-sm text-label-sm">[${utcString}]</span>
+        <span class="text-secondary font-semibold">ACTOR: ${actor}</span>
+        <span class="text-on-surface-variant">ACTION: ${action}</span>
+        <span class="bg-surface-container-high px-space-xs text-on-surface">ENTITY: ${entity}</span>
+      </div>
+      <div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
+        <span>IP: 185.122.90.14 [SEC-CONSOLE]</span>
+        <span class="text-secondary">${randHash}</span>
+      </div>
+    `;
+
+    container.insertBefore(row, container.firstChild);
+    setTimeout(() => row.classList.remove('animate-pulse'), 1500);
+  }
+
+  function approveCourse(courseCode) {
+    appendAuditLog('Registrar Executive', 'APPROVE_OFQUAL_LEVEL7', courseCode);
+    showToast('Course Approved', `${courseCode} sign-off committed to London Registry.`);
+  }
+
+  function requestRevisions(courseCode) {
+    appendAuditLog('Registrar Executive', 'REQUEST_CURRICULUM_REVISIONS', courseCode);
+    showToast('Revisions Requested', `Notification dispatch sent to lead instructor for ${courseCode}.`);
+  }
+
+  function downloadVATInvoice(orderId) {
+    appendAuditLog('Financial Officer', 'GENERATE_HMRC_VAT_INVOICE', orderId);
+    showToast('VAT Invoice Prepared', `HMRC VAT breakdown compiled for reference ${orderId}.`);
+  }
+
+  function issueRefund(orderId, accountName) {
+    if (confirm(`Confirm institutional refund review for ${accountName} (${orderId})?`)) {
+      appendAuditLog('Finance Controller', 'INITIATE_3DS_REFUND', orderId);
+      showToast('Refund Processed', `Refund authorization recorded for ${orderId}. Funds routed.`);
+    }
+  }
+
+  function triggerGDPRSAR(userName) {
+    appendAuditLog('Data Privacy Officer', 'GDPR_ARTICLE_15_SAR_REQUEST', userName);
+    showToast('SAR File Prepared', `Encrypted user archive compiled for ${userName}.`);
+  }
+
+  function triggerAccountDeletion(userName) {
+    if (confirm(`INITIATE GDPR ARTICLE 17 'RIGHT TO BE FORGOTTEN' FOR: ${userName}? This action is irreversible across all secondary indices.`)) {
+      appendAuditLog('Data Privacy Officer', 'GDPR_RIGHT_TO_ERASURE', userName);
+      showToast('Erasure Committed', `Cryptographic erasure queue updated for ${userName}.`);
+    }
+  }
+
+  function batchAuditSAR() {
+    appendAuditLog('DPO Task Daemon', 'BATCH_SAR_AUDIT_PACK', 'ICO-UK-NODE');
+    showToast('Batch SAR Exported', 'All pending compliance files archived with SHA-256 signatures.');
+  }
+
+  function triggerLedgerSnapshot() {
+    appendAuditLog('Security Officer', 'TRIGGER_CRYPTOGRAPHIC_TAMPER_CHECK', 'CANARY-WHARF-PRIMARY');
+    showToast('Tamper Check Complete', 'All 14,891 block hashes correspond strictly with HSM root.');
+  }
+
+  function exportAuditLedger() {
+    appendAuditLog('Registrar General', 'EXPORT_ICO_FULL_LEDGER_DUMP', 'SECTION-8-OPERATIONS');
+    showToast('Ledger Dump Initiated', 'Regulatory encrypted bundle streamed to Ofqual verification sink.');
+  }
+
+  function verifyLocalHashChain() {
+    showToast('Re-verification Active', 'Evaluating Merkle leaves against canary seed... 100% Match.');
+    appendAuditLog('Audit Daemon', 'MERKLE_LOCAL_VALIDATION_OK', 'CHAIN-EPOCH-981');
+  }
+</script></main></div></body></html>

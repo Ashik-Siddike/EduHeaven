@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"tertiary-fixed-dim":"#b6c4ff","outline-variant":"#44474d","inverse-surface":"#dce2f5","on-tertiary-fixed-variant":"#264191","background":"#0c1321","on-secondary":"#3c2f00","surface-dim":"#0c1321","surface-variant":"#2e3543","primary-fixed-dim":"#b9c7e4","on-error":"#690005","on-primary-fixed":"#0d1c32","secondary-fixed":"#ffe088","on-background":"#dce2f5","primary-fixed":"#d6e3ff","inverse-on-surface":"#2a303f","secondary":"#e9c349","error-container":"#93000a","on-tertiary":"#05297a","error":"#ffb4ab","primary-container":"#0a192f","on-secondary-container":"#342800","surface-container-lowest":"#070e1b","secondary-fixed-dim":"#e9c349","secondary-container":"#af8d11","surface-container-high":"#232a38","surface":"#0c1321","on-surface-variant":"#c5c6cd","on-secondary-fixed-variant":"#574500","on-primary-container":"#74829d","outline":"#8f9097","on-error-container":"#ffdad6","surface-container":"#19202d","surface-tint":"#b9c7e4","tertiary-fixed":"#dce1ff","tertiary-container":"#001449","on-primary":"#233148","tertiary":"#b6c4ff","on-secondary-fixed":"#241a00","on-primary-fixed-variant":"#39475f","on-tertiary-container":"#667ed1","on-surface":"#dce2f5","surface-container-low":"#151c29","inverse-primary":"#515f78","on-tertiary-fixed":"#00164e","primary":"#b9c7e4","surface-bright":"#323948","surface-container-highest":"#2e3543"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin":"3rem","gutter":"1.5rem","space-md":"1rem","space-xs":"0.25rem","gutter-mobile":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","margin-mobile":"1.25rem","space-xl":"2.5rem"},fontFamily:{"body-sm":["Space Grotesk"],"label-caps":["Space Grotesk"],"display-mobile":["Syne"],"title-lg":["Space Grotesk"],"headline-lg-mobile":["Syne"],"headline-sm":["Syne"],"headline-lg":["Syne"],"body-lg":["Space Grotesk"],"body-md":["Space Grotesk"],"headline-md":["Syne"],"display":["Syne"],"label-sm":["Space Grotesk"],"title-md":["Space Grotesk"]},fontSize:{"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"400"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.15em","fontWeight":"700"}],"display-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}],"title-lg":["20px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"700"}],"headline-lg-mobile":["28px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-sm":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0.01em","fontWeight":"400"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"display":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","letterSpacing":"0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-secondary/20 shadow-[0_4px_24px_rgba(7,14,27,0.7)]"><div class="h-20 w-full px-gutter flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-sm group focus:outline-none focus:ring-1 focus:ring-secondary" href="#"><div class="w-10 h-10 bg-primary-container border border-secondary/40 flex items-center justify-center"><span class="font-headline-sm text-headline-sm text-secondary font-bold tracking-tight">EH</span></div><div class="flex flex-col"><span class="font-headline-sm text-title-md text-on-surface font-bold tracking-tight">EduHeaven</span><span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">London Academy</span></div></a><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-secondary border border-secondary/30"><a aria-current="page" class="px-space-md py-space-sm font-body-sm transition-colors duration-150 bg-primary-container text-secondary border border-secondary/30" data-path="my-learning" href="#">My Learning</a><a class="px-space-md py-space-sm text-body-sm font-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors duration-150" data-path="catalogue" href="#">Catalogue</a><a class="px-space-md py-space-sm text-body-sm font-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors duration-150" data-path="certificates" href="#">Certificates</a><a class="px-space-md py-space-sm text-body-sm font-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors duration-150" data-path="community-qa" href="#">Community Q&amp;A</a><a class="px-space-md py-space-sm text-body-sm font-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors duration-150" data-path="enterprise-seats" href="#">Enterprise Seats</a></nav></div><div class="flex items-center gap-space-md"><div class="relative hidden md:block w-64 lg:w-80"><label class="sr-only" for="portal-search">Search courses, faculty, and research syllabi</label><div class="absolute inset-y-0 left-0 pl-space-md flex items-center pointer-events-none text-outline"><span class="material-symbols-outlined text-title-md">search</span></div><input class="w-full pl-10 pr-space-md py-2 bg-surface-container-lowest border border-outline-variant/40 text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-all" id="portal-search" placeholder="Search syllabus, cohorts..." type="search"/></div><button aria-label="Notifications" class="relative p-space-sm bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors focus:outline-none focus:ring-1 focus:ring-secondary" type="button"><span class="material-symbols-outlined text-title-lg">notifications</span><span aria-label="Unread notifications indicator" class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-secondary ring-2 ring-surface-container-lowest"></span></button><div class="h-8 w-px bg-outline-variant/30 hidden sm:block"></div><div class="flex items-center gap-space-md pl-space-xs"><div class="flex items-center gap-space-sm text-left cursor-pointer group focus:outline-none"><img alt="Profile" class="w-8 h-8 rounded-full object-cover border border-secondary/40 group-hover:border-secondary transition-colors" src="https://lh3.googleusercontent.com/aida/ALJJyrAe0uo2ZVfvFdxCtdjSre6gKOOqZ--CU_On9psnNzc2fHbG-zXdcr0y2JWqytdaZswD_LLsUh6VBa_aLy3CJJmSbw0xVNgjViUUac12Rllfs8QJriwgwxca14jBVPA7NnUnrja4AIwiZ3PAynp1j3_sJ8eb7gEGs4wWGNoWTyT1cJeDDVUa9PiDK7ehx7AGxSkPr2qBpg8RPSlJkFC53dx4KP3Tx_aAfO1I40YIFbmjj-4tzeeF4AUacQ"/><div class="hidden lg:flex flex-col"><span class="font-title-md text-body-sm text-on-surface font-medium leading-none">Dr. Eleanor Thorne</span><span class="font-label-caps text-label-caps text-secondary uppercase leading-tight mt-0.5">CISSP Candidate</span></div><span class="material-symbols-outlined text-outline-variant group-hover:text-secondary transition-colors text-title-md hidden lg:inline-block">expand_more</span></div></div></div></div></header><main class="w-full pt-20 bg-surface-container-lowest min-h-screen"><div class="flex flex-col w-full">
+<div class="w-full px-gutter max-w-7xl mx-auto py-space-lg flex flex-col gap-space-xl">
+<!-- Top Greeting & Executive Badging -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md pb-space-md border-b border-outline-variant/30">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 bg-primary-container border border-secondary/40 text-secondary font-label-caps text-label-caps uppercase tracking-wider">
+<span class="w-1.5 h-1.5 bg-secondary"></span>
+            Academic Term • Hilary Term 2025
+          </span>
+<span class="text-outline text-label-caps uppercase font-label-caps tracking-widest text-outline-variant">Roll No. EH-GB-88492</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+          Welcome back, <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary-fixed via-secondary to-secondary-fixed-dim">Dr. Eleanor Thorne</span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          Fellow of the British Computer Society • Advanced Cloud Architecture &amp; Enterprise Governance Cohort
+        </p>
+</div>
+<!-- Quick Action Utilities -->
+<div class="flex items-center gap-space-sm self-start lg:self-end">
+<a class="inline-flex items-center gap-2 px-space-md py-2 bg-surface-container-low border border-secondary/30 text-secondary hover:bg-surface-container hover:border-secondary transition-all font-title-md text-body-sm" href="#lab-environment">
+<span class="material-symbols-outlined text-title-md">terminal</span>
+<span>Cloud Sandbox (Active)</span>
+</a>
+<button class="inline-flex items-center gap-2 px-space-md py-2 bg-surface-container-low border border-outline-variant/30 text-on-surface hover:text-secondary hover:border-secondary/40 transition-all font-title-md text-body-sm" type="button">
+<span class="material-symbols-outlined text-title-md">help_center</span>
+<span>Faculty Desk</span>
+</button>
+</div>
+</div>
+<!-- Learner Stat Monoliths -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md">
+<div class="bg-primary-container p-space-md border border-outline-variant/30 hover:border-secondary/40 transition-colors flex flex-col justify-between">
+<div class="flex items-center justify-between text-outline-variant mb-space-sm">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-secondary">Active Enrolments</span>
+<span class="material-symbols-outlined text-title-md">school</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display text-headline-lg font-bold text-on-surface">3</span>
+<span class="font-label-sm text-label-sm text-outline">Programmes</span>
+</div>
+<div class="mt-space-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+          2 In Progress, 1 Completed
+        </div>
+</div>
+<div class="bg-primary-container p-space-md border border-outline-variant/30 hover:border-secondary/40 transition-colors flex flex-col justify-between">
+<div class="flex items-center justify-between text-outline-variant mb-space-sm">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-secondary">Cohort Syllabus Metric</span>
+<span class="material-symbols-outlined text-title-md">donut_large</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display text-headline-lg font-bold text-on-surface">68</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">%</span>
+</div>
+<div class="mt-space-sm w-full bg-surface-container-lowest h-1.5 overflow-hidden">
+<div class="bg-secondary h-full" style="width: 68%;"></div>
+</div>
+</div>
+<div class="bg-primary-container p-space-md border border-outline-variant/30 hover:border-secondary/40 transition-colors flex flex-col justify-between">
+<div class="flex items-center justify-between text-outline-variant mb-space-sm">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-secondary">Regulated Awards</span>
+<span class="material-symbols-outlined text-title-md">verified</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display text-headline-lg font-bold text-on-surface">1</span>
+<span class="font-label-sm text-label-sm text-secondary">Level 7 Diploma</span>
+</div>
+<div class="mt-space-sm text-label-sm text-outline">
+          Ofqual Regulated Framework
+        </div>
+</div>
+<div class="bg-primary-container p-space-md border border-outline-variant/30 hover:border-secondary/40 transition-colors flex flex-col justify-between">
+<div class="flex items-center justify-between text-outline-variant mb-space-sm">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-secondary">Continuous CPD</span>
+<span class="material-symbols-outlined text-title-md">timer</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-display text-headline-lg font-bold text-on-surface">14.5</span>
+<span class="font-label-sm text-label-sm text-outline">Hours Q1</span>
+</div>
+<div class="mt-space-sm text-label-sm text-emerald-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-label-sm">trending_up</span>
+          +4.5 hrs ahead of benchmark
+        </div>
+</div>
+</div>
+<!-- Primary Resume Workspace & Live Cohort Hero -->
+<div class="relative bg-surface-container-low border border-secondary/40 p-space-lg shadow-[0_8px_30px_rgba(7,14,27,0.85)]">
+<!-- Executive Top Strip Accent -->
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-secondary-container via-secondary to-secondary-fixed"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="px-2 py-0.5 bg-secondary-container/20 border border-secondary text-secondary font-label-caps text-label-caps uppercase">
+              Resume In-Flight Syllabus
+            </span>
+<span class="text-outline text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-title-md text-emerald-400">cloud_done</span>
+              AWS London eu-west-2 Dedicated Lab Sandbox Provisioned
+            </span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">AWS &amp; Azure Hybrid Cloud Solutions Architect Diploma</span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">
+              Module 3.2: Multi-Region Hybrid Topology &amp; Transit Gateway Peering
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Deep-dive architectural lab inspecting BGP route tables, IPSec dual-tunnel failover redundancy, and cross-account Azure Virtual WAN orchestration.
+            </p>
+</div>
+<!-- Progress and Timing -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface font-medium">Unit Progress: 64% Completed (8/12 Key Exercises)</span>
+<span class="text-secondary font-semibold">18 minutes remaining</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-2 overflow-hidden border border-outline-variant/30">
+<div class="bg-secondary h-full transition-all duration-300" style="width: 64%;"></div>
+</div>
+</div>
+<!-- Primary Interactive Actions -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+<button class="px-space-xl py-3 bg-secondary text-on-secondary font-title-md text-title-md font-semibold tracking-wide hover:bg-secondary-fixed transition-colors flex items-center gap-2 shadow-[2px_2px_0px_0px_#ffffff]" type="button">
+<span class="material-symbols-outlined text-headline-sm">play_circle</span>
+              Resume Lesson (03:42)
+            </button>
+<button class="px-space-md py-3 bg-transparent border border-secondary/50 text-secondary hover:bg-secondary/10 transition-colors font-title-md text-body-sm flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-title-md">code</span>
+              Launch AWS CloudShell
+            </button>
+<button class="px-space-md py-3 text-outline hover:text-on-surface transition-colors font-title-md text-body-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-title-md">download</span>
+              Lab Topology Guide (PDF)
+            </button>
+</div>
+</div>
+<!-- Cohort & Faculty Live Schedule Sub-Card -->
+<div class="lg:col-span-4 bg-primary-container border border-outline-variant/40 p-space-md flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Faculty Office Hours</span>
+<span class="inline-flex items-center px-1.5 py-0.5 text-label-caps font-label-caps bg-emerald-950 text-emerald-300 border border-emerald-500/30">
+                LIVE IN 48H
+              </span>
+</div>
+<h3 class="font-title-lg text-title-md text-on-surface font-semibold">
+              Live Cohort Office Hours &amp; Solution Review
+            </h3>
+<p class="font-body-sm text-body-sm text-outline">
+              Thursday, 18:30 GMT • Streamed via EduHeaven Private Teleconference
+            </p>
+</div>
+<div class="flex items-center gap-space-sm py-space-xs border-y border-outline-variant/30">
+<img class="w-10 h-10 object-cover border border-secondary/40" data-alt="Portrait photo of Dr. Alistair Vance, Senior Lead Fellow of Systems Architecture in London, wearing an executive navy suit against a dark modern glass boardroom backdrop with subtle warm gold architectural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwqqr-3EYwm044uPlx8Iz0-3xQDSRaGdnmiAz_duDSHcMpQpKrZv2wDAMKdLG6WJXFCBMyihfStwYC-aThjmRmtAMaH5vi3dCuuTulUW5Qwft7r5J8kNtddkUnsS-X3vkolmvctwlUTUKEiySZQFUpdV_2u4s4TmPDql9rHk-SGxfXhIGW6HoFkJuFWQPY8B1ZHicX05tavMD-ZQZZmMFx5Z5hdllumv5Nuq1XMXM"/>
+<div class="flex flex-col">
+<span class="font-title-md text-body-sm text-on-surface font-medium">Dr. Alistair Vance</span>
+<span class="font-label-sm text-label-sm text-outline">Former Cloud Principal, AWS EMEA</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<button class="w-full py-2 bg-surface-container-high border border-outline-variant/40 text-on-surface hover:text-secondary hover:border-secondary transition-colors font-title-md text-body-sm flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-title-md">calendar_today</span>
+              Add to Calendar (.ics)
+            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Active Enrolments & Curriculum Tabs Section -->
+<div class="flex flex-col gap-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md border-b border-outline-variant/30 pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight">
+            Academic Track Record &amp; Programmes
+          </h2>
+</div>
+<!-- Filter / Quick Access Nav Tabs -->
+<div class="flex items-center gap-1 bg-surface-container-lowest p-1 border border-outline-variant/30 overflow-x-auto">
+<button class="px-space-md py-1.5 bg-primary-container text-secondary border border-secondary/30 font-title-md text-body-sm whitespace-nowrap" type="button">
+            In Progress (2)
+          </button>
+<button class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors font-title-md text-body-sm whitespace-nowrap" type="button">
+            Completed (1)
+          </button>
+<button class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors font-title-md text-body-sm whitespace-nowrap" type="button">
+            Bookmarks &amp; Notes (14)
+          </button>
+<button class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors font-title-md text-body-sm whitespace-nowrap" type="button">
+            Order History &amp; VAT Invoices
+          </button>
+</div>
+</div>
+<!-- Course Cards 3-Column Architectural Mosaic -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- Course 1: In Progress Primary -->
+<div class="bg-primary-container border border-secondary/30 hover:border-secondary transition-all flex flex-col justify-between group shadow-sm">
+<div class="relative w-full h-44 overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90" data-alt="A cinematic, high contrast photograph of high-tech enterprise server racks in an ultra-modern London data center, lit with sovereign dark navy and gold LED lights, fiber optic patch panels in crisp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIDKi-h9a1KFP-0biQwfd32SrdVQ9CkzCLstcNaRL8e2RTd722lXh_tnfpERxzDRpKMOjDyYz8ikxfGk33wXEvmFzURbFXYAxF9LbOwHO8pETPr9H8XvZ27l0EM8S7hSeOTXt1wRysskZ96ChDQAHwQ0ugLYO-dn4XSoIB_oHSexrhC2HRWCzWj2ySci7btYOfFef7Y2MlIYpvmF3SbfC2FEUFXc-jxeE8kCAp4qw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container via-primary-container/40 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2 py-0.5 bg-surface-container-lowest/90 border border-secondary/60 text-secondary font-label-caps text-label-caps uppercase tracking-wider backdrop-blur-sm">
+                UK ACCREDITED LEVEL 7
+              </span>
+</div>
+<div class="absolute bottom-3 right-3">
+<span class="px-2 py-0.5 bg-amber-950/80 border border-amber-500/50 text-amber-300 font-label-caps text-label-caps uppercase tracking-wider backdrop-blur-sm">
+                Module 8 of 12
+              </span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-sm flex-1 justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Postgraduate Diploma Track</span>
+<h3 class="font-title-lg text-title-lg text-on-surface font-semibold leading-snug group-hover:text-secondary transition-colors">
+                AWS &amp; Azure Hybrid Cloud Solutions Architect
+              </h3>
+<p class="font-body-sm text-body-sm text-outline line-clamp-2">
+                Cross-cloud networking, infrastructure as code with Terraform, high-availability zero trust perimeter.
+              </p>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs border-t border-outline-variant/20">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant">Syllabus Completion</span>
+<span class="text-secondary font-bold">64%</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-1.5 overflow-hidden">
+<div class="bg-secondary h-full" style="width: 64%;"></div>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-title-md text-secondary">science</span> Next: Live Transit Lab
+                </span>
+<a class="inline-flex items-center gap-1 text-secondary font-title-md text-body-sm hover:underline" href="#">
+                  Launch <span class="material-symbols-outlined text-body-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Course 2: In Progress Threat Intelligence -->
+<div class="bg-primary-container border border-outline-variant/30 hover:border-secondary/60 transition-all flex flex-col justify-between group shadow-sm">
+<div class="relative w-full h-44 overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-80" data-alt="Sophisticated cybersecurity operations center in London with wall-to-wall command dashboards displaying attack mitigation maps, deep sovereign blue monitors, and golden data visualization graphs." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1bT7dtF46HG3LUW89QMdLynFqw95S-Je6RYxO4UqrP3tVIUt_CTie8QU6gr4sP4Nm6Z0EL7kGyLcuuSk_L1qzNAs8pWe56sfXK7mpmPeM5nrGrNE6jvadthFvzY8YgMmWhgs8NLEguujdXYj8_5ummflvR3BZREu7Q8QMuo43Li9xPjphSub8qzyPcite-1Qget9Y1xl4oebeDtTaQOsVaOIz0AVCT7hlnIxEkIM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container via-primary-container/40 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2 py-0.5 bg-surface-container-lowest/90 border border-outline-variant/60 text-outline text-label-caps font-label-caps uppercase tracking-wider backdrop-blur-sm">
+                CREST &amp; GCHQ ALIGNED
+              </span>
+</div>
+<div class="absolute bottom-3 right-3">
+<span class="px-2 py-0.5 bg-surface-container-lowest/80 border border-outline-variant/40 text-on-surface-variant font-label-caps text-label-caps uppercase tracking-wider backdrop-blur-sm">
+                Module 4 of 10
+              </span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-sm flex-1 justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Executive Security Specialism</span>
+<h3 class="font-title-lg text-title-lg text-on-surface font-semibold leading-snug group-hover:text-secondary transition-colors">
+                Threat Intelligence &amp; Offensive SOC Analyst Tier-2
+              </h3>
+<p class="font-body-sm text-body-sm text-outline line-clamp-2">
+                MITRE ATT&amp;CK framework hunting, automated playbook runbooks, Splunk ES live SIEM event correlation.
+              </p>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs border-t border-outline-variant/20">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant">Syllabus Completion</span>
+<span class="text-secondary font-bold">32%</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-1.5 overflow-hidden">
+<div class="bg-secondary h-full" style="width: 32%;"></div>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-title-md text-secondary">terminal</span> Next: Splunk Enterprise Lab
+                </span>
+<a class="inline-flex items-center gap-1 text-secondary font-title-md text-body-sm hover:underline" href="#">
+                  Resume <span class="material-symbols-outlined text-body-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Course 3: Completed 100% -->
+<div class="bg-primary-container border border-secondary/40 hover:border-secondary transition-all flex flex-col justify-between group shadow-sm">
+<div class="relative w-full h-44 overflow-hidden bg-surface-container-lowest">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-75" data-alt="Close up architectural detail of the Palace of Westminster and Royal Courts of Justice law books juxtaposed with glowing digital binary code strands, representing UK GDPR legal compliance and artificial intelligence governance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgCas9cXjsLMCDNI_1BigU7Os2YGoTGtLnAbCDVJmO24-ZVu9NKSeed6I_QOMdmjVBGzltuYFHuqMj42TiE2p_rppbebAAkCDznWG54T9ttPSaDLp9qWihQ8d1L49K6tI421sc0j0Ned8KfvjfUH7pdrp3avJtwLxSt1s70X53essusjijmyk9jchvOqCGjRqMGvYHKt2JlAzZnLVfLUeR5r-6RIIr-t58aYSNf5U"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container via-primary-container/40 to-transparent"></div>
+<div class="absolute top-3 left-3">
+<span class="px-2 py-0.5 bg-emerald-950/90 border border-emerald-500/60 text-emerald-300 font-label-caps text-label-caps uppercase tracking-wider backdrop-blur-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-label-sm">verified</span> CREDENTIAL ISSUED
+              </span>
+</div>
+<div class="absolute bottom-3 right-3">
+<span class="px-2 py-0.5 bg-surface-container-lowest/80 border border-emerald-500/40 text-emerald-400 font-label-caps text-label-caps uppercase tracking-wider backdrop-blur-sm">
+                100% Finished
+              </span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-sm flex-1 justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Statutory &amp; Board Governance</span>
+<h3 class="font-title-lg text-title-lg text-on-surface font-semibold leading-snug group-hover:text-secondary transition-colors">
+                UK GDPR, AI Governance &amp; Cyber Compliance Masterclass
+              </h3>
+<p class="font-body-sm text-body-sm text-outline line-clamp-2">
+                EU AI Act parity, ICO regulatory framework audits, ISO/IEC 27701 privacy implementation.
+              </p>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs border-t border-outline-variant/20">
+<div class="flex justify-between items-center text-label-sm font-label-sm">
+<span class="text-on-surface-variant">Grade Achieved: Distinction</span>
+<span class="text-emerald-400 font-bold">100%</span>
+</div>
+<div class="w-full bg-surface-container-lowest h-1.5 overflow-hidden">
+<div class="bg-emerald-500 h-full" style="width: 100%;"></div>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="text-label-sm text-emerald-400 flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-title-md">military_tech</span> Ready for Download
+                </span>
+<button class="px-2 py-1 bg-secondary text-on-secondary font-label-caps text-label-caps uppercase font-bold hover:bg-secondary-fixed transition-colors" type="button">
+                  Get PDF
+                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Verified Credentials & Deadlines Split Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left: Earned Certificates & Verifications (7 cols) -->
+<div class="lg:col-span-7 bg-surface-container-low border border-outline-variant/30 p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between border-b border-outline-variant/20 pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-headline-sm">workspace_premium</span>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface font-semibold">Earned Certificates &amp; Public Ledger</h2>
+<p class="font-body-sm text-body-sm text-outline">Cryptographically verifiable Level 7 UK qualifications</p>
+</div>
+</div>
+<a class="text-secondary font-label-caps text-label-caps uppercase tracking-wider hover:underline" href="#">
+            All Credentials (1)
+          </a>
+</div>
+<!-- Certificate Highlight Display Box -->
+<div class="bg-primary-container border border-secondary/40 p-space-md flex flex-col sm:flex-row gap-space-md items-center">
+<div class="w-28 h-36 bg-surface-container-lowest border border-secondary/30 p-2 flex flex-col items-center justify-between text-center relative shrink-0 shadow-md">
+<div class="w-full border border-secondary/20 h-full p-2 flex flex-col items-center justify-between">
+<span class="font-label-caps text-[9px] text-secondary uppercase tracking-widest">EduHeaven</span>
+<span class="material-symbols-outlined text-secondary text-headline-md">shield</span>
+<span class="text-[8px] font-label-caps text-outline uppercase leading-tight">Postgraduate Diploma</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs flex-1 text-left w-full">
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-2 py-0.5 bg-secondary-container/20 border border-secondary/50 text-secondary text-label-caps font-label-caps uppercase">
+                Ofqual Level 7 • FHEQ Masters-Level Equivalent
+              </span>
+</div>
+<h3 class="font-title-lg text-title-md text-on-surface font-semibold">
+              Postgraduate Diploma in Cloud Architecture &amp; Virtual Infrastructure
+            </h3>
+<div class="text-label-sm font-label-sm text-outline flex flex-col sm:flex-row sm:items-center gap-x-4 gap-y-1">
+<span>Holder: Dr. Eleanor Thorne</span>
+<span>Issued: 14 January 2025</span>
+</div>
+<div class="text-label-sm font-label-sm text-secondary font-mono pt-1">
+              Credential ID: <span class="text-on-surface select-all">#EHL-2025-9841</span>
+</div>
+<!-- Verification Action Links -->
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+<button class="px-3 py-1.5 bg-surface-container-high border border-outline-variant/40 hover:border-secondary text-on-surface hover:text-secondary text-label-sm font-label-sm transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-body-md">lock</span>
+                Verify on Public Ledger (/verify)
+              </button>
+<button class="px-3 py-1.5 bg-secondary text-on-secondary font-title-md text-label-sm font-semibold hover:bg-secondary-fixed transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-body-md">download</span>
+                Download PDF
+              </button>
+<button class="px-3 py-1.5 bg-surface-container-high border border-outline-variant/40 hover:border-secondary text-on-surface hover:text-secondary text-label-sm font-label-sm transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-body-md">share</span>
+                Add to LinkedIn
+              </button>
+</div>
+</div>
+</div>
+<!-- Academic Distinction Banner -->
+<div class="p-space-sm bg-surface-container-lowest border border-outline-variant/20 flex items-center justify-between text-body-sm font-body-sm text-outline">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-body-lg">verified_user</span>
+<span>Accreditation Council for UK Higher Technical Education</span>
+</div>
+<span class="font-label-caps text-label-caps text-secondary uppercase">UK Royal Charter</span>
+</div>
+</div>
+<!-- Right: Upcoming Deadlines & Live Sessions (5 cols) -->
+<div class="lg:col-span-5 bg-surface-container-low border border-outline-variant/30 p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between border-b border-outline-variant/20 pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-headline-sm">event_upcoming</span>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface font-semibold">Live Sessions &amp; Deadlines</h2>
+<p class="font-body-sm text-body-sm text-outline">London Academy Academic Calendar</p>
+</div>
+</div>
+<span class="px-2 py-0.5 bg-surface-container text-secondary text-label-caps font-label-caps uppercase border border-outline-variant/40">
+            3 Pending
+          </span>
+</div>
+<!-- Deadlines Timeline List -->
+<div class="flex flex-col gap-space-sm">
+<!-- Event 1: Masterclass Zoom -->
+<div class="p-space-sm bg-primary-container border-l-2 border-secondary flex flex-col gap-1 border-r border-t border-b border-outline-variant/20">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Zoom Live Masterclass</span>
+<span class="text-label-sm text-outline">Thu 27 Feb • 18:30 GMT</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-medium">
+              Zero Trust Architecture &amp; UK Defence Standard 05-138
+            </h4>
+<p class="text-body-sm font-body-sm text-outline">
+              Guest Speaker: Dame Sarah Jenkins (Cabinet Office Advisory)
+            </p>
+<div class="pt-1 flex items-center justify-between">
+<span class="text-label-sm text-emerald-400 font-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-ping"></span> Link Active
+              </span>
+<a class="text-secondary font-title-md text-body-sm hover:underline flex items-center gap-1" href="#">
+                Join Virtual Hall <span class="material-symbols-outlined text-body-sm">launch</span>
+</a>
+</div>
+</div>
+<!-- Event 2: Graded Capstone -->
+<div class="p-space-sm bg-primary-container border-l-2 border-amber-500 flex flex-col gap-1 border-r border-t border-b border-outline-variant/20">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-amber-400 uppercase">Graded Capstone Submission</span>
+<span class="text-label-sm text-outline">Due Mon 03 Mar • 23:59 GMT</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-medium">
+              Enterprise Multi-Region Infrastructure Architecture Review
+            </h4>
+<p class="text-body-sm font-body-sm text-outline">
+              Requires full CloudFormation/Terraform code repository and threat model diagram.
+            </p>
+<div class="pt-1 flex items-center justify-between">
+<span class="text-label-sm text-outline font-label-sm">4 days remaining</span>
+<a class="text-amber-400 font-title-md text-body-sm hover:underline flex items-center gap-1" href="#">
+                Upload Paper <span class="material-symbols-outlined text-body-sm">upload_file</span>
+</a>
+</div>
+</div>
+<!-- Event 3: Mentor Q&A Response -->
+<div class="p-space-sm bg-primary-container border-l-2 border-outline-variant flex flex-col gap-1 border-r border-t border-b border-outline-variant/20">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase">Faculty Inquiry Desk</span>
+<span class="text-label-sm text-outline">Yesterday</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface font-medium">
+              Reply from Prof. Tariq Mansoor regarding Splunk SIEM Parse Ingestion
+            </h4>
+<p class="text-body-sm font-body-sm text-outline">
+              "We have adjusted your lab cluster node quota to support the Kafka stream broker..."
+            </p>
+<div class="pt-1 flex items-center justify-between">
+<span class="text-label-sm text-secondary font-label-sm font-semibold">1 Unread Faculty Note</span>
+<a class="text-secondary font-title-md text-body-sm hover:underline flex items-center gap-1" href="#">
+                Read Thread <span class="material-symbols-outlined text-body-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<button class="w-full py-2 bg-surface-container border border-outline-variant/40 hover:border-secondary text-on-surface hover:text-secondary transition-colors font-title-md text-body-sm flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-title-md">schedule</span>
+          View Full Academic Timetable
+        </button>
+</div>
+</div>
+<!-- Executive Footer Support Strip -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 p-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md text-label-sm font-label-sm text-outline">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-headline-sm">security</span>
+<span>All assessment records are preserved under UK Higher Education Quality Assurance Agency (QAA) regulations.</span>
+</div>
+<div class="flex items-center gap-space-md">
+<a class="hover:text-secondary transition-colors" href="#">Download Official Transcript</a>
+<span>•</span>
+<a class="hover:text-secondary transition-colors" href="#">Student Handbook 2024/25</a>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Micro-interaction: Interactive tab toggling for demonstrative UI fidelity
+  document.querySelectorAll('button').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      if (this.textContent.includes('In Progress') || this.textContent.includes('Completed') || this.textContent.includes('Bookmarks')) {
+        const parent = this.parentElement;
+        parent.querySelectorAll('button').forEach(b => {
+          b.className = 'px-space-md py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors font-title-md text-body-sm whitespace-nowrap';
+        });
+        this.className = 'px-space-md py-1.5 bg-primary-container text-secondary border border-secondary/30 font-title-md text-body-sm whitespace-nowrap';
+      }
+    });
+  });
+</script></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/20 pt-space-xl pb-space-lg"><div class="w-full px-gutter max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-body-sm text-body-sm"><div class="flex items-center gap-space-md"><span class="font-headline-sm text-body-sm font-bold tracking-tight text-on-surface uppercase">EduHeaven London Academy</span><span class="text-outline-variant">•</span><span class="font-label-caps text-label-caps text-secondary uppercase">UK Royal Charter • Level 7 Accredited</span></div><div class="flex items-center gap-space-lg text-outline"><a class="hover:text-secondary transition-colors" href="#">Academic Integrity</a><a class="hover:text-secondary transition-colors" href="#">Privacy &amp; Governance</a><a class="hover:text-secondary transition-colors" href="#">Institutional Verification</a></div><div class="text-outline text-label-sm">© 2025 EduHeaven Academy London. All Rights Reserved.</div></div></footer></body></html>
